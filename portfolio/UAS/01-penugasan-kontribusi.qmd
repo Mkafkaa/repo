@@ -1,14 +1,65 @@
+
 ---
 title: "Penugasan dan Kontribusi"
 ---
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
+**Nama:** Muhammad Kafka Ghaisan Yusuf
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**NIM:** 18225107
+
+**Tim:** Tim 09
+
+**Tema:** 05 — AI for Visualization & Presentation
+
+**Periode:** Desember 2026
+
+**Repositori resmi:** [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons)
+
+## Kebutuhan pengguna dan discovery
+
+Berdasarkan wawancara R01–R04 yang dilakukan Tim 09, ditemukan beberapa kebutuhan utama:
+
+- Tiga dari empat responden pernah memperoleh angka atau data dari AI yang berbeda dengan sumber aslinya.
+- Keempat responden membutuhkan panduan penggunaan yang runtut atau checklist.
+- Dua responden mengalami kesulitan memilih informasi yang perlu ditampilkan agar visual tidak terlalu padat.
+
+Saya juga melakukan wawancara R05 pada 6 Desember 2026. Responden mengalami kesulitan mengubah data kompleks menjadi visualisasi yang ringkas, akurat, dan mudah dipahami. Responden membutuhkan bantuan dalam pemilihan grafik, penyusunan hierarki informasi, dan verifikasi keluaran AI.
+
+Bukti discovery tim dapat dilihat pada [Case C-V01](https://github.com/azral1962/kipp-triune-academic-commons/pull/9).
+
+## Pembagian tugas Tim 09
+
+| Anggota | Peran dan kontribusi |
+| --- | --- |
+| Azka Atha'Us Salam | Leader, Case Study, Agent Package, dan Learning Path |
+| Natasha Aurellia | Knowledge K-V01 dan kegiatan forum |
+| Sarah Christine R. Tambunan | Skill S-V01 dan koordinator uji pengguna |
+| Obert Chandra | Case Study, verifikasi manusia, infografik, dan quality assurance |
+| Muhammad Kafka Ghaisan Yusuf | Prompt P-V01 dan pendukung workflow Visualization Agent |
+
+## Penugasan dan kontribusi individu
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
-|---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| --- | --- | --- | --- | --- |
+| P-V01 (05.03.01) — Scientific Visual Designer | Kebutuhan visualisasi ilmiah yang akurat, sistematis, dan dapat diverifikasi | Kafka — pengembangan prompt, pengujian, evaluasi, dan revisi | [Issue #49](https://github.com/azral1962/kipp-triune-academic-commons/issues/49), [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) | PR merged; v0.2 pada main, revisi v0.3 tersedia di branch pengembangan |
+| Visualization Agent | Kebutuhan alur visualisasi berbantuan AI yang terintegrasi | Azka — pengembangan agent; Kafka — pendukung prompt dan workflow PUDAL | [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) | Merged |
+| C-V01 | Kebutuhan contoh penerapan visualisasi berdasarkan paper ilmiah | Azka dan Obert — case dan verifikasi; Kafka — penyedia prompt P-V01 | [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) | Merged |
+| Learning Path Tema 05 | Kebutuhan panduan pembelajaran yang runtut | Tim 09 dan Tim 10 | [PR #55](https://github.com/azral1962/kipp-triune-academic-commons/pull/55) | Merged |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+## Pekerjaan individu yang telah dilakukan
+
+- Mengembangkan Scientific Visual Designer v0.1.
+- Menjalankan pengujian baseline dan empat skenario T01–T04.
+- Mengevaluasi hasil pengujian dan mengembangkan v0.2.
+- Melaksanakan pengujian ulang T01-R–T04-R.
+- Mendokumentasikan hasil, risiko, keterbatasan, dan etika AI.
+- Mendukung integrasi P-V01 ke Visualization Agent.
+- Melaksanakan wawancara R05.
+- Memberikan peer review P-C02 milik Tim 08 melalui [PR #33](https://github.com/azral1962/kipp-triune-academic-commons/pull/33).
+- Menindaklanjuti masukan reviewer Tim 10 melalui pengembangan v0.3.
+
+## Keterbatasan dan tindak lanjut
+
+Pengujian ulang v0.3 dan validasi akhir manusia masih perlu diselesaikan. Revisi v0.3 dapat diperiksa pada [branch pengembangan P-V01](https://github.com/athus1104/kipp-triune-academic-commons/blob/tim-09/05-03-01-visual-designer/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd).

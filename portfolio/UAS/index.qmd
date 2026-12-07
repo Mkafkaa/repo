@@ -3,22 +3,67 @@ title: "Portfolio UAS — KIPP Triune Academic Commons"
 status: "Belum dimulai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+## Identitas mahasiswa
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Nama:** Muhammad Kafka Ghaisan Yusuf
 
+**NIM:** 18225107
+
+**Tim:** Tim 09
+
+**Mata kuliah:** II2100 — KIPP
+
+**Tema:** 05 — AI for Visualization & Presentation
+
+**Periode:** Desember 2026
+
+**Peran utama:** Prompt Developer — Scientific Visual Designer (P-V01)
+
+**Peran pendukung:** Workflow Visualization Agent
+
+**Repositori resmi:** [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons)
+
+## Anggota Tim 09
+
+- Azka Atha'Us Salam — Leader dan Case Study
+- Natasha Aurellia — Knowledge
+- Sarah Christine R. Tambunan — Skill dan koordinator uji pengguna
+- Obert Chandra — Case Study dan Quality Assurance
+- Muhammad Kafka Ghaisan Yusuf — Prompt Developer
+
+## Ringkasan kontribusi
+
+Mengembangkan Scientific Visual Designer melalui workflow PUDAL untuk membantu mahasiswa merancang visualisasi ilmiah yang akurat, informatif, dan dapat diverifikasi.
+
+Pengembangan mencakup pengujian baseline, empat skenario awal, pengujian ulang v0.2, dan revisi v0.3 berdasarkan masukan peer review Tim 10.
+
+## Portfolio UAS
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 
+## Bukti kontribusi utama
+
+| Kontribusi | Bukti | Status |
+| --- | --- | --- |
+| Scientific Visual Designer | [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) | Merged |
+| Issue P-V01 | [Issue #49](https://github.com/azral1962/kipp-triune-academic-commons/issues/49) | Terdokumentasi |
+| Visualization Agent | [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) | Merged |
+| Case C-V01 | [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) | Merged |
+| Peer review Tim 08 | [PR #33](https://github.com/azral1962/kipp-triune-academic-commons/pull/33) | Review diberikan; PR merged |
+| Learning Path Tema 05 | [PR #55](https://github.com/azral1962/kipp-triune-academic-commons/pull/55) | Merged |
+
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] ID penugasan, Issue, PR, dan kontribusi dapat ditelusuri.
+- [x] Review tim lain, uji pengguna, dan revisi telah didokumentasikan.
+- [x] Refleksi individu tersedia.
+- [ ] Pengujian ulang P-V01 v0.3 dan validasi akhir dikonfirmasi.
+- [ ] Paper TAIDA dan slide deck tersedia melalui tautan portfolio.
+- [ ] Bukti dan masukan showcase didokumentasikan.
+- [ ] Seluruh tautan diperiksa dan data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

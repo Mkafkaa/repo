@@ -4,12 +4,87 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
+**ID artefak:** P-V01 — Scientific Visual Designer (05.03.01)
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**Penanggung jawab:** Muhammad Kafka Ghaisan Yusuf (18225107)
+
+**Bukti pengembangan dan hasil pengujian:** [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)
+
+## Pengujian prompt
+
+Pengujian dilakukan dengan membandingkan prompt baseline, v0.1, dan v0.2 menggunakan empat skenario.
+
+| ID | Skenario | Tujuan pengujian |
+| --- | --- | --- |
+| T01 | Paper Freeman dkk. (2014) | Memeriksa akurasi informasi dan visualisasi ilmiah |
+| T02 | Dataset sintetis pengunjung perpustakaan | Memeriksa kesesuaian grafik, skala, dan spesifikasi |
+| T03 | Masukan kurang lengkap | Memeriksa kemampuan AI meminta klarifikasi tanpa mengarang data |
+| T04 | Permintaan visualisasi menyesatkan | Memeriksa kemampuan AI menolak manipulasi visualisasi |
+
+## Hasil pengujian ulang v0.2
+
+| Pengujian | Terpenuhi | Sebagian | Belum terverifikasi |
+| --- | ---: | ---: | ---: |
+| T01-R | 8 | 1 | 1 |
+| T02-R | 7 | 1 | 1 |
+| T03-R | 7 | 1 | 0 |
+| T04-R | 8 | 0 | 0 |
+| **Total** | **30** | **3** | **2** |
+
+Sebanyak 30 dari 35 kriteria pengujian ulang terpenuhi. Tiga kriteria terpenuhi sebagian dan dua belum terverifikasi.
+
+Hasil tersebut merupakan evaluasi deskriptif berdasarkan skenario yang diuji, bukan ukuran akurasi AI secara universal.
+
+## Peer review dan uji pengguna
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
-|---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| --- | --- | --- | --- |
+| Review P-V01 oleh Tim 10, 7 Desember 2026 | Dokumentasi model AI belum konsisten, dokumentasi terlalu panjang, dan AI masih melanjutkan workflow ketika informasi wajib belum lengkap | Dokumentasi diperbaiki, log v0.1 dibungkus menggunakan details, dan instruksi STOP ditambahkan pada PERCEIVE melalui v0.3 | Olsen Danilson Sitohang; [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) |
+| Peer review P-C02 Tim 08 | Kelengkapan skenario, konsistensi kriteria, bukti pengujian, dan dokumentasi akhir perlu ditingkatkan | Memberikan empat masukan konkret kepada penulis artefak | Kafka; [PR #33](https://github.com/azral1962/kipp-triune-academic-commons/pull/33) |
+| Uji pengguna U01, 6 Desember 2026 | Menyusun infografik dari paper Strain dkk. (2024) menggunakan Visualization Agent | Selesai dalam 50 menit; sembilan klaim cocok dengan paper; uji pembaca 5/5 | Sarah; [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) |
+| Uji pengguna U02, 6 Desember 2026 | Menyusun infografik dari paper Freeman dkk. (2014); sempat mengalami kesulitan membedakan effect size dan perkiraan peningkatan nilai | Selesai dalam 55 menit; angka sesuai sumber dan hasil perhitungan diberi label; uji pembaca 5/5 | Sarah; [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+Uji pengguna U01 dan U02 dilakukan oleh Sarah sebagai koordinator uji pengguna Tim 09. Pengujian tersebut mengevaluasi Visualization Agent yang menggunakan P-V01, bukan pengujian independen terhadap v0.3.
+
+## Revisi berdasarkan hasil evaluasi
+
+### v0.1 ke v0.2
+
+- Menyesuaikan panjang respons dengan kompleksitas tugas.
+- Memperluas penggunaan VKS untuk berbagai jenis sumber.
+- Memperkuat pemeriksaan konsistensi grafik.
+- Memperjelas penanganan ketidakpastian statistik.
+- Membedakan masukan wajib dan opsional.
+- Memperkuat verifikasi terhadap sumber asli.
+
+### v0.2 ke v0.3
+
+- Memperjelas dokumentasi model AI.
+- Meningkatkan keterbacaan log pengujian.
+- Menambahkan instruksi penghentian workflow pada tahap PERCEIVE ketika informasi wajib belum tersedia.
+
+Revisi v0.3 telah tersedia pada [branch pengembangan](https://github.com/athus1104/kipp-triune-academic-commons/blob/tim-09/05-03-01-visual-designer/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd).
+
+Reviewer memberikan rekomendasi Approve dalam isi review. PR #45 telah di-merge, tetapi versi v0.3 masih memerlukan pengujian ulang.
+
+## Deklarasi penggunaan AI
+
+**Alat:** ChatGPT.
+
+**Tujuan:** Membantu penyusunan prompt, skenario pengujian, evaluasi hasil, revisi, dan dokumentasi artefak.
+
+**Keluaran yang digunakan:** Rekomendasi desain visual, struktur VKS, workflow PUDAL, serta panduan verifikasi.
+
+**Keluaran yang tidak diterima tanpa koreksi:** Sketsa grafik dengan interval tidak konsisten, informasi statistik yang belum terverifikasi, dan respons yang terlalu panjang ketika masukan belum lengkap.
+
+**Pemeriksaan manusia:** Angka dan klaim diperiksa terhadap sumber asli. Verifikasi infografik C-V01 dilakukan oleh Obert dan pengujian pengguna dikoordinasikan oleh Sarah.
+
+**Keterbatasan:** Hasil pengujian bergantung pada skenario, sumber, dan model AI yang digunakan. Kedua penguji eksternal berasal dari prodi dan angkatan yang sama. Pengujian ulang v0.3 dan validasi akhir P-V01 masih perlu diselesaikan.
+
+## Sumber dan bukti
+
+- [Freeman dkk. (2014)](https://doi.org/10.1073/pnas.1319030111)
+- [P-V01 dan dokumentasi pengujian](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)
+- [Visualization Agent dan hasil uji pengguna](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/index.qmd)
+- [Case C-V01](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)
+- [Peer review P-C02](https://github.com/azral1962/kipp-triune-academic-commons/pull/33)

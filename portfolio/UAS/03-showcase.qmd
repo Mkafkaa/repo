@@ -4,7 +4,87 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+## AI Mengusulkan, Manusia Memverifikasi
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+Pengembangan Scientific Visual Designer untuk Visualisasi Ilmiah yang Akurat melalui Workflow PUDAL.
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+**Penyaji:** Muhammad Kafka Ghaisan Yusuf (18225107)
+
+**Tim:** Tim 09 — AI for Visualization & Presentation
+
+## Bahan showcase
+
+- [Scientific Visual Designer — P-V01](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)
+- [Issue pengembangan P-V01](https://github.com/azral1962/kipp-triune-academic-commons/issues/49)
+- [Visualization Agent](https://github.com/azral1962/kipp-triune-academic-commons/pull/11)
+- [Learning Path Tema 05](https://github.com/azral1962/kipp-triune-academic-commons/pull/55)
+- [Paper TAIDA — AI Mengusulkan, Manusia Memverifikasi](bukti/paper-taida-kafka.pdf)
+- [Slide Deck TAIDA — Presentasi 5 Menit](bukti/slide-taida-kafka.pdf)
+
+Paper TAIDA dan slide deck akan ditautkan setelah file PDF tersedia dalam folder bukti portfolio.
+
+## Tiga permasalahan utama
+
+### Problem yang penting
+
+Kesalahan informasi yang dihasilkan AI dapat tersebar kepada pembaca apabila dimasukkan ke dalam grafik, infografik, atau presentasi tanpa pemeriksaan.
+
+### Problem akademik
+
+Mahasiswa membutuhkan kemampuan memahami data, memilih jenis visualisasi yang sesuai, dan menjaga agar visualisasi tidak mengubah makna temuan penelitian.
+
+### Problem kontribusi
+
+Diperlukan prompt terbuka yang membantu mahasiswa merancang visualisasi ilmiah secara sistematis, transparan, dan dapat diverifikasi.
+
+## Pesan TAIDA
+
+| Komponen | Pesan showcase |
+| --- | --- |
+| Target | Membantu mahasiswa menghasilkan visualisasi ilmiah yang akurat dan dapat ditelusuri |
+| Audience | Mahasiswa S1 yang menggunakan AI untuk membuat grafik, infografik, dan presentasi |
+| Intent | Mendorong penggunaan AI sebagai pendamping, bukan penentu kebenaran ilmiah |
+| Design | Scientific Visual Designer dengan workflow PUDAL, VKS, dan audit dua arah |
+| Action | Mencoba P-V01 menggunakan paper ilmiah dan memverifikasi hasil terhadap sumber asli |
+
+## Demonstrasi artefak
+
+Demonstrasi dirancang menggunakan paper Freeman dkk. (2014), Active learning increases student performance in science, engineering, and mathematics.
+
+Tahapan penggunaan:
+
+1. Menyiapkan paper dan temuan yang ingin divisualisasikan.
+2. Menjalankan prompt Scientific Visual Designer.
+3. Mengidentifikasi kelengkapan informasi pada PERCEIVE.
+4. Menyusun Visual Knowledge Specification pada UNDERSTAND.
+5. Memilih alternatif visualisasi pada DECIDE.
+6. Merancang visualisasi pada ACT.
+7. Melakukan audit dua arah dan pemeriksaan manusia pada LEARN.
+
+## Hasil pengembangan
+
+- Empat skenario pengujian awal dan empat pengujian ulang terdokumentasi.
+- Pada v0.2, 30 dari 35 kriteria terpenuhi, tiga terpenuhi sebagian, dan dua belum terverifikasi.
+- Peer review Tim 10 menghasilkan tiga masukan yang ditindaklanjuti melalui pengembangan v0.3.
+- P-V01 digunakan sebagai komponen dalam Visualization Agent.
+- Dua pengguna eksternal berhasil menyelesaikan infografik menggunakan Agent Package dalam 50 dan 55 menit.
+
+## Peran Triune Intelligence
+
+**Individual Intelligence (II):** Memahami sumber, memeriksa angka, menentukan jenis visualisasi, dan mengambil keputusan secara mandiri.
+
+**Collective Intelligence (CI):** Melakukan wawancara pengguna, berkolaborasi dengan anggota kelompok, dan memperoleh masukan melalui peer review.
+
+**Artificial Intelligence (AI):** Membantu menyusun alternatif visualisasi, struktur informasi, panduan desain, dan daftar pemeriksaan dengan batas kewenangan yang jelas.
+
+## Masukan dan tindak lanjut
+
+Masukan peer review Olsen mencakup konsistensi dokumentasi, keterbacaan artefak, dan ketegasan instruksi PERCEIVE.
+
+Tindak lanjut telah disusun melalui v0.3. Pengujian ulang versi tersebut masih diperlukan.
+
+Pertanyaan dan masukan dari sesi showcase belum dicatat dan akan ditambahkan setelah kegiatan berlangsung.
+
+## Keterbatasan
+
+Keberhasilan pada skenario pengujian tertentu tidak menjamin AI selalu menghasilkan visualisasi yang benar. Pemeriksaan manusia tetap diperlukan sebelum visualisasi dipublikasikan.
