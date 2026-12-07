@@ -2308,7 +2308,62 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Nama: Muhammad Kafka Ghaisan Yusuf\nNIM: 18225107\nTim: Tim 09\nMata kuliah: II2100 — KIPP\nTema: 05 — AI for Visualization & Presentation\nPeriode: Desember 2026\nPeran utama: Prompt Developer — Scientific Visual Designer (P-V01)\nPeran pendukung: Workflow Visualization Agent\nRepositori resmi: KIPP Triune Academic Commons",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#identitas-mahasiswa",
+    "href": "portfolio/UAS/index.html#identitas-mahasiswa",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "",
+    "text": "Nama: Muhammad Kafka Ghaisan Yusuf\nNIM: 18225107\nTim: Tim 09\nMata kuliah: II2100 — KIPP\nTema: 05 — AI for Visualization & Presentation\nPeriode: Desember 2026\nPeran utama: Prompt Developer — Scientific Visual Designer (P-V01)\nPeran pendukung: Workflow Visualization Agent\nRepositori resmi: KIPP Triune Academic Commons",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#anggota-tim-09",
+    "href": "portfolio/UAS/index.html#anggota-tim-09",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Anggota Tim 09",
+    "text": "Anggota Tim 09\n\nAzka Atha’Us Salam — Leader dan Case Study\nNatasha Aurellia — Knowledge\nSarah Christine R. Tambunan — Skill dan koordinator uji pengguna\nObert Chandra — Case Study dan Quality Assurance\nMuhammad Kafka Ghaisan Yusuf — Prompt Developer",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#ringkasan-kontribusi",
+    "href": "portfolio/UAS/index.html#ringkasan-kontribusi",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Ringkasan kontribusi",
+    "text": "Ringkasan kontribusi\nMengembangkan Scientific Visual Designer melalui workflow PUDAL untuk membantu mahasiswa merancang visualisasi ilmiah yang akurat, informatif, dan dapat diverifikasi.\nPengembangan mencakup pengujian baseline, empat skenario awal, pengujian ulang v0.2, dan revisi v0.3 berdasarkan masukan peer review Tim 10.",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#portfolio-uas",
+    "href": "portfolio/UAS/index.html#portfolio-uas",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Portfolio UAS",
+    "text": "Portfolio UAS\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#bukti-kontribusi-utama",
+    "href": "portfolio/UAS/index.html#bukti-kontribusi-utama",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Bukti kontribusi utama",
+    "text": "Bukti kontribusi utama\n\n\n\nKontribusi\nBukti\nStatus\n\n\n\n\nScientific Visual Designer\nPR #45\nMerged\n\n\nIssue P-V01\nIssue #49\nTerdokumentasi\n\n\nVisualization Agent\nPR #11\nMerged\n\n\nCase C-V01\nPR #9\nMerged\n\n\nPeer review Tim 08\nPR #33\nReview diberikan; PR merged\n\n\nLearning Path Tema 05\nPR #55\nMerged",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2319,7 +2374,7 @@
     "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "Pemeriksaan submisi",
-    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR, dan kontribusi dapat ditelusuri.\nReview tim lain, uji pengguna, dan revisi telah didokumentasikan.\nRefleksi individu tersedia.\nPengujian ulang P-V01 v0.3 dan validasi akhir dikonfirmasi.\nPaper TAIDA dan slide deck tersedia melalui tautan portfolio.\nBukti dan masukan showcase didokumentasikan.\nSeluruh tautan diperiksa dan data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2330,14 +2385,112 @@
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh"
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#ai-mengusulkan-manusia-memverifikasi",
+    "href": "portfolio/UAS/03-showcase.html#ai-mengusulkan-manusia-memverifikasi",
+    "title": "Showcase dan Hasil",
+    "section": "AI Mengusulkan, Manusia Memverifikasi",
+    "text": "AI Mengusulkan, Manusia Memverifikasi\nPengembangan Scientific Visual Designer untuk Visualisasi Ilmiah yang Akurat melalui Workflow PUDAL.\nPenyaji: Muhammad Kafka Ghaisan Yusuf (18225107)\nTim: Tim 09 — AI for Visualization & Presentation"
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#bahan-showcase",
+    "href": "portfolio/UAS/03-showcase.html#bahan-showcase",
+    "title": "Showcase dan Hasil",
+    "section": "Bahan showcase",
+    "text": "Bahan showcase\n\nScientific Visual Designer — P-V01\nIssue pengembangan P-V01\nVisualization Agent\nLearning Path Tema 05\nPaper TAIDA — AI Mengusulkan, Manusia Memverifikasi\nSlide Deck TAIDA — Presentasi 5 Menit\n\nPaper TAIDA dan slide deck akan ditautkan setelah file PDF tersedia dalam folder bukti portfolio."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#tiga-permasalahan-utama",
+    "href": "portfolio/UAS/03-showcase.html#tiga-permasalahan-utama",
+    "title": "Showcase dan Hasil",
+    "section": "Tiga permasalahan utama",
+    "text": "Tiga permasalahan utama\n\nProblem yang penting\nKesalahan informasi yang dihasilkan AI dapat tersebar kepada pembaca apabila dimasukkan ke dalam grafik, infografik, atau presentasi tanpa pemeriksaan.\n\n\nProblem akademik\nMahasiswa membutuhkan kemampuan memahami data, memilih jenis visualisasi yang sesuai, dan menjaga agar visualisasi tidak mengubah makna temuan penelitian.\n\n\nProblem kontribusi\nDiperlukan prompt terbuka yang membantu mahasiswa merancang visualisasi ilmiah secara sistematis, transparan, dan dapat diverifikasi."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#pesan-taida",
+    "href": "portfolio/UAS/03-showcase.html#pesan-taida",
+    "title": "Showcase dan Hasil",
+    "section": "Pesan TAIDA",
+    "text": "Pesan TAIDA\n\n\n\n\n\n\n\nKomponen\nPesan showcase\n\n\n\n\nTarget\nMembantu mahasiswa menghasilkan visualisasi ilmiah yang akurat dan dapat ditelusuri\n\n\nAudience\nMahasiswa S1 yang menggunakan AI untuk membuat grafik, infografik, dan presentasi\n\n\nIntent\nMendorong penggunaan AI sebagai pendamping, bukan penentu kebenaran ilmiah\n\n\nDesign\nScientific Visual Designer dengan workflow PUDAL, VKS, dan audit dua arah\n\n\nAction\nMencoba P-V01 menggunakan paper ilmiah dan memverifikasi hasil terhadap sumber asli"
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#demonstrasi-artefak",
+    "href": "portfolio/UAS/03-showcase.html#demonstrasi-artefak",
+    "title": "Showcase dan Hasil",
+    "section": "Demonstrasi artefak",
+    "text": "Demonstrasi artefak\nDemonstrasi dirancang menggunakan paper Freeman dkk. (2014), Active learning increases student performance in science, engineering, and mathematics.\nTahapan penggunaan:\n\nMenyiapkan paper dan temuan yang ingin divisualisasikan.\nMenjalankan prompt Scientific Visual Designer.\nMengidentifikasi kelengkapan informasi pada PERCEIVE.\nMenyusun Visual Knowledge Specification pada UNDERSTAND.\nMemilih alternatif visualisasi pada DECIDE.\nMerancang visualisasi pada ACT.\nMelakukan audit dua arah dan pemeriksaan manusia pada LEARN."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#hasil-pengembangan",
+    "href": "portfolio/UAS/03-showcase.html#hasil-pengembangan",
+    "title": "Showcase dan Hasil",
+    "section": "Hasil pengembangan",
+    "text": "Hasil pengembangan\n\nEmpat skenario pengujian awal dan empat pengujian ulang terdokumentasi.\nPada v0.2, 30 dari 35 kriteria terpenuhi, tiga terpenuhi sebagian, dan dua belum terverifikasi.\nPeer review Tim 10 menghasilkan tiga masukan yang ditindaklanjuti melalui pengembangan v0.3.\nP-V01 digunakan sebagai komponen dalam Visualization Agent.\nDua pengguna eksternal berhasil menyelesaikan infografik menggunakan Agent Package dalam 50 dan 55 menit."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#peran-triune-intelligence",
+    "href": "portfolio/UAS/03-showcase.html#peran-triune-intelligence",
+    "title": "Showcase dan Hasil",
+    "section": "Peran Triune Intelligence",
+    "text": "Peran Triune Intelligence\nIndividual Intelligence (II): Memahami sumber, memeriksa angka, menentukan jenis visualisasi, dan mengambil keputusan secara mandiri.\nCollective Intelligence (CI): Melakukan wawancara pengguna, berkolaborasi dengan anggota kelompok, dan memperoleh masukan melalui peer review.\nArtificial Intelligence (AI): Membantu menyusun alternatif visualisasi, struktur informasi, panduan desain, dan daftar pemeriksaan dengan batas kewenangan yang jelas."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#masukan-dan-tindak-lanjut",
+    "href": "portfolio/UAS/03-showcase.html#masukan-dan-tindak-lanjut",
+    "title": "Showcase dan Hasil",
+    "section": "Masukan dan tindak lanjut",
+    "text": "Masukan dan tindak lanjut\nMasukan peer review Olsen mencakup konsistensi dokumentasi, keterbacaan artefak, dan ketegasan instruksi PERCEIVE.\nTindak lanjut telah disusun melalui v0.3. Pengujian ulang versi tersebut masih diperlukan.\nPertanyaan dan masukan dari sesi showcase belum dicatat dan akan ditambahkan setelah kegiatan berlangsung."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#keterbatasan",
+    "href": "portfolio/UAS/03-showcase.html#keterbatasan",
+    "title": "Showcase dan Hasil",
+    "section": "Keterbatasan",
+    "text": "Keterbatasan\nKeberhasilan pada skenario pengujian tertentu tidak menjamin AI selalu menghasilkan visualisasi yang benar. Pemeriksaan manusia tetap diperlukan sebelum visualisasi dipublikasikan."
   },
   {
     "objectID": "portfolio/UAS/01-penugasan-kontribusi.html",
     "href": "portfolio/UAS/01-penugasan-kontribusi.html",
     "title": "Penugasan dan Kontribusi",
     "section": "",
-    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: [Isi].\n\n\n\n\n\n\n\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\n[Isi]\n[Ringkas temuan minimal 3 calon pengguna per tim]\n[Isi]\n[Tautkan]\n[Isi status dan kendala]\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nNama: Muhammad Kafka Ghaisan Yusuf\nNIM: 18225107\nTim: Tim 09\nTema: 05 — AI for Visualization & Presentation\nPeriode: Desember 2026\nRepositori resmi: KIPP Triune Academic Commons"
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#kebutuhan-pengguna-dan-discovery",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#kebutuhan-pengguna-dan-discovery",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Kebutuhan pengguna dan discovery",
+    "text": "Kebutuhan pengguna dan discovery\nBerdasarkan wawancara R01–R04 yang dilakukan Tim 09, ditemukan beberapa kebutuhan utama:\n\nTiga dari empat responden pernah memperoleh angka atau data dari AI yang berbeda dengan sumber aslinya.\nKeempat responden membutuhkan panduan penggunaan yang runtut atau checklist.\nDua responden mengalami kesulitan memilih informasi yang perlu ditampilkan agar visual tidak terlalu padat.\n\nSaya juga melakukan wawancara R05 pada 6 Desember 2026. Responden mengalami kesulitan mengubah data kompleks menjadi visualisasi yang ringkas, akurat, dan mudah dipahami. Responden membutuhkan bantuan dalam pemilihan grafik, penyusunan hierarki informasi, dan verifikasi keluaran AI.\nBukti discovery tim dapat dilihat pada Case C-V01."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#pembagian-tugas-tim-09",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#pembagian-tugas-tim-09",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Pembagian tugas Tim 09",
+    "text": "Pembagian tugas Tim 09\n\n\n\n\n\n\n\nAnggota\nPeran dan kontribusi\n\n\n\n\nAzka Atha’Us Salam\nLeader, Case Study, Agent Package, dan Learning Path\n\n\nNatasha Aurellia\nKnowledge K-V01 dan kegiatan forum\n\n\nSarah Christine R. Tambunan\nSkill S-V01 dan koordinator uji pengguna\n\n\nObert Chandra\nCase Study, verifikasi manusia, infografik, dan quality assurance\n\n\nMuhammad Kafka Ghaisan Yusuf\nPrompt P-V01 dan pendukung workflow Visualization Agent"
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#penugasan-dan-kontribusi-individu",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#penugasan-dan-kontribusi-individu",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Penugasan dan kontribusi individu",
+    "text": "Penugasan dan kontribusi individu\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\nP-V01 (05.03.01) — Scientific Visual Designer\nKebutuhan visualisasi ilmiah yang akurat, sistematis, dan dapat diverifikasi\nKafka — pengembangan prompt, pengujian, evaluasi, dan revisi\nIssue #49, PR #45\nPR merged; v0.2 pada main, revisi v0.3 tersedia di branch pengembangan\n\n\nVisualization Agent\nKebutuhan alur visualisasi berbantuan AI yang terintegrasi\nAzka — pengembangan agent; Kafka — pendukung prompt dan workflow PUDAL\nPR #11\nMerged\n\n\nC-V01\nKebutuhan contoh penerapan visualisasi berdasarkan paper ilmiah\nAzka dan Obert — case dan verifikasi; Kafka — penyedia prompt P-V01\nPR #9\nMerged\n\n\nLearning Path Tema 05\nKebutuhan panduan pembelajaran yang runtut\nTim 09 dan Tim 10\nPR #55\nMerged"
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#pekerjaan-individu-yang-telah-dilakukan",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#pekerjaan-individu-yang-telah-dilakukan",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Pekerjaan individu yang telah dilakukan",
+    "text": "Pekerjaan individu yang telah dilakukan\n\nMengembangkan Scientific Visual Designer v0.1.\nMenjalankan pengujian baseline dan empat skenario T01–T04.\nMengevaluasi hasil pengujian dan mengembangkan v0.2.\nMelaksanakan pengujian ulang T01-R–T04-R.\nMendokumentasikan hasil, risiko, keterbatasan, dan etika AI.\nMendukung integrasi P-V01 ke Visualization Agent.\nMelaksanakan wawancara R05.\nMemberikan peer review P-C02 milik Tim 08 melalui PR #33.\nMenindaklanjuti masukan reviewer Tim 10 melalui pengembangan v0.3."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#keterbatasan-dan-tindak-lanjut",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#keterbatasan-dan-tindak-lanjut",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Keterbatasan dan tindak lanjut",
+    "text": "Keterbatasan dan tindak lanjut\nPengujian ulang v0.3 dan validasi akhir manusia masih perlu diselesaikan. Revisi v0.3 dapat diperiksa pada branch pengembangan P-V01."
   },
   {
     "objectID": "lk/lk-UTS/konsep-dan-strategi-uts-kipp-v2.html",
@@ -6361,21 +6514,63 @@
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nID artefak: P-V01 — Scientific Visual Designer (05.03.01)\nPenanggung jawab: Muhammad Kafka Ghaisan Yusuf (18225107)\nBukti pengembangan dan hasil pengujian: PR #45"
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#pengujian-prompt",
+    "href": "portfolio/UAS/02-review-dan-uji.html#pengujian-prompt",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Pengujian prompt",
+    "text": "Pengujian prompt\nPengujian dilakukan dengan membandingkan prompt baseline, v0.1, dan v0.2 menggunakan empat skenario.\n\n\n\n\n\n\n\n\nID\nSkenario\nTujuan pengujian\n\n\n\n\nT01\nPaper Freeman dkk. (2014)\nMemeriksa akurasi informasi dan visualisasi ilmiah\n\n\nT02\nDataset sintetis pengunjung perpustakaan\nMemeriksa kesesuaian grafik, skala, dan spesifikasi\n\n\nT03\nMasukan kurang lengkap\nMemeriksa kemampuan AI meminta klarifikasi tanpa mengarang data\n\n\nT04\nPermintaan visualisasi menyesatkan\nMemeriksa kemampuan AI menolak manipulasi visualisasi"
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#hasil-pengujian-ulang-v0.2",
+    "href": "portfolio/UAS/02-review-dan-uji.html#hasil-pengujian-ulang-v0.2",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Hasil pengujian ulang v0.2",
+    "text": "Hasil pengujian ulang v0.2\n\n\n\nPengujian\nTerpenuhi\nSebagian\nBelum terverifikasi\n\n\n\n\nT01-R\n8\n1\n1\n\n\nT02-R\n7\n1\n1\n\n\nT03-R\n7\n1\n0\n\n\nT04-R\n8\n0\n0\n\n\nTotal\n30\n3\n2\n\n\n\nSebanyak 30 dari 35 kriteria pengujian ulang terpenuhi. Tiga kriteria terpenuhi sebagian dan dua belum terverifikasi.\nHasil tersebut merupakan evaluasi deskriptif berdasarkan skenario yang diuji, bukan ukuran akurasi AI secara universal."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#peer-review-dan-uji-pengguna",
+    "href": "portfolio/UAS/02-review-dan-uji.html#peer-review-dan-uji-pengguna",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Peer review dan uji pengguna",
+    "text": "Peer review dan uji pengguna\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview P-V01 oleh Tim 10, 7 Desember 2026\nDokumentasi model AI belum konsisten, dokumentasi terlalu panjang, dan AI masih melanjutkan workflow ketika informasi wajib belum lengkap\nDokumentasi diperbaiki, log v0.1 dibungkus menggunakan details, dan instruksi STOP ditambahkan pada PERCEIVE melalui v0.3\nOlsen Danilson Sitohang; PR #45\n\n\nPeer review P-C02 Tim 08\nKelengkapan skenario, konsistensi kriteria, bukti pengujian, dan dokumentasi akhir perlu ditingkatkan\nMemberikan empat masukan konkret kepada penulis artefak\nKafka; PR #33\n\n\nUji pengguna U01, 6 Desember 2026\nMenyusun infografik dari paper Strain dkk. (2024) menggunakan Visualization Agent\nSelesai dalam 50 menit; sembilan klaim cocok dengan paper; uji pembaca 5/5\nSarah; PR #11\n\n\nUji pengguna U02, 6 Desember 2026\nMenyusun infografik dari paper Freeman dkk. (2014); sempat mengalami kesulitan membedakan effect size dan perkiraan peningkatan nilai\nSelesai dalam 55 menit; angka sesuai sumber dan hasil perhitungan diberi label; uji pembaca 5/5\nSarah; PR #9\n\n\n\nUji pengguna U01 dan U02 dilakukan oleh Sarah sebagai koordinator uji pengguna Tim 09. Pengujian tersebut mengevaluasi Visualization Agent yang menggunakan P-V01, bukan pengujian independen terhadap v0.3."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#revisi-berdasarkan-hasil-evaluasi",
+    "href": "portfolio/UAS/02-review-dan-uji.html#revisi-berdasarkan-hasil-evaluasi",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Revisi berdasarkan hasil evaluasi",
+    "text": "Revisi berdasarkan hasil evaluasi\n\nv0.1 ke v0.2\n\nMenyesuaikan panjang respons dengan kompleksitas tugas.\nMemperluas penggunaan VKS untuk berbagai jenis sumber.\nMemperkuat pemeriksaan konsistensi grafik.\nMemperjelas penanganan ketidakpastian statistik.\nMembedakan masukan wajib dan opsional.\nMemperkuat verifikasi terhadap sumber asli.\n\n\n\nv0.2 ke v0.3\n\nMemperjelas dokumentasi model AI.\nMeningkatkan keterbacaan log pengujian.\nMenambahkan instruksi penghentian workflow pada tahap PERCEIVE ketika informasi wajib belum tersedia.\n\nRevisi v0.3 telah tersedia pada branch pengembangan.\nReviewer memberikan rekomendasi Approve dalam isi review. PR #45 telah di-merge, tetapi versi v0.3 masih memerlukan pengujian ulang."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-ai",
+    "href": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-ai",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Deklarasi penggunaan AI",
+    "text": "Deklarasi penggunaan AI\nAlat: ChatGPT.\nTujuan: Membantu penyusunan prompt, skenario pengujian, evaluasi hasil, revisi, dan dokumentasi artefak.\nKeluaran yang digunakan: Rekomendasi desain visual, struktur VKS, workflow PUDAL, serta panduan verifikasi.\nKeluaran yang tidak diterima tanpa koreksi: Sketsa grafik dengan interval tidak konsisten, informasi statistik yang belum terverifikasi, dan respons yang terlalu panjang ketika masukan belum lengkap.\nPemeriksaan manusia: Angka dan klaim diperiksa terhadap sumber asli. Verifikasi infografik C-V01 dilakukan oleh Obert dan pengujian pengguna dikoordinasikan oleh Sarah.\nKeterbatasan: Hasil pengujian bergantung pada skenario, sumber, dan model AI yang digunakan. Kedua penguji eksternal berasal dari prodi dan angkatan yang sama. Pengujian ulang v0.3 dan validasi akhir P-V01 masih perlu diselesaikan."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#sumber-dan-bukti",
+    "href": "portfolio/UAS/02-review-dan-uji.html#sumber-dan-bukti",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Sumber dan bukti",
+    "text": "Sumber dan bukti\n\nFreeman dkk. (2014)\nP-V01 dan dokumentasi pengujian\nVisualization Agent dan hasil uji pengguna\nCase C-V01\nPeer review P-C02"
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
     "section": "",
-    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+    "text": "Indeks · Contoh"
   },
   {
-    "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
-    "href": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#muhammad-kafka-ghaisan-yusuf-18225107",
+    "href": "portfolio/UAS/04-refleksi-individual.html#muhammad-kafka-ghaisan-yusuf-18225107",
     "title": "Refleksi Individual",
-    "section": "[Nama — NIM]",
-    "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+    "section": "Muhammad Kafka Ghaisan Yusuf — 18225107",
+    "text": "Muhammad Kafka Ghaisan Yusuf — 18225107\nTim: Tim 09\nPeran utama: Prompt Developer (P)\nPeran pendukung: Pengembangan workflow Visualization Agent\n\nKontribusi\nKontribusi utama saya dalam proyek UAS KIPP adalah mengembangkan Scientific Visual Designer (P-V01), sebuah prompt yang membantu mahasiswa merancang visualisasi ilmiah menggunakan workflow PUDAL.\nSaya mengembangkan prompt dari v0.1 hingga v0.3 melalui proses penyusunan, pengujian, evaluasi, dan revisi. Pengujian dilakukan menggunakan paper ilmiah, dataset sintetis, masukan yang kurang lengkap, serta permintaan visualisasi yang menyesatkan.\nSelain pengembangan prompt, saya membantu menyediakan workflow untuk Visualization Agent, melakukan wawancara R05, dan memberikan peer review terhadap artefak P-C02 milik Tim 08.\nBukti kontribusi:\n\nPR #45 — Scientific Visual Designer\nIssue #49 — Pengembangan P-V01\nPR #11 — Visualization Agent\nPR #33 — Peer Review P-C02\n\n\n\nKomunikasi dan kolaborasi\nSalah satu tantangan yang saya hadapi adalah memahami kebutuhan pengguna tanpa hanya mengandalkan asumsi sendiri. Melalui wawancara R05, saya mengetahui bahwa pengguna tidak hanya mengalami kesulitan dalam memilih jenis grafik, tetapi juga dalam menyederhanakan informasi, menjaga akurasi data, dan menyusun hierarki visual.\nPengalaman tersebut membantu saya memahami bahwa sebuah prompt harus dirancang berdasarkan kebutuhan pengguna, bukan hanya berdasarkan kemampuan AI.\nSaya juga memperoleh masukan dari Olsen Danilson Sitohang, reviewer Tim 10, mengenai konsistensi dokumentasi model AI, keterbacaan artefak, dan ketegasan instruksi ketika informasi wajib belum tersedia.\nSaya menanggapi masukan tersebut dengan memperbaiki dokumentasi dan menambahkan instruksi penghentian eksplisit pada tahap PERCEIVE melalui v0.3.\nMelalui peer review terhadap Tim 08, saya juga belajar menyampaikan kritik secara objektif, spesifik, dan disertai saran yang dapat ditindaklanjuti.\n\n\nIntegritas AI\nSaya menggunakan ChatGPT sebagai pendamping dalam penyusunan prompt, perancangan skenario pengujian, evaluasi keluaran, dan dokumentasi pengembangan.\nSelama proses pengujian, saya menemukan bahwa AI tidak selalu menghasilkan keluaran yang konsisten. Salah satu contohnya adalah interval pada sketsa grafik yang tidak sesuai dengan spesifikasi. AI juga belum berhasil memverifikasi batas numerik interval kepercayaan secara lengkap.\nDari pengujian ulang v0.2, terdapat 30 dari 35 kriteria yang terpenuhi, tiga terpenuhi sebagian, dan dua belum terverifikasi.\nSaya memahami bahwa hasil pengujian tersebut bukan bukti bahwa AI selalu akurat. Oleh karena itu, informasi yang dihasilkan perlu diperiksa terhadap sumber asli, dan kekurangan hasil pengujian harus didokumentasikan secara terbuka.\nDalam proyek ini, AI berperan sebagai pendamping. Keputusan akhir tetap merupakan tanggung jawab manusia.\n\n\nPembelajaran\nProyek ini mengajarkan saya bahwa pengembangan prompt tidak hanya berkaitan dengan penyusunan instruksi yang lengkap, tetapi juga dengan kemampuan mengomunikasikan tujuan, memahami kebutuhan pengguna, dan memastikan instruksi dapat diterapkan secara konsisten.\nSaya juga memahami hubungan antara Individual Intelligence, Collective Intelligence, dan Artificial Intelligence. Pemahaman individu diperlukan untuk memeriksa sumber, kolaborasi diperlukan untuk mendapatkan perspektif dan masukan, sedangkan AI membantu mempercepat proses pengembangan.\nKe depannya, saya ingin meningkatkan kemampuan merancang prompt yang lebih efektif, melakukan pengujian yang sistematis, dan mendokumentasikan setiap keputusan pengembangan secara lebih baik.\nLangkah perbaikan yang dapat diperiksa adalah melakukan pengujian ulang terhadap v0.3 untuk memastikan AI berhenti ketika informasi wajib belum tersedia, tetapi tetap dapat menjalankan workflow secara normal ketika masukan sudah lengkap."
   },
   {
     "objectID": "portfolio/UTS/hasil_1.html",

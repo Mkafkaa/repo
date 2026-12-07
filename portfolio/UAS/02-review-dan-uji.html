@@ -269,8 +269,23 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#pengujian-prompt" id="toc-pengujian-prompt" class="nav-link active" data-scroll-target="#pengujian-prompt">Pengujian prompt</a></li>
+  <li><a href="#hasil-pengujian-ulang-v0.2" id="toc-hasil-pengujian-ulang-v0.2" class="nav-link" data-scroll-target="#hasil-pengujian-ulang-v0.2">Hasil pengujian ulang v0.2</a></li>
+  <li><a href="#peer-review-dan-uji-pengguna" id="toc-peer-review-dan-uji-pengguna" class="nav-link" data-scroll-target="#peer-review-dan-uji-pengguna">Peer review dan uji pengguna</a></li>
+  <li><a href="#revisi-berdasarkan-hasil-evaluasi" id="toc-revisi-berdasarkan-hasil-evaluasi" class="nav-link" data-scroll-target="#revisi-berdasarkan-hasil-evaluasi">Revisi berdasarkan hasil evaluasi</a>
+  <ul class="collapse">
+  <li><a href="#v0.1-ke-v0.2" id="toc-v0.1-ke-v0.2" class="nav-link" data-scroll-target="#v0.1-ke-v0.2">v0.1 ke v0.2</a></li>
+  <li><a href="#v0.2-ke-v0.3" id="toc-v0.2-ke-v0.3" class="nav-link" data-scroll-target="#v0.2-ke-v0.3">v0.2 ke v0.3</a></li>
+  </ul></li>
+  <li><a href="#deklarasi-penggunaan-ai" id="toc-deklarasi-penggunaan-ai" class="nav-link" data-scroll-target="#deklarasi-penggunaan-ai">Deklarasi penggunaan AI</a></li>
+  <li><a href="#sumber-dan-bukti" id="toc-sumber-dan-bukti" class="nav-link" data-scroll-target="#sumber-dan-bukti">Sumber dan bukti</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -295,14 +310,99 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak:</strong> P-V01 — Scientific Visual Designer (05.03.01)</p>
+<p><strong>Penanggung jawab:</strong> Muhammad Kafka Ghaisan Yusuf (18225107)</p>
+<p><strong>Bukti pengembangan dan hasil pengujian:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/45">PR #45</a></p>
+<section id="pengujian-prompt" class="level2">
+<h2 class="anchored" data-anchor-id="pengujian-prompt">Pengujian prompt</h2>
+<p>Pengujian dilakukan dengan membandingkan prompt baseline, v0.1, dan v0.2 menggunakan empat skenario.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Skenario</th>
+<th>Tujuan pengujian</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T01</td>
+<td>Paper Freeman dkk. (2014)</td>
+<td>Memeriksa akurasi informasi dan visualisasi ilmiah</td>
+</tr>
+<tr class="even">
+<td>T02</td>
+<td>Dataset sintetis pengunjung perpustakaan</td>
+<td>Memeriksa kesesuaian grafik, skala, dan spesifikasi</td>
+</tr>
+<tr class="odd">
+<td>T03</td>
+<td>Masukan kurang lengkap</td>
+<td>Memeriksa kemampuan AI meminta klarifikasi tanpa mengarang data</td>
+</tr>
+<tr class="even">
+<td>T04</td>
+<td>Permintaan visualisasi menyesatkan</td>
+<td>Memeriksa kemampuan AI menolak manipulasi visualisasi</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="hasil-pengujian-ulang-v0.2" class="level2">
+<h2 class="anchored" data-anchor-id="hasil-pengujian-ulang-v0.2">Hasil pengujian ulang v0.2</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Pengujian</th>
+<th style="text-align: right;">Terpenuhi</th>
+<th style="text-align: right;">Sebagian</th>
+<th style="text-align: right;">Belum terverifikasi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T01-R</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>T02-R</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>T03-R</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>T04-R</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>30</strong></td>
+<td style="text-align: right;"><strong>3</strong></td>
+<td style="text-align: right;"><strong>2</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Sebanyak 30 dari 35 kriteria pengujian ulang terpenuhi. Tiga kriteria terpenuhi sebagian dan dua belum terverifikasi.</p>
+<p>Hasil tersebut merupakan evaluasi deskriptif berdasarkan skenario yang diuji, bukan ukuran akurasi AI secara universal.</p>
+</section>
+<section id="peer-review-dan-uji-pengguna" class="level2">
+<h2 class="anchored" data-anchor-id="peer-review-dan-uji-pengguna">Peer review dan uji pengguna</h2>
+<table class="caption-top table">
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -313,22 +413,78 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Review P-V01 oleh Tim 10, 7 Desember 2026</td>
+<td>Dokumentasi model AI belum konsisten, dokumentasi terlalu panjang, dan AI masih melanjutkan workflow ketika informasi wajib belum lengkap</td>
+<td>Dokumentasi diperbaiki, log v0.1 dibungkus menggunakan details, dan instruksi STOP ditambahkan pada PERCEIVE melalui v0.3</td>
+<td>Olsen Danilson Sitohang; <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/45">PR #45</a></td>
 </tr>
 <tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Peer review P-C02 Tim 08</td>
+<td>Kelengkapan skenario, konsistensi kriteria, bukti pengujian, dan dokumentasi akhir perlu ditingkatkan</td>
+<td>Memberikan empat masukan konkret kepada penulis artefak</td>
+<td>Kafka; <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/33">PR #33</a></td>
+</tr>
+<tr class="odd">
+<td>Uji pengguna U01, 6 Desember 2026</td>
+<td>Menyusun infografik dari paper Strain dkk. (2024) menggunakan Visualization Agent</td>
+<td>Selesai dalam 50 menit; sembilan klaim cocok dengan paper; uji pembaca 5/5</td>
+<td>Sarah; <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/11">PR #11</a></td>
+</tr>
+<tr class="even">
+<td>Uji pengguna U02, 6 Desember 2026</td>
+<td>Menyusun infografik dari paper Freeman dkk. (2014); sempat mengalami kesulitan membedakan effect size dan perkiraan peningkatan nilai</td>
+<td>Selesai dalam 55 menit; angka sesuai sumber dan hasil perhitungan diberi label; uji pembaca 5/5</td>
+<td>Sarah; <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/9">PR #9</a></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<p>Uji pengguna U01 dan U02 dilakukan oleh Sarah sebagai koordinator uji pengguna Tim 09. Pengujian tersebut mengevaluasi Visualization Agent yang menggunakan P-V01, bukan pengujian independen terhadap v0.3.</p>
+</section>
+<section id="revisi-berdasarkan-hasil-evaluasi" class="level2">
+<h2 class="anchored" data-anchor-id="revisi-berdasarkan-hasil-evaluasi">Revisi berdasarkan hasil evaluasi</h2>
+<section id="v0.1-ke-v0.2" class="level3">
+<h3 class="anchored" data-anchor-id="v0.1-ke-v0.2">v0.1 ke v0.2</h3>
+<ul>
+<li>Menyesuaikan panjang respons dengan kompleksitas tugas.</li>
+<li>Memperluas penggunaan VKS untuk berbagai jenis sumber.</li>
+<li>Memperkuat pemeriksaan konsistensi grafik.</li>
+<li>Memperjelas penanganan ketidakpastian statistik.</li>
+<li>Membedakan masukan wajib dan opsional.</li>
+<li>Memperkuat verifikasi terhadap sumber asli.</li>
+</ul>
+</section>
+<section id="v0.2-ke-v0.3" class="level3">
+<h3 class="anchored" data-anchor-id="v0.2-ke-v0.3">v0.2 ke v0.3</h3>
+<ul>
+<li>Memperjelas dokumentasi model AI.</li>
+<li>Meningkatkan keterbacaan log pengujian.</li>
+<li>Menambahkan instruksi penghentian workflow pada tahap PERCEIVE ketika informasi wajib belum tersedia.</li>
+</ul>
+<p>Revisi v0.3 telah tersedia pada <a href="https://github.com/athus1104/kipp-triune-academic-commons/blob/tim-09/05-03-01-visual-designer/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd">branch pengembangan</a>.</p>
+<p>Reviewer memberikan rekomendasi Approve dalam isi review. PR #45 telah di-merge, tetapi versi v0.3 masih memerlukan pengujian ulang.</p>
+</section>
+</section>
+<section id="deklarasi-penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="deklarasi-penggunaan-ai">Deklarasi penggunaan AI</h2>
+<p><strong>Alat:</strong> ChatGPT.</p>
+<p><strong>Tujuan:</strong> Membantu penyusunan prompt, skenario pengujian, evaluasi hasil, revisi, dan dokumentasi artefak.</p>
+<p><strong>Keluaran yang digunakan:</strong> Rekomendasi desain visual, struktur VKS, workflow PUDAL, serta panduan verifikasi.</p>
+<p><strong>Keluaran yang tidak diterima tanpa koreksi:</strong> Sketsa grafik dengan interval tidak konsisten, informasi statistik yang belum terverifikasi, dan respons yang terlalu panjang ketika masukan belum lengkap.</p>
+<p><strong>Pemeriksaan manusia:</strong> Angka dan klaim diperiksa terhadap sumber asli. Verifikasi infografik C-V01 dilakukan oleh Obert dan pengujian pengguna dikoordinasikan oleh Sarah.</p>
+<p><strong>Keterbatasan:</strong> Hasil pengujian bergantung pada skenario, sumber, dan model AI yang digunakan. Kedua penguji eksternal berasal dari prodi dan angkatan yang sama. Pengujian ulang v0.3 dan validasi akhir P-V01 masih perlu diselesaikan.</p>
+</section>
+<section id="sumber-dan-bukti" class="level2">
+<h2 class="anchored" data-anchor-id="sumber-dan-bukti">Sumber dan bukti</h2>
+<ul>
+<li><a href="https://doi.org/10.1073/pnas.1319030111">Freeman dkk. (2014)</a></li>
+<li><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/45">P-V01 dan dokumentasi pengujian</a></li>
+<li><a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/index.qmd">Visualization Agent dan hasil uji pengguna</a></li>
+<li><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/9">Case C-V01</a></li>
+<li><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/33">Peer review P-C02</a></li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
