@@ -1,7 +1,7 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
+status: "Perlu verifikasi"
 self_score: "—"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
@@ -18,8 +18,102 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Persons:** Saya sebagai mahasiswa/fasilitator, Jon sebagai partner discovery (nama samaran), pembeli/penjual lain sebagai stakeholder yang belum diwawancarai, dan AI sebagai alat bantu penyusunan/analisis teks.
+
+**Objective:** Menggunakan AI untuk membantu struktur dan pemeriksaan konsistensi portfolio tanpa mendelegasikan fakta, interpretasi respons Jon, authority stakeholder, atau keputusan relationship kepada AI.
+
+**State awal:** Portfolio Weeks 9–11 memuat catatan bahwa AI membantu menata hasil interview, pengujian, dan negosiasi. Bukti prompt/output historis yang terpisah belum tersedia. Dalam penyusunan Week 12–15 ini, AI membantu membuat struktur dan sintesis berbasis file portfolio terdahulu; draft ini perlu ditinjau dan disahkan oleh saya sebelum dikumpulkan.
+
+## AI role dan human responsibility
+
+| Tugas | AI role | Human responsibility/authority |
+|---|---|---|
+| Merangkum informasi Weeks 9–11 | Synthesis assistant | Memeriksa kecocokan setiap klaim dengan chat/screenshot sumber |
+| Menyusun struktur portfolio Weeks 12–15 | Drafting assistant | Memastikan jawaban sesuai pengalaman pribadi dan template tugas |
+| Memetakan stakeholder yang belum diwawancarai | Membantu menyusun pertanyaan/hipotesis, bukan menetapkan jawaban | Mengundang mereka atau menandai state sebagai belum diketahui |
+| Menilai dissent, agreement, dan relationship | Tidak diberi authority untuk menetapkan niat/emosi orang | Membaca respons langsung dan meminta klarifikasi bila perlu |
+| Menyetujui artifact publik atau keputusan marketplace | Tidak digunakan | Saya dan pihak yang memiliki authority memutuskan setelah fact-check |
+
+## Prompt, output, dan human revision
+
+**Instruksi yang digunakan pada sesi penyusunan ini, diringkas:** Gunakan portfolio minggu sebelumnya dan contoh repository untuk melengkapi Week 12–15; isi bagian yang dapat didukung referensi; tandai informasi yang masih dibutuhkan dan cara memperolehnya; jangan mengklaim bukti yang tidak ada.
+
+**Output yang dihasilkan:** Draft portfolio yang menyusun community map, frames/options, public copy, AI boundaries, dan capstone storyline berdasarkan materi Weeks 9–11. Output membedakan fakta terdokumentasi dari hipotesis/rencana, serta menandai deliberasi komunitas, publikasi, dan observer feedback sebagai evidence yang belum tersedia.
+
+**Human revision yang wajib dilakukan sebelum submit:**
+
+| Area | Pemeriksaan/revisi manusia |
+|---|---|
+| Fakta marketplace | Cocokkan setiap klaim biaya, fitur, pembayaran, dan pengiriman dengan bukti aktual/sumber resmi; hapus klaim yang tidak didukung. |
+| Representasi Jon | Pertahankan nama samaran dan jangan menyatakan Jon mewakili semua penjual atau buyer. |
+| State stakeholder | Jangan menetapkan state kelompok yang belum diwawancarai; ubah setelah ada response langsung. |
+| Klaim performance | Bedakan rencana, draft, dan tindakan yang benar-benar terjadi; jangan mengubah copy publik menjadi klaim sudah terbit. |
+| Penilaian | Isi self-score setelah evidence, feedback, dan hasil action tersedia. |
+
+**Bukti AI:** Riwayat percakapan/perintah AI dalam sesi ini dapat dijadikan evidence penggunaan AI bila kebijakan mata kuliah mengizinkan. Belum ada lampiran export prompt/output atau catatan persetujuan manusia yang terpisah.
+
+**Informasi yang perlu dilengkapi:** nama alat/model dan tanggal, prompt persis, output yang benar-benar digunakan/ditolak, perubahan manusia, kebijakan dosen tentang AI, dan privacy check. Cara memenuhi: simpan export/screenshot sesi, buat tabel before/after singkat, hapus data pribadi dari prompt, dan tanyakan kepada dosen apakah disclosure ini memenuhi aturan. Jangan merekonstruksi prompt historis dari ingatan seolah-olah log asli.
+
+## Privacy, authority, risk, dan batas penggunaan
+
+- Gunakan nama samaran Jon; jangan memasukkan nama akun, nomor kontak, alamat, data transaksi, atau transcript penuh yang tidak diperlukan.
+- Screenshot Messenger yang berisi nama profil hanya boleh disertakan jika sesuai persetujuan dan kebijakan kelas; jika tidak, samarkan identitas secara konsisten tanpa mengubah isi pesan.
+- AI tidak berwenang mengarang pendapat buyer/komunitas, mengonfirmasi review, mengesahkan keamanan platform, atau menyetujui migrasi.
+- Risiko utama adalah hallucination, penyamarataan pengalaman Jon, pernyataan fakta/fitur yang usang, dan publikasi klaim yang tampak resmi.
+- Saya tidak menggunakan lebih banyak AI untuk menulis percakapan Jon, menciptakan respons publik, atau memutuskan rekomendasi. Untuk kebutuhan tersebut, sumber yang tepat adalah orang yang terlibat dan bukti langsung.
+
+## Evidence
+
+![Sumber percakapan: Jon menjelaskan desired state, risiko reputasi, dan bukti yang ia butuhkan.](../assets/evidence/screenshot/evidence-week9-1.png)
+
+![Sumber negosiasi: dissent Jon dan pilihan pilot terbatas.](../assets/evidence/screenshot/evidence-week10.png)
+
+Screenshot di atas adalah sumber evidence komunikasi manusia; bukan bukti prompt/output AI. Lampirkan export atau screenshot sesi AI dan catatan verifikasi manusia jika assessor meminta audit trail AI.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | AI adalah alat bantu bahasa/sintesis; saya tetap fasilitator dan pemilik keputusan. Jon adalah partner discovery, bukan data point untuk menggeneralisasi seluruh komunitas. |
+| Objective & state | Objective AI adalah membantu kejelasan tulisan. State dan kebutuhan target hanya dapat ditetapkan dari response manusia yang tersedia. |
+| Repertoire & language | AI membantu struktur, ringkasan, dan pengecekan klaim; prompt harus memerintahkan penandaan informasi yang tidak tersedia. |
+| Response & adaptation | Draft dibatasi dengan label evidence vs hipotesis dan kebutuhan verifikasi; hasil perlu diperiksa terhadap screenshot dan konteks asli. |
+| Agreement/action | AI tidak membuat agreement dengan Jon atau memberi approval publikasi. Pemilik keputusan adalah manusia yang berwenang. |
+| Relationship outcome | Penggunaan AI tidak menggantikan percakapan langsung; relationship judgment tetap berdasarkan respons dan feedback manusia. |
+
+## Penggunaan AI
+
+AI digunakan dalam penyusunan portfolio untuk sintesis dan drafting berdasarkan dokumen yang tersedia. Output diperiksa agar tidak mengubah rencana menjadi hasil nyata, tidak menganggap stakeholder yang belum diwawancarai telah setuju, dan tidak menulis feedback yang tidak tersedia. Pemeriksaan final dan penerimaan isi tetap tanggung jawab saya.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Belum ada feedback dosen/observer tentang penggunaan AI untuk dokumen Week 12–15.
+
+**Adaptation/replay:** Draft mempertahankan bagian yang ditopang referensi sebelumnya dan menandai bagian yang memerlukan interaksi atau evidence baru. Saya perlu mencocokkan ulang klaim dengan artefak sebelum finalisasi.
+
+**Next practice:** Simpan prompt/output yang benar-benar digunakan, buat change log singkat untuk revisi manusia, dan periksa kebijakan mata kuliah terkait pengungkapan AI serta privasi sebelum mengumpulkan.
+
+## Self-assessment
+
+Skor ditunda sampai prompt/output, human revision, privacy check, dan persetujuan final didokumentasikan.
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | — | Peran AI dan authority manusia dibedakan; perlu konfirmasi kebijakan dan disclosure. |
+| Objective & State | — | Objective penggunaan AI jelas; masih perlu audit trail. |
+| Repertoire, Language & AI | — | Role dan batas ditetapkan; prompt/output perlu dilampirkan dan diverifikasi. |
+| Response & Adaptation | — | Human revision direncanakan/dilakukan pada draft; change log formal belum tersedia. |
+| Agreement, Action & Relationship | — | AI tidak diberi authority; perlu bukti review manusia dan keputusan final. |
+
+**Total:** — / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

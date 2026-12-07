@@ -1,7 +1,7 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
+status: "Perlu evidence"
 self_score: "—"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
@@ -18,8 +18,99 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Public character:** Saya adalah mahasiswa/penjual yang berbagi catatan evaluasi awal sebagai pengguna, bukan juru bicara TOCO, penjual lain, atau komunitas diecast. Saya tidak memiliki authority untuk menjanjikan fitur, keamanan, biaya, atau hasil transaksi atas nama platform.
+
+**Target:** Penjual diecast yang sedang mempertimbangkan marketplace alternatif dan calon pembeli yang ingin memahami batas uji coba.
+
+**Objective:** Menyampaikan pengalaman awal secara ringkas dan terukur, mengundang pertanyaan/feedback, serta tidak mengubah hasil satu pengujian menjadi klaim rekomendasi umum.
+
+**TAIDA map:**
+
+| Tahap | Target signal yang diharapkan | Cara menilai |
+|---|---|---|
+| Attention | Pembaca mengenali dilema biaya dan kepercayaan | Apakah mereka berhenti/bertanya tentang masalah itu; belum ada data |
+| Interest | Pembaca meminta detail biaya, pembayaran, pengiriman, atau fitur | Catat pertanyaan nyata, bukan asumsi dari views |
+| Desire | Pembaca menyatakan kriteria mereka sendiri untuk alternatif | Kumpulkan komentar sukarela yang tidak memuat data pribadi |
+| Action | Pembaca memilih membaca sumber atau mengirim feedback | Catat klik/feedback agregat jika tersedia dan etis |
+
+Tahapan ini merupakan kerangka evaluasi, bukan klaim bahwa respons publik sudah terjadi.
+
+## Public artifact dan sumber evidence
+
+**Copy publik yang disiapkan:**
+
+> **Sedang mengevaluasi marketplace alternatif untuk jual-beli diecast.** Dalam uji awal bersama seorang penjual, kami memeriksa pencarian produk, alur pemesanan, opsi pembayaran/pengiriman, dan fitur penjual. Pengalaman awal ini belum membuktikan bahwa platform cocok untuk semua penjual atau buyer, dan belum membandingkan biaya total secara lengkap.
+>
+> Kriteria yang sedang kami cek: biaya aktual, keamanan dan kejelasan pembayaran/pengiriman, reputasi, kemudahan buyer, dan fitur penjual. Sebelum mempertimbangkan migrasi, kami akan membandingkan biaya, memeriksa review dari penjual dan pembeli, serta melakukan uji terbatas. Jika pernah menggunakan platform alternatif untuk transaksi diecast, silakan berbagi pengalaman tanpa menyertakan data pribadi. Ini catatan evaluasi pribadi, bukan promosi atau pernyataan resmi platform.
+
+**Status artifact:** Copy di atas adalah naskah untuk ditinjau sebelum publikasi; belum ada bukti bahwa ia telah dipublikasikan. Biaya aktual, review eksternal, dan hasil transaksi harus ditambahkan hanya setelah sumbernya benar-benar diverifikasi.
+
+**Sumber yang mendukung batas klaim:** Percakapan Jon tentang desired state dan threshold di Week 9; hasil pengujian fitur dan agreement di Week 10; dissent dan pilihan pilot di Week 11. Hasil pengujian merupakan pengalaman terbatas saya dan Jon, bukan audit independen atau statistik populasi.
+
+![Bukti threshold evaluasi: review penjual/pembeli, transaksi kecil, dan tabel perbandingan menjadi syarat sebelum rekomendasi.](../assets/evidence/screenshot/evidence-week9-1.png)
+
+![Bukti batas keputusan: Jon memilih pilot terbatas dan tidak menyetujui migrasi katalog penuh secara langsung.](../assets/evidence/screenshot/evidence-week11.png)
+
+## Context-collapse dan reputation check
+
+Copy dapat dibaca penjual, buyer, komunitas hobi, maupun pihak platform. Untuk mengurangi risiko salah tafsir:
+
+- Menjelaskan bahwa ini pengalaman awal dan catatan pribadi, bukan endorsement atau pengumuman resmi.
+- Tidak menyebut Jon dengan identitas asli atau menampilkan screenshot percakapan privat.
+- Tidak menyatakan bahwa TOCO lebih murah/lebih aman sebelum ada perbandingan biaya dan bukti yang memadai.
+- Memisahkan pengalaman fitur yang dilaporkan dari kesimpulan tentang kualitas atau keberhasilan penjualan.
+- Menghapus komentar atau detail yang membocorkan data pribadi; meminta izin sebelum mengutip pengalaman orang lain.
+
+## Response, correction, dan reputasi
+
+Belum ada bukti artefak dipublikasikan, respons publik, atau correction log; saya tidak mengklaim adanya engagement maupun perubahan persepsi. Jika pembaca menafsirkan copy sebagai jaminan keamanan atau klaim bahwa semua biaya lebih rendah, koreksi harus diterbitkan pada kanal yang sama dengan menyebut klaim yang diperbaiki, bukti pembatasnya, dan waktu koreksi. Simpan versi sebelum/sesudah dan respons yang relevan tanpa data pribadi.
+
+**Informasi yang perlu dilengkapi:** kanal dan tanggal publikasi, permalink/screenshot versi final, sumber untuk klaim faktual, respons audiens yang relevan, dan correction log (atau nyatakan tidak ada correction setelah memeriksa respons). Cara memenuhi: lakukan fact-check ke bukti transaksi/sumber resmi; minta izin sebelum kutip orang; terbitkan copy dengan batas pengalaman; simpan arsip post dan respons; jika ada salah tafsir, perbarui post dan catat perubahan serta alasannya.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya berbicara sebagai pengguna/mahasiswa yang mengevaluasi, bukan sebagai wakil resmi platform atau komunitas. |
+| Objective & state | Objective adalah mengundang pembaca memahami kriteria dan memberi feedback; state audiens belum terukur karena artifact belum dipublikasikan. |
+| Repertoire & language | Copy memakai bahasa sederhana, pengalaman terbatas, caveat, kriteria evaluasi, dan ajakan feedback yang tidak menekan. |
+| Response & adaptation | Belum ada respons publik; correction plan disiapkan tetapi belum dijalankan. |
+| Agreement/action | Action saat ini baru berupa naskah dan rencana publikasi. Tidak ada agreement publik yang dapat diklaim. |
+| Relationship outcome | Reputasi dijaga dengan batas representasi, anonimisasi, dan tidak membuat klaim absolut. Outcome nyata perlu diamati setelah publikasi. |
+
+## Penggunaan AI
+
+AI membantu merapikan copy dan memeriksa klaim yang berisiko terdengar absolut. Fakta, sumber, status publikasi, dan keputusan untuk menerbitkan tetap harus diverifikasi dan disetujui oleh saya. Saya tidak memasukkan transcript lengkap, identitas asli Jon, atau data pribadi pembeli ke dalam artifact.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Belum ada feedback publik yang dapat dilaporkan.
+
+**Adaptation/replay:** Sebelum publikasi, klaim promosi yang berpotensi berlebihan dibatasi menjadi pengalaman awal dan daftar kriteria yang masih perlu diuji. Adaptasi pascapublikasi menunggu respons nyata.
+
+**Next practice:** Tinjau sumber dan copy bersama seorang pembaca yang tidak terlibat dalam pengujian, publikasikan hanya setelah verifikasi, lalu simpan bukti publikasi, sumber, respons, serta correction jika ada.
+
+## Self-assessment
+
+Skor ditunda sampai artifact benar-benar dipublikasikan dan respons/correction (jika ada) didokumentasikan.
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | — | Public character dan batas authority dirumuskan; artifact belum terbit. |
+| Objective & State | — | Objective/TAIDA map tersedia; state audiens belum diobservasi. |
+| Repertoire, Language & AI | — | Copy dan context-collapse check tersedia; perlu final fact-check. |
+| Response & Adaptation | — | Belum ada respons publik atau correction. |
+| Agreement, Action & Relationship | — | Belum ada action publik dan outcome relationship yang terukur. |
+
+**Total:** — / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

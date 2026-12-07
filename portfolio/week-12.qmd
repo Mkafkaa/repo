@@ -1,7 +1,7 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
+status: "Perlu evidence"
 self_score: "—"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
@@ -18,8 +18,113 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Topik deliberasi:** Menentukan cara mengevaluasi marketplace alternatif untuk penjual diecast tanpa mengabaikan keamanan, kepercayaan pembeli, dan risiko komunitas. Konteks ini melanjutkan discovery bersama Jon dan pengujian awal TOCO pada Weeks 9–11.
+
+**Status performance:** Percakapan yang tersedia menunjukkan deliberasi antara saya dan Jon, tetapi belum menunjukkan forum atau konsultasi dengan komunitas diecast maupun pembeli lain. Karena itu, peta dan rancangan berikut adalah kerangka deliberasi; bukan klaim bahwa komunitas telah menyepakati atau menjalankan keputusan kolektif.
+
+**Objective:** Mengumpulkan perspektif yang berbeda dan menentukan uji coba terbatas dengan safeguard serta review yang disepakati para pihak yang terlibat.
+
+## Community person map
+
+| Kelompok/person | Fact yang tersedia | Story/value yang perlu diuji | Position/status |
+|---|---|---|---|
+| Jon, penjual diecast | Jon menyebut biaya admin dapat mengurangi profit dan menginginkan biaya lebih rendah tanpa kehilangan kepercayaan buyer. | Profit, harga wajar, keamanan, reputasi, dan kemudahan. | Mendukung eksplorasi alternatif; menolak migrasi katalog penuh sebelum risiko diperiksa. |
+| Penjual diecast lain | Belum ada wawancara atau bukti langsung di portfolio ini. | Mungkin memprioritaskan biaya, kemudahan migrasi stok, dan volume penjualan; ini hipotesis untuk ditanyakan. | Belum diketahui. |
+| Pembeli diecast | Jon menyatakan buyer perlu tetap percaya; belum ada respons langsung dari buyer yang tercatat. | Harga wajar, pembayaran/pengiriman aman, dan reputasi penjual/platform; perlu divalidasi langsung. | Belum diketahui. |
+| Komunitas hobi diecast | Belum ada konsultasi atau keputusan kolektif yang terdokumentasi. | Kepercayaan, reputasi antaranggota, dan kualitas rekomendasi; perlu diuji, bukan diasumsikan. | Belum diketahui. |
+| TOCO/platform | Pengujian yang dilaporkan Weeks 10–11 mencakup pencarian, pemesanan, pembayaran/pengiriman, dan fitur penjual. | Platform mengendalikan fitur, aturan, dan proses transaksi; pengguna tidak memiliki authority atas kebijakan platform. | Bukan peserta deliberasi yang tercatat; masukan/aturan resmi perlu dirujuk dari sumber platform. |
+
+**Power dan akses:** Jon memiliki pengalaman dan kewenangan atas keputusan tokonya. Pembeli memiliki kewenangan menerima/menolak transaksi. Saya berperan sebagai fasilitator/pengusul evaluasi, bukan wakil komunitas atau platform. Penjual dan pembeli lain belum terwakili dalam evidence saat ini; sebelum menyimpulkan “kepentingan komunitas”, mereka perlu diberi kesempatan bicara.
+
+## Fact, story, value, dan position
+
+- **Fact terdokumentasi:** Jon melaporkan biaya marketplace dapat mencapai sekitar 20%, memberi contoh harga diecast Rp200.000 menjadi Rp240.000, dan menginginkan alternatif yang lebih murah tetapi tetap dipercaya buyer. Pengujian awal TOCO dilaporkan menunjukkan pencarian relevan, alur pemesanan responsif, opsi pembayaran/pengiriman, serta fitur penjual yang mudah dieksplorasi.
+- **Story/interpretation:** “Marketplace dengan biaya lebih rendah akan membantu penjual mempertahankan profit.” Ini masuk akal sebagai hipotesis, tetapi belum membuktikan biaya total, kualitas transaksi, atau dampak pada penjualan.
+- **Value:** Profit dan harga wajar, keamanan transaksi, kepercayaan buyer, akses yang mudah, serta keputusan berdasarkan evidence.
+- **Position:** Jon memilih pilot terbatas daripada memindahkan seluruh katalog sekaligus. Position penjual lain dan pembeli masih perlu dikumpulkan.
+
+## Tiga frames dan lima options
+
+**Frames untuk diuji dalam deliberasi:**
+
+1. **Profit penjual:** apakah alternatif mengurangi biaya tanpa menciptakan biaya atau kerja tambahan yang menghapus manfaatnya?
+2. **Kepercayaan dan keselamatan buyer:** apakah pembeli memahami platform, pembayaran, pengiriman, dan proses bantuan jika terjadi masalah?
+3. **Uji coba bertanggung jawab:** bagaimana menguji manfaat dengan skala kecil, pembagian risiko yang jelas, dan kesempatan untuk berhenti?
+
+Frame ketiga menghindari framing “TOCO pasti lebih baik” atau “buyer menghambat perubahan”. Ketiga frame perlu diuji dengan suara penjual dan pembeli, bukan diputuskan oleh saya sendiri.
+
+**Options yang dapat dipertimbangkan:**
+
+1. Tetap menggunakan marketplace saat ini sambil mengumpulkan data biaya aktual.
+2. Membandingkan biaya, aturan, reputasi, pembayaran, dan pengiriman beberapa marketplace tanpa migrasi.
+3. Mencoba satu transaksi bernilai rendah sebagai pembeli, setelah memeriksa aturan serta biaya aktual.
+4. Membuka toko dan menjalankan pilot lima produk di marketplace alternatif, tanpa memindahkan seluruh katalog.
+5. Tidak melanjutkan alternatif tersebut jika threshold biaya, kepercayaan, atau keamanan tidak terpenuhi; evaluasi kembali setelah ada informasi baru.
+
+## Deliberation, safeguard, dan collective action
+
+**Evidence deliberasi yang tersedia:** Screenshot Weeks 10–11 mencatat dissent Jon terhadap migrasi penuh dan kesepakatan pilot lima produk selama tiga hari, dengan pemeriksaan pembayaran/pengiriman oleh saya, pemeriksaan fitur/data katalog oleh Jon, dan review pada Jumat. Percakapan ini adalah deliberasi dua orang; belum merupakan konsensus komunitas.
+
+**Sufficient agreement yang dapat diklaim:** Saya dan Jon setuju pada pilot terbatas sebagai langkah evaluasi. Tidak ada dasar untuk menyebutnya persetujuan penjual lain, buyer, atau komunitas.
+
+**Safeguard yang disepakati/diusulkan:** Jangan pindahkan seluruh katalog sebelum review; hentikan migrasi jika terdapat masalah pembayaran atau pengiriman; catat biaya total dan hasil uji; jangan mengumpulkan atau memublikasikan data pribadi buyer; bedakan hasil satu pilot dari bukti umum tentang platform.
+
+**Collective action dan review plan:** Action yang telah terdokumentasi terbatas pada pengujian fitur dan kesepakatan pilot antara saya dan Jon. Untuk melengkapi deliberasi komunitas, fasilitasi diskusi singkat dengan sekurangnya satu penjual lain dan satu buyer, catat posisi yang berbeda dengan persetujuan mereka, lalu tinjau hasil pilot dan umpan balik sebelum menyarankan keputusan yang lebih luas. Owner, tanggal, dan hasil review forum belum tersedia.
+
+**Informasi yang perlu dilengkapi:** tanggal/kanal diskusi, peserta dan persetujuan pencatatan, kontribusi langsung tiap kelompok, dissent/abstain, keputusan serta dasar sufficient agreement, owner/deadline action, dan hasil review. Penuhi dengan mengundang Jon, satu penjual lain, dan satu buyer; gunakan round-robin singkat; catat kata-kata penting atau notulen yang disetujui; kemudian lampirkan screenshot/notulen dan hasil review. Jangan menebak suara kelompok yang tidak hadir.
+
+## Evidence
+
+![Bukti dissent Jon dan kesepakatan pilot lima produk, pembagian tugas, serta review.](../assets/evidence/screenshot/evidence-week10.png)
+
+![Bukti threshold dan stop rule yang disepakati dalam evaluasi marketplace.](../assets/evidence/screenshot/evidence-week9-2.png)
+
+Screenshot mendukung kesepakatan interpersonal dan threshold pengujian. Belum ada undangan komunitas, daftar peserta, catatan round-robin, dissent dari kelompok lain, notulen, atau hasil review kolektif.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Jon adalah penjual yang memiliki direct experience; buyer dan penjual lain adalah stakeholder yang belum diwawancarai. Saya fasilitator, bukan juru bicara mereka. |
+| Objective & state | Objective adalah menilai alternatif secara aman. Jon bergerak dari concern/desire menuju action terbatas; state stakeholder lain belum diketahui. |
+| Repertoire & language | Tiga frame menghubungkan profit, kepercayaan, dan uji bertanggung jawab. Lima options menghindari pilihan palsu antara migrasi penuh dan tidak berubah. |
+| Response & adaptation | Dissent Jon mengubah usulan dari migrasi penuh menjadi pilot lima produk. |
+| Agreement/action | Ada agreement pilot antara saya dan Jon; belum ada sufficient agreement tingkat komunitas. |
+| Relationship outcome | Keberatan Jon dicatat dan diakomodasi melalui pilot serta stop rule. Kualitas hubungan dengan kelompok lain belum dapat dinilai karena belum ada interaksi langsung. |
+
+## Penggunaan AI
+
+AI digunakan untuk membantu menata peta dan memeriksa apakah fact, interpretation, serta posisi stakeholder dibedakan. AI tidak digunakan untuk menyimpulkan sikap buyer, penjual lain, atau komunitas yang belum diwawancarai. Saya tetap bertanggung jawab memeriksa sumber, batas representasi, dan keputusan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Jon menolak migrasi katalog penuh sebelum risiko transaksi dipahami dan memilih pilot lima produk.
+
+**Adaptation/replay:** Saya menerima dissent tersebut dan mengubah lingkup menjadi pilot terbatas dengan owner, stop rule, dan review. Belum ada feedback dari komunitas yang dapat dilaporkan.
+
+**Next practice:** Mengadakan deliberasi singkat yang mengundang Jon, satu penjual lain, dan sekurangnya satu buyer; meminta tiap peserta menyampaikan pengalaman, concern, dan option sebelum merumuskan keputusan.
+
+## Self-assessment
+
+Skor ditunda sampai deliberasi komunitas dan action/review plan benar-benar dilakukan. Skor saat ini akan memberi kesan seolah-olah bukti kelompok sudah tersedia.
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | — | Peta stakeholder tersedia; suara komunitas/buyer lain belum dikumpulkan. |
+| Objective & State | — | State Jon didukung chat; state peserta lain belum diketahui. |
+| Repertoire, Language & AI | — | Frames/options disiapkan; belum diuji dalam deliberasi komunitas. |
+| Response & Adaptation | — | Perubahan ke pilot didukung chat Jon; perlu bukti deliberasi yang lebih luas. |
+| Agreement, Action & Relationship | — | Agreement dua orang tersedia; belum ada sufficient agreement komunitas dan review kolektif. |
+
+**Total:** — / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
