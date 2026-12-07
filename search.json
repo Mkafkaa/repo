@@ -1146,7 +1146,7 @@
     "href": "portfolio/week-14.html#evidence-wajib",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1157,7 +1157,40 @@
     "href": "portfolio/week-14.html#konteks-performance",
     "title": "AI-Mediated Communication Design",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nPersons: Saya sebagai mahasiswa/fasilitator, Jon sebagai partner discovery (nama samaran), pembeli/penjual lain sebagai stakeholder yang belum diwawancarai, dan AI sebagai alat bantu penyusunan/analisis teks.\nObjective: Menggunakan AI untuk membantu struktur dan pemeriksaan konsistensi portfolio tanpa mendelegasikan fakta, interpretasi respons Jon, authority stakeholder, atau keputusan relationship kepada AI.\nState awal: Portfolio Weeks 9–11 memuat catatan bahwa AI membantu menata hasil interview, pengujian, dan negosiasi. Bukti prompt/output historis yang terpisah belum tersedia. Dalam penyusunan Week 12–15 ini, AI membantu membuat struktur dan sintesis berbasis file portfolio terdahulu; draft ini perlu ditinjau dan disahkan oleh saya sebelum dikumpulkan.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#ai-role-dan-human-responsibility",
+    "href": "portfolio/week-14.html#ai-role-dan-human-responsibility",
+    "title": "AI-Mediated Communication Design",
+    "section": "AI role dan human responsibility",
+    "text": "AI role dan human responsibility\n\n\n\n\n\n\n\n\nTugas\nAI role\nHuman responsibility/authority\n\n\n\n\nMerangkum informasi Weeks 9–11\nSynthesis assistant\nMemeriksa kecocokan setiap klaim dengan chat/screenshot sumber\n\n\nMenyusun struktur portfolio Weeks 12–15\nDrafting assistant\nMemastikan jawaban sesuai pengalaman pribadi dan template tugas\n\n\nMemetakan stakeholder yang belum diwawancarai\nMembantu menyusun pertanyaan/hipotesis, bukan menetapkan jawaban\nMengundang mereka atau menandai state sebagai belum diketahui\n\n\nMenilai dissent, agreement, dan relationship\nTidak diberi authority untuk menetapkan niat/emosi orang\nMembaca respons langsung dan meminta klarifikasi bila perlu\n\n\nMenyetujui artifact publik atau keputusan marketplace\nTidak digunakan\nSaya dan pihak yang memiliki authority memutuskan setelah fact-check",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#prompt-output-dan-human-revision",
+    "href": "portfolio/week-14.html#prompt-output-dan-human-revision",
+    "title": "AI-Mediated Communication Design",
+    "section": "Prompt, output, dan human revision",
+    "text": "Prompt, output, dan human revision\nInstruksi yang digunakan pada sesi penyusunan ini, diringkas: Gunakan portfolio minggu sebelumnya dan contoh repository untuk melengkapi Week 12–15; isi bagian yang dapat didukung referensi; tandai informasi yang masih dibutuhkan dan cara memperolehnya; jangan mengklaim bukti yang tidak ada.\nOutput yang dihasilkan: Draft portfolio yang menyusun community map, frames/options, public copy, AI boundaries, dan capstone storyline berdasarkan materi Weeks 9–11. Output membedakan fakta terdokumentasi dari hipotesis/rencana, serta menandai deliberasi komunitas, publikasi, dan observer feedback sebagai evidence yang belum tersedia.\nHuman revision yang wajib dilakukan sebelum submit:\n\n\n\n\n\n\n\nArea\nPemeriksaan/revisi manusia\n\n\n\n\nFakta marketplace\nCocokkan setiap klaim biaya, fitur, pembayaran, dan pengiriman dengan bukti aktual/sumber resmi; hapus klaim yang tidak didukung.\n\n\nRepresentasi Jon\nPertahankan nama samaran dan jangan menyatakan Jon mewakili semua penjual atau buyer.\n\n\nState stakeholder\nJangan menetapkan state kelompok yang belum diwawancarai; ubah setelah ada response langsung.\n\n\nKlaim performance\nBedakan rencana, draft, dan tindakan yang benar-benar terjadi; jangan mengubah copy publik menjadi klaim sudah terbit.\n\n\nPenilaian\nIsi self-score setelah evidence, feedback, dan hasil action tersedia.\n\n\n\nBukti AI: Riwayat percakapan/perintah AI dalam sesi ini dapat dijadikan evidence penggunaan AI bila kebijakan mata kuliah mengizinkan. Belum ada lampiran export prompt/output atau catatan persetujuan manusia yang terpisah.\nInformasi yang perlu dilengkapi: nama alat/model dan tanggal, prompt persis, output yang benar-benar digunakan/ditolak, perubahan manusia, kebijakan dosen tentang AI, dan privacy check. Cara memenuhi: simpan export/screenshot sesi, buat tabel before/after singkat, hapus data pribadi dari prompt, dan tanyakan kepada dosen apakah disclosure ini memenuhi aturan. Jangan merekonstruksi prompt historis dari ingatan seolah-olah log asli.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privacy-authority-risk-dan-batas-penggunaan",
+    "href": "portfolio/week-14.html#privacy-authority-risk-dan-batas-penggunaan",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privacy, authority, risk, dan batas penggunaan",
+    "text": "Privacy, authority, risk, dan batas penggunaan\n\nGunakan nama samaran Jon; jangan memasukkan nama akun, nomor kontak, alamat, data transaksi, atau transcript penuh yang tidak diperlukan.\nScreenshot Messenger yang berisi nama profil hanya boleh disertakan jika sesuai persetujuan dan kebijakan kelas; jika tidak, samarkan identitas secara konsisten tanpa mengubah isi pesan.\nAI tidak berwenang mengarang pendapat buyer/komunitas, mengonfirmasi review, mengesahkan keamanan platform, atau menyetujui migrasi.\nRisiko utama adalah hallucination, penyamarataan pengalaman Jon, pernyataan fakta/fitur yang usang, dan publikasi klaim yang tampak resmi.\nSaya tidak menggunakan lebih banyak AI untuk menulis percakapan Jon, menciptakan respons publik, atau memutuskan rekomendasi. Untuk kebutuhan tersebut, sumber yang tepat adalah orang yang terlibat dan bukti langsung.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1168,7 +1201,7 @@
     "href": "portfolio/week-14.html#evidence",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\n\n\nSumber percakapan: Jon menjelaskan desired state, risiko reputasi, dan bukti yang ia butuhkan.\n\n\n\n\n\nSumber negosiasi: dissent Jon dan pilihan pilot terbatas.\n\n\nScreenshot di atas adalah sumber evidence komunikasi manusia; bukan bukti prompt/output AI. Lampirkan export atau screenshot sesi AI dan catatan verifikasi manusia jika assessor meminta audit trail AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1179,7 +1212,7 @@
     "href": "portfolio/week-14.html#analisis-komunikasi",
     "title": "AI-Mediated Communication Design",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nAI adalah alat bantu bahasa/sintesis; saya tetap fasilitator dan pemilik keputusan. Jon adalah partner discovery, bukan data point untuk menggeneralisasi seluruh komunitas.\n\n\nObjective & state\nObjective AI adalah membantu kejelasan tulisan. State dan kebutuhan target hanya dapat ditetapkan dari response manusia yang tersedia.\n\n\nRepertoire & language\nAI membantu struktur, ringkasan, dan pengecekan klaim; prompt harus memerintahkan penandaan informasi yang tidak tersedia.\n\n\nResponse & adaptation\nDraft dibatasi dengan label evidence vs hipotesis dan kebutuhan verifikasi; hasil perlu diperiksa terhadap screenshot dan konteks asli.\n\n\nAgreement/action\nAI tidak membuat agreement dengan Jon atau memberi approval publikasi. Pemilik keputusan adalah manusia yang berwenang.\n\n\nRelationship outcome\nPenggunaan AI tidak menggantikan percakapan langsung; relationship judgment tetap berdasarkan respons dan feedback manusia.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1190,7 +1223,7 @@
     "href": "portfolio/week-14.html#penggunaan-ai",
     "title": "AI-Mediated Communication Design",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI digunakan dalam penyusunan portfolio untuk sintesis dan drafting berdasarkan dokumen yang tersedia. Output diperiksa agar tidak mengubah rencana menjadi hasil nyata, tidak menganggap stakeholder yang belum diwawancarai telah setuju, dan tidak menulis feedback yang tidak tersedia. Pemeriksaan final dan penerimaan isi tetap tanggung jawab saya.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1201,7 +1234,7 @@
     "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
     "title": "AI-Mediated Communication Design",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Belum ada feedback dosen/observer tentang penggunaan AI untuk dokumen Week 12–15.\nAdaptation/replay: Draft mempertahankan bagian yang ditopang referensi sebelumnya dan menandai bagian yang memerlukan interaksi atau evidence baru. Saya perlu mencocokkan ulang klaim dengan artefak sebelum finalisasi.\nNext practice: Simpan prompt/output yang benar-benar digunakan, buat change log singkat untuk revisi manusia, dan periksa kebijakan mata kuliah terkait pengungkapan AI serta privasi sebelum mengumpulkan.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1245,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\nSkor ditunda sampai prompt/output, human revision, privacy check, dan persetujuan final didokumentasikan.\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\nPeran AI dan authority manusia dibedakan; perlu konfirmasi kebijakan dan disclosure.\n\n\nObjective & State\n—\nObjective penggunaan AI jelas; masih perlu audit trail.\n\n\nRepertoire, Language & AI\n—\nRole dan batas ditetapkan; prompt/output perlu dilampirkan dan diverifikasi.\n\n\nResponse & Adaptation\n—\nHuman revision direncanakan/dilakukan pada draft; change log formal belum tersedia.\n\n\nAgreement, Action & Relationship\n—\nAI tidak diberi authority; perlu bukti review manusia dan keputusan final.\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20 Evidence yang mendukung: — Prioritas perbaikan: — Keputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1245,7 +1278,7 @@
     "href": "portfolio/week-12.html#evidence-wajib",
     "title": "Community Communication Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 12 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1256,7 +1289,51 @@
     "href": "portfolio/week-12.html#konteks-performance",
     "title": "Community Communication Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTopik deliberasi: Menentukan cara mengevaluasi marketplace alternatif untuk penjual diecast tanpa mengabaikan keamanan, kepercayaan pembeli, dan risiko komunitas. Konteks ini melanjutkan discovery bersama Jon dan pengujian awal TOCO pada Weeks 9–11.\nStatus performance: Percakapan yang tersedia menunjukkan deliberasi antara saya dan Jon, tetapi belum menunjukkan forum atau konsultasi dengan komunitas diecast maupun pembeli lain. Karena itu, peta dan rancangan berikut adalah kerangka deliberasi; bukan klaim bahwa komunitas telah menyepakati atau menjalankan keputusan kolektif.\nObjective: Mengumpulkan perspektif yang berbeda dan menentukan uji coba terbatas dengan safeguard serta review yang disepakati para pihak yang terlibat.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#community-person-map",
+    "href": "portfolio/week-12.html#community-person-map",
+    "title": "Community Communication Challenge",
+    "section": "Community person map",
+    "text": "Community person map\n\n\n\n\n\n\n\n\n\nKelompok/person\nFact yang tersedia\nStory/value yang perlu diuji\nPosition/status\n\n\n\n\nJon, penjual diecast\nJon menyebut biaya admin dapat mengurangi profit dan menginginkan biaya lebih rendah tanpa kehilangan kepercayaan buyer.\nProfit, harga wajar, keamanan, reputasi, dan kemudahan.\nMendukung eksplorasi alternatif; menolak migrasi katalog penuh sebelum risiko diperiksa.\n\n\nPenjual diecast lain\nBelum ada wawancara atau bukti langsung di portfolio ini.\nMungkin memprioritaskan biaya, kemudahan migrasi stok, dan volume penjualan; ini hipotesis untuk ditanyakan.\nBelum diketahui.\n\n\nPembeli diecast\nJon menyatakan buyer perlu tetap percaya; belum ada respons langsung dari buyer yang tercatat.\nHarga wajar, pembayaran/pengiriman aman, dan reputasi penjual/platform; perlu divalidasi langsung.\nBelum diketahui.\n\n\nKomunitas hobi diecast\nBelum ada konsultasi atau keputusan kolektif yang terdokumentasi.\nKepercayaan, reputasi antaranggota, dan kualitas rekomendasi; perlu diuji, bukan diasumsikan.\nBelum diketahui.\n\n\nTOCO/platform\nPengujian yang dilaporkan Weeks 10–11 mencakup pencarian, pemesanan, pembayaran/pengiriman, dan fitur penjual.\nPlatform mengendalikan fitur, aturan, dan proses transaksi; pengguna tidak memiliki authority atas kebijakan platform.\nBukan peserta deliberasi yang tercatat; masukan/aturan resmi perlu dirujuk dari sumber platform.\n\n\n\nPower dan akses: Jon memiliki pengalaman dan kewenangan atas keputusan tokonya. Pembeli memiliki kewenangan menerima/menolak transaksi. Saya berperan sebagai fasilitator/pengusul evaluasi, bukan wakil komunitas atau platform. Penjual dan pembeli lain belum terwakili dalam evidence saat ini; sebelum menyimpulkan “kepentingan komunitas”, mereka perlu diberi kesempatan bicara.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#fact-story-value-dan-position",
+    "href": "portfolio/week-12.html#fact-story-value-dan-position",
+    "title": "Community Communication Challenge",
+    "section": "Fact, story, value, dan position",
+    "text": "Fact, story, value, dan position\n\nFact terdokumentasi: Jon melaporkan biaya marketplace dapat mencapai sekitar 20%, memberi contoh harga diecast Rp200.000 menjadi Rp240.000, dan menginginkan alternatif yang lebih murah tetapi tetap dipercaya buyer. Pengujian awal TOCO dilaporkan menunjukkan pencarian relevan, alur pemesanan responsif, opsi pembayaran/pengiriman, serta fitur penjual yang mudah dieksplorasi.\nStory/interpretation: “Marketplace dengan biaya lebih rendah akan membantu penjual mempertahankan profit.” Ini masuk akal sebagai hipotesis, tetapi belum membuktikan biaya total, kualitas transaksi, atau dampak pada penjualan.\nValue: Profit dan harga wajar, keamanan transaksi, kepercayaan buyer, akses yang mudah, serta keputusan berdasarkan evidence.\nPosition: Jon memilih pilot terbatas daripada memindahkan seluruh katalog sekaligus. Position penjual lain dan pembeli masih perlu dikumpulkan.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#tiga-frames-dan-lima-options",
+    "href": "portfolio/week-12.html#tiga-frames-dan-lima-options",
+    "title": "Community Communication Challenge",
+    "section": "Tiga frames dan lima options",
+    "text": "Tiga frames dan lima options\nFrames untuk diuji dalam deliberasi:\n\nProfit penjual: apakah alternatif mengurangi biaya tanpa menciptakan biaya atau kerja tambahan yang menghapus manfaatnya?\nKepercayaan dan keselamatan buyer: apakah pembeli memahami platform, pembayaran, pengiriman, dan proses bantuan jika terjadi masalah?\nUji coba bertanggung jawab: bagaimana menguji manfaat dengan skala kecil, pembagian risiko yang jelas, dan kesempatan untuk berhenti?\n\nFrame ketiga menghindari framing “TOCO pasti lebih baik” atau “buyer menghambat perubahan”. Ketiga frame perlu diuji dengan suara penjual dan pembeli, bukan diputuskan oleh saya sendiri.\nOptions yang dapat dipertimbangkan:\n\nTetap menggunakan marketplace saat ini sambil mengumpulkan data biaya aktual.\nMembandingkan biaya, aturan, reputasi, pembayaran, dan pengiriman beberapa marketplace tanpa migrasi.\nMencoba satu transaksi bernilai rendah sebagai pembeli, setelah memeriksa aturan serta biaya aktual.\nMembuka toko dan menjalankan pilot lima produk di marketplace alternatif, tanpa memindahkan seluruh katalog.\nTidak melanjutkan alternatif tersebut jika threshold biaya, kepercayaan, atau keamanan tidak terpenuhi; evaluasi kembali setelah ada informasi baru.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#deliberation-safeguard-dan-collective-action",
+    "href": "portfolio/week-12.html#deliberation-safeguard-dan-collective-action",
+    "title": "Community Communication Challenge",
+    "section": "Deliberation, safeguard, dan collective action",
+    "text": "Deliberation, safeguard, dan collective action\nEvidence deliberasi yang tersedia: Screenshot Weeks 10–11 mencatat dissent Jon terhadap migrasi penuh dan kesepakatan pilot lima produk selama tiga hari, dengan pemeriksaan pembayaran/pengiriman oleh saya, pemeriksaan fitur/data katalog oleh Jon, dan review pada Jumat. Percakapan ini adalah deliberasi dua orang; belum merupakan konsensus komunitas.\nSufficient agreement yang dapat diklaim: Saya dan Jon setuju pada pilot terbatas sebagai langkah evaluasi. Tidak ada dasar untuk menyebutnya persetujuan penjual lain, buyer, atau komunitas.\nSafeguard yang disepakati/diusulkan: Jangan pindahkan seluruh katalog sebelum review; hentikan migrasi jika terdapat masalah pembayaran atau pengiriman; catat biaya total dan hasil uji; jangan mengumpulkan atau memublikasikan data pribadi buyer; bedakan hasil satu pilot dari bukti umum tentang platform.\nCollective action dan review plan: Action yang telah terdokumentasi terbatas pada pengujian fitur dan kesepakatan pilot antara saya dan Jon. Untuk melengkapi deliberasi komunitas, fasilitasi diskusi singkat dengan sekurangnya satu penjual lain dan satu buyer, catat posisi yang berbeda dengan persetujuan mereka, lalu tinjau hasil pilot dan umpan balik sebelum menyarankan keputusan yang lebih luas. Owner, tanggal, dan hasil review forum belum tersedia.\nInformasi yang perlu dilengkapi: tanggal/kanal diskusi, peserta dan persetujuan pencatatan, kontribusi langsung tiap kelompok, dissent/abstain, keputusan serta dasar sufficient agreement, owner/deadline action, dan hasil review. Penuhi dengan mengundang Jon, satu penjual lain, dan satu buyer; gunakan round-robin singkat; catat kata-kata penting atau notulen yang disetujui; kemudian lampirkan screenshot/notulen dan hasil review. Jangan menebak suara kelompok yang tidak hadir.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1267,7 +1344,7 @@
     "href": "portfolio/week-12.html#evidence",
     "title": "Community Communication Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\n\n\nBukti dissent Jon dan kesepakatan pilot lima produk, pembagian tugas, serta review.\n\n\n\n\n\nBukti threshold dan stop rule yang disepakati dalam evaluasi marketplace.\n\n\nScreenshot mendukung kesepakatan interpersonal dan threshold pengujian. Belum ada undangan komunitas, daftar peserta, catatan round-robin, dissent dari kelompok lain, notulen, atau hasil review kolektif.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1278,7 +1355,7 @@
     "href": "portfolio/week-12.html#analisis-komunikasi",
     "title": "Community Communication Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nJon adalah penjual yang memiliki direct experience; buyer dan penjual lain adalah stakeholder yang belum diwawancarai. Saya fasilitator, bukan juru bicara mereka.\n\n\nObjective & state\nObjective adalah menilai alternatif secara aman. Jon bergerak dari concern/desire menuju action terbatas; state stakeholder lain belum diketahui.\n\n\nRepertoire & language\nTiga frame menghubungkan profit, kepercayaan, dan uji bertanggung jawab. Lima options menghindari pilihan palsu antara migrasi penuh dan tidak berubah.\n\n\nResponse & adaptation\nDissent Jon mengubah usulan dari migrasi penuh menjadi pilot lima produk.\n\n\nAgreement/action\nAda agreement pilot antara saya dan Jon; belum ada sufficient agreement tingkat komunitas.\n\n\nRelationship outcome\nKeberatan Jon dicatat dan diakomodasi melalui pilot serta stop rule. Kualitas hubungan dengan kelompok lain belum dapat dinilai karena belum ada interaksi langsung.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1289,7 +1366,7 @@
     "href": "portfolio/week-12.html#penggunaan-ai",
     "title": "Community Communication Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI digunakan untuk membantu menata peta dan memeriksa apakah fact, interpretation, serta posisi stakeholder dibedakan. AI tidak digunakan untuk menyimpulkan sikap buyer, penjual lain, atau komunitas yang belum diwawancarai. Saya tetap bertanggung jawab memeriksa sumber, batas representasi, dan keputusan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1300,7 +1377,7 @@
     "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
     "title": "Community Communication Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Jon menolak migrasi katalog penuh sebelum risiko transaksi dipahami dan memilih pilot lima produk.\nAdaptation/replay: Saya menerima dissent tersebut dan mengubah lingkup menjadi pilot terbatas dengan owner, stop rule, dan review. Belum ada feedback dari komunitas yang dapat dilaporkan.\nNext practice: Mengadakan deliberasi singkat yang mengundang Jon, satu penjual lain, dan sekurangnya satu buyer; meminta tiap peserta menyampaikan pengalaman, concern, dan option sebelum merumuskan keputusan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1311,7 +1388,7 @@
     "href": "portfolio/week-12.html#self-assessment",
     "title": "Community Communication Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\nSkor ditunda sampai deliberasi komunitas dan action/review plan benar-benar dilakukan. Skor saat ini akan memberi kesan seolah-olah bukti kelompok sudah tersedia.\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\nPeta stakeholder tersedia; suara komunitas/buyer lain belum dikumpulkan.\n\n\nObjective & State\n—\nState Jon didukung chat; state peserta lain belum diketahui.\n\n\nRepertoire, Language & AI\n—\nFrames/options disiapkan; belum diuji dalam deliberasi komunitas.\n\n\nResponse & Adaptation\n—\nPerubahan ke pilot didukung chat Jon; perlu bukti deliberasi yang lebih luas.\n\n\nAgreement, Action & Relationship\n—\nAgreement dua orang tersedia; belum ada sufficient agreement komunitas dan review kolektif.\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20 Evidence yang mendukung: — Prioritas perbaikan: — Keputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -7529,7 +7606,7 @@
     "href": "portfolio/week-13.html#evidence-wajib",
     "title": "Public Contribution Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 13 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7540,18 +7617,40 @@
     "href": "portfolio/week-13.html#konteks-performance",
     "title": "Public Contribution Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nPublic character: Saya adalah mahasiswa/penjual yang berbagi catatan evaluasi awal sebagai pengguna, bukan juru bicara TOCO, penjual lain, atau komunitas diecast. Saya tidak memiliki authority untuk menjanjikan fitur, keamanan, biaya, atau hasil transaksi atas nama platform.\nTarget: Penjual diecast yang sedang mempertimbangkan marketplace alternatif dan calon pembeli yang ingin memahami batas uji coba.\nObjective: Menyampaikan pengalaman awal secara ringkas dan terukur, mengundang pertanyaan/feedback, serta tidak mengubah hasil satu pengujian menjadi klaim rekomendasi umum.\nTAIDA map:\n\n\n\n\n\n\n\n\nTahap\nTarget signal yang diharapkan\nCara menilai\n\n\n\n\nAttention\nPembaca mengenali dilema biaya dan kepercayaan\nApakah mereka berhenti/bertanya tentang masalah itu; belum ada data\n\n\nInterest\nPembaca meminta detail biaya, pembayaran, pengiriman, atau fitur\nCatat pertanyaan nyata, bukan asumsi dari views\n\n\nDesire\nPembaca menyatakan kriteria mereka sendiri untuk alternatif\nKumpulkan komentar sukarela yang tidak memuat data pribadi\n\n\nAction\nPembaca memilih membaca sumber atau mengirim feedback\nCatat klik/feedback agregat jika tersedia dan etis\n\n\n\nTahapan ini merupakan kerangka evaluasi, bukan klaim bahwa respons publik sudah terjadi.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#evidence",
-    "href": "portfolio/week-13.html#evidence",
+    "objectID": "portfolio/week-13.html#public-artifact-dan-sumber-evidence",
+    "href": "portfolio/week-13.html#public-artifact-dan-sumber-evidence",
     "title": "Public Contribution Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Public artifact dan sumber evidence",
+    "text": "Public artifact dan sumber evidence\nCopy publik yang disiapkan:\n\nSedang mengevaluasi marketplace alternatif untuk jual-beli diecast. Dalam uji awal bersama seorang penjual, kami memeriksa pencarian produk, alur pemesanan, opsi pembayaran/pengiriman, dan fitur penjual. Pengalaman awal ini belum membuktikan bahwa platform cocok untuk semua penjual atau buyer, dan belum membandingkan biaya total secara lengkap.\nKriteria yang sedang kami cek: biaya aktual, keamanan dan kejelasan pembayaran/pengiriman, reputasi, kemudahan buyer, dan fitur penjual. Sebelum mempertimbangkan migrasi, kami akan membandingkan biaya, memeriksa review dari penjual dan pembeli, serta melakukan uji terbatas. Jika pernah menggunakan platform alternatif untuk transaksi diecast, silakan berbagi pengalaman tanpa menyertakan data pribadi. Ini catatan evaluasi pribadi, bukan promosi atau pernyataan resmi platform.\n\nStatus artifact: Copy di atas adalah naskah untuk ditinjau sebelum publikasi; belum ada bukti bahwa ia telah dipublikasikan. Biaya aktual, review eksternal, dan hasil transaksi harus ditambahkan hanya setelah sumbernya benar-benar diverifikasi.\nSumber yang mendukung batas klaim: Percakapan Jon tentang desired state dan threshold di Week 9; hasil pengujian fitur dan agreement di Week 10; dissent dan pilihan pilot di Week 11. Hasil pengujian merupakan pengalaman terbatas saya dan Jon, bukan audit independen atau statistik populasi.\n\n\n\nBukti threshold evaluasi: review penjual/pembeli, transaksi kecil, dan tabel perbandingan menjadi syarat sebelum rekomendasi.\n\n\n\n\n\nBukti batas keputusan: Jon memilih pilot terbatas dan tidak menyetujui migrasi katalog penuh secara langsung.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "href": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "title": "Public Contribution Challenge",
+    "section": "Context-collapse dan reputation check",
+    "text": "Context-collapse dan reputation check\nCopy dapat dibaca penjual, buyer, komunitas hobi, maupun pihak platform. Untuk mengurangi risiko salah tafsir:\n\nMenjelaskan bahwa ini pengalaman awal dan catatan pribadi, bukan endorsement atau pengumuman resmi.\nTidak menyebut Jon dengan identitas asli atau menampilkan screenshot percakapan privat.\nTidak menyatakan bahwa TOCO lebih murah/lebih aman sebelum ada perbandingan biaya dan bukti yang memadai.\nMemisahkan pengalaman fitur yang dilaporkan dari kesimpulan tentang kualitas atau keberhasilan penjualan.\nMenghapus komentar atau detail yang membocorkan data pribadi; meminta izin sebelum mengutip pengalaman orang lain.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#response-correction-dan-reputasi",
+    "href": "portfolio/week-13.html#response-correction-dan-reputasi",
+    "title": "Public Contribution Challenge",
+    "section": "Response, correction, dan reputasi",
+    "text": "Response, correction, dan reputasi\nBelum ada bukti artefak dipublikasikan, respons publik, atau correction log; saya tidak mengklaim adanya engagement maupun perubahan persepsi. Jika pembaca menafsirkan copy sebagai jaminan keamanan atau klaim bahwa semua biaya lebih rendah, koreksi harus diterbitkan pada kanal yang sama dengan menyebut klaim yang diperbaiki, bukti pembatasnya, dan waktu koreksi. Simpan versi sebelum/sesudah dan respons yang relevan tanpa data pribadi.\nInformasi yang perlu dilengkapi: kanal dan tanggal publikasi, permalink/screenshot versi final, sumber untuk klaim faktual, respons audiens yang relevan, dan correction log (atau nyatakan tidak ada correction setelah memeriksa respons). Cara memenuhi: lakukan fact-check ke bukti transaksi/sumber resmi; minta izin sebelum kutip orang; terbitkan copy dengan batas pengalaman; simpan arsip post dan respons; jika ada salah tafsir, perbarui post dan catat perubahan serta alasannya.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7562,7 +7661,7 @@
     "href": "portfolio/week-13.html#analisis-komunikasi",
     "title": "Public Contribution Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nSaya berbicara sebagai pengguna/mahasiswa yang mengevaluasi, bukan sebagai wakil resmi platform atau komunitas.\n\n\nObjective & state\nObjective adalah mengundang pembaca memahami kriteria dan memberi feedback; state audiens belum terukur karena artifact belum dipublikasikan.\n\n\nRepertoire & language\nCopy memakai bahasa sederhana, pengalaman terbatas, caveat, kriteria evaluasi, dan ajakan feedback yang tidak menekan.\n\n\nResponse & adaptation\nBelum ada respons publik; correction plan disiapkan tetapi belum dijalankan.\n\n\nAgreement/action\nAction saat ini baru berupa naskah dan rencana publikasi. Tidak ada agreement publik yang dapat diklaim.\n\n\nRelationship outcome\nReputasi dijaga dengan batas representasi, anonimisasi, dan tidak membuat klaim absolut. Outcome nyata perlu diamati setelah publikasi.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7573,7 +7672,7 @@
     "href": "portfolio/week-13.html#penggunaan-ai",
     "title": "Public Contribution Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI membantu merapikan copy dan memeriksa klaim yang berisiko terdengar absolut. Fakta, sumber, status publikasi, dan keputusan untuk menerbitkan tetap harus diverifikasi dan disetujui oleh saya. Saya tidak memasukkan transcript lengkap, identitas asli Jon, atau data pribadi pembeli ke dalam artifact.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7584,7 +7683,7 @@
     "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
     "title": "Public Contribution Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Belum ada feedback publik yang dapat dilaporkan.\nAdaptation/replay: Sebelum publikasi, klaim promosi yang berpotensi berlebihan dibatasi menjadi pengalaman awal dan daftar kriteria yang masih perlu diuji. Adaptasi pascapublikasi menunggu respons nyata.\nNext practice: Tinjau sumber dan copy bersama seorang pembaca yang tidak terlibat dalam pengujian, publikasikan hanya setelah verifikasi, lalu simpan bukti publikasi, sumber, respons, serta correction jika ada.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7595,7 +7694,7 @@
     "href": "portfolio/week-13.html#self-assessment",
     "title": "Public Contribution Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\nSkor ditunda sampai artifact benar-benar dipublikasikan dan respons/correction (jika ada) didokumentasikan.\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\nPublic character dan batas authority dirumuskan; artifact belum terbit.\n\n\nObjective & State\n—\nObjective/TAIDA map tersedia; state audiens belum diobservasi.\n\n\nRepertoire, Language & AI\n—\nCopy dan context-collapse check tersedia; perlu final fact-check.\n\n\nResponse & Adaptation\n—\nBelum ada respons publik atau correction.\n\n\nAgreement, Action & Relationship\n—\nBelum ada action publik dan outcome relationship yang terukur.\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20 Evidence yang mendukung: — Prioritas perbaikan: — Keputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7628,7 +7727,7 @@
     "href": "portfolio/week-15.html#evidence-wajib",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7639,7 +7738,62 @@
     "href": "portfolio/week-15.html#konteks-performance",
     "title": "Capstone Performance Portfolio",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nStatus: Bagian ini menyintesis evidence portfolio Weeks 6–11 sebagai storyline capstone. Belum ada informasi bahwa capstone baru dengan observer telah berlangsung; screenshot yang dirujuk adalah bukti percakapan sebelumnya, bukan rekaman capstone Week 15. Paket dan nilai UAS tetap terpisah sesuai arahan.\nPersons dan relationship: Saya sebagai fasilitator/partner evaluasi; Jon (nama samaran) sebagai penjual diecast yang memiliki pengalaman langsung dan authority atas keputusan toko pribadinya; buyer dan komunitas diecast sebagai stakeholder yang kepentingannya penting tetapi belum diwakili oleh percakapan langsung pada evidence ini; TOCO sebagai platform yang memiliki authority atas kebijakan dan sistemnya.\nObjective capstone: Menguji bersama Jon apakah alternatif marketplace layak dipertimbangkan dengan menghubungkan biaya dan profit dengan keamanan, reputasi, kemudahan, serta trust buyer. Outcome yang realistis bukan memaksakan migrasi, melainkan mencapai keputusan berbasis evidence, batas risiko, owner, dan review.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#personcharacterstate-map-dan-performance-plan",
+    "href": "portfolio/week-15.html#personcharacterstate-map-dan-performance-plan",
+    "title": "Capstone Performance Portfolio",
+    "section": "Person/character/state map dan performance plan",
+    "text": "Person/character/state map dan performance plan\n\n\n\n\n\n\n\n\n\nPerson\nCharacter/interest\nAuthority/constraint\nState berdasarkan evidence\n\n\n\n\nJon\nPenjual diecast; ingin biaya lebih rendah tanpa kehilangan trust buyer\nDapat memutuskan penggunaan platform untuk tokonya; tidak mengendalikan kebijakan TOCO\nMengakui masalah → menyebut desired state → menyetujui eksplorasi/pilot terbatas\n\n\nSaya\nPartner/fasilitator yang menguji alternatif\nDapat mengumpulkan informasi dan memfasilitasi; bukan wakil platform atau buyer\nInterest → Action dalam pengujian dan penyusunan opsi\n\n\nBuyer\nMembutuhkan transaksi dan reputasi yang dapat dipercaya\nDapat memilih/menolak membeli; tidak hadir langsung pada chat yang tersedia\nBelum dinilai langsung\n\n\nKomunitas penjual\nBerpotensi berbagi pengalaman/reputasi\nDapat memberi rekomendasi, tetapi tidak mewakili semua anggota\nBelum dinilai langsung\n\n\nTOCO\nPenyedia sistem/fitur\nMengendalikan kebijakan, fitur, pembayaran, dan pengiriman\nFitur diuji terbatas; kesesuaian keseluruhan belum disimpulkan untuk populasi\n\n\n\nPerformance plan yang tampak pada evidence: (1) verifikasi masalah dan kondisi yang diinginkan; (2) tanyakan risiko serta threshold bukti; (3) uji fitur sebagai pengguna; (4) buka dissent dan bandingkan opsi; (5) sepakati pilot, stop rule, owner, dan review; (6) jangan mengklaim lebih dari cakupan sample.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
+    "href": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
+    "title": "Capstone Performance Portfolio",
+    "section": "Evidence dan decisive adaptation",
+    "text": "Evidence dan decisive adaptation\nMasalah/Attention: Jon mengonfirmasi biaya admin sebagai masalah utama (Week 6). Saat konfirmasi masalah belum menunjukkan minat solusi, saya bertanya solusi apa yang masuk akal; Jon menjawab biaya lebih rendah dengan buyer tetap percaya dan proses aman.\n\n\n\nPercakapan adaptasi dari konfirmasi masalah menuju solusi yang dianggap masuk akal Jon.\n\n\nInterest/Desire: Jon menyambut perbandingan marketplace, meminta informasi, menyatakan desired state, menjelaskan risiko reputasi baru, dan menyebut review serta pengalaman sebagai pembeli sebagai bukti yang diperlukan.\n\n\n\nPercakapan Jon tentang desired state, reputasi, dan evidence threshold.\n\n\nAction/negotiation: Pengujian awal mencakup akun, pencarian, alur pemesanan, opsi pembayaran/pengiriman, dan fitur penjual. Saat usulan migrasi penuh bertentangan dengan concern Jon terhadap risiko buyer, saya tidak memaksakan usulan; opsi diubah menjadi pilot lima produk.\n\n\n\nDissent, trade-off, dan pilihan pilot lima produk.\n\n\nDecisive adaptation: Perubahan penting adalah berpindah dari rekomendasi/eksplorasi marketplace secara umum ke pilot terbatas dengan pembagian pengecekan dan review. Ini menjaga kebutuhan Jon mengurangi biaya, sekaligus mengakui risk ownership dan trust buyer.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#agreementaction-dan-relationship-outcome",
+    "href": "portfolio/week-15.html#agreementaction-dan-relationship-outcome",
+    "title": "Capstone Performance Portfolio",
+    "section": "Agreement/action dan relationship outcome",
+    "text": "Agreement/action dan relationship outcome\nDalam percakapan, Jon memilih pilot lima produk selama tiga hari. Saya bertanggung jawab memeriksa pembayaran/pengiriman; Jon memeriksa fitur penjual dan data katalog; review disepakati pada Jumat; migrasi penuh hanya jika tidak ada masalah. Screenshot menunjukkan kesepakatan dan rencana tersebut.\nBatas laporan hasil: Evidence yang ada membuktikan kesepakatan rencana dan pengujian fitur awal, tetapi tidak membuktikan bahwa pilot lima produk selesai, review Jumat terlaksana, atau katalog dimigrasikan. Hasil action tersebut harus ditambahkan hanya jika ada log/screenshot yang menunjukkan pelaksanaannya.\nInformasi capstone yang perlu dilengkapi: tanggal/setting dan peserta, rekaman atau transcript performance baru, persetujuan perekaman, observer feedback spesifik, replay setelah feedback, dan hasil nyata pilot/review (jika dilaksanakan). Cara memenuhi: lakukan capstone dengan observer, rekam dengan izin, minta observer mencatat perilaku spesifik dan response, ulangi bagian yang diperbaiki, lalu lampirkan bukti sebelum/sesudah. Jangan gunakan screenshot chat lama seolah-olah rekaman capstone Week 15.\nSpecific disagreement: Jon menolak pemindahan semua katalog secara langsung karena risiko transaksi dan pekerjaan pemulihan. Ia memilih pilot sebagai kompromi. Buyer atau komunitas tidak hadir untuk menyatakan dissent atau agreement mereka.\nRelationship outcome: Dalam chat yang tersedia, concern Jon diterima dan masuk ke desain keputusan. Tidak tersedia observer note atau pernyataan Jon tentang dampak percakapan pada hubungan; outcome hubungan hanya dapat dinilai secara terbatas dari kelanjutan kerja sama dan adanya kesepakatan pilot.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "href": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "title": "Capstone Performance Portfolio",
+    "section": "Observer feedback dan replay",
+    "text": "Observer feedback dan replay\nBelum ada observer feedback capstone yang diberikan. Karena itu, saya tidak mengatribusikan penilaian kepada observer. Replay yang dapat ditunjukkan dari evidence terdahulu adalah perubahan usulan migrasi penuh menjadi pilot lima produk setelah Jon menyatakan dissent. Untuk memenuhi capstone, minta observer mencatat satu perilaku yang efektif, satu risiko/bias, dan satu rekomendasi; lalu lakukan replay dan lampirkan respons setelah perubahan.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#ai-critique-dan-reflection",
+    "href": "portfolio/week-15.html#ai-critique-dan-reflection",
+    "title": "Capstone Performance Portfolio",
+    "section": "AI critique dan reflection",
+    "text": "AI critique dan reflection\nAI digunakan untuk membantu sintesis dan drafting portfolio. Pemeriksaan kritis yang diterapkan: (1) apakah rencana salah ditulis sebagai tindakan selesai; (2) apakah pengalaman Jon digeneralisasi ke buyer/komunitas; (3) apakah klaim biaya/keamanan memiliki sumber; (4) apakah AI dianggap memiliki authority atas agreement atau rekomendasi.\nKritik AI yang diterapkan pada portfolio: Klaim tentang komunitas, feedback observer, publikasi, dan penyelesaian pilot tidak boleh dibuat tanpa evidence. Narasi capstone ini membatasi klaim pada chat dan screenshot yang tersedia. Keputusan tetap pada manusia dan fakta platform harus diverifikasi dari sumber yang tepat.\nRefleksi: Kinerja komunikasi tidak hanya bergantung pada pitch solusi. Respons Jon mengubah objective dari mencari alternatif termurah menjadi menilai trade-off dengan bukti dan risiko yang dapat diterima. Dissent yang spesifik membantu merancang langkah lebih kecil tanpa menganggap semua stakeholder telah sepakat.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7650,7 +7804,7 @@
     "href": "portfolio/week-15.html#evidence",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nArtefak sumber tambahan terdapat pada Week 06, Week 07, Week 09, Week 10, dan Week 11. Screenshot di halaman ini mendukung alur adaptasi dan negosiasi. Rekaman/transcript performa capstone baru, observer feedback, replay sesudah feedback, dan hasil review/pilot belum tersedia.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7661,7 +7815,7 @@
     "href": "portfolio/week-15.html#analisis-komunikasi",
     "title": "Capstone Performance Portfolio",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nJon diperlakukan sebagai individu dengan experience dan authority terbatas; buyer/komunitas tidak diasumsikan memiliki pandangan yang sama.\n\n\nObjective & state\nTujuan berkembang dari Attention ke evaluasi Action. Perubahan state Jon didukung respons langsung, sementara state stakeholder lain tetap belum diketahui.\n\n\nRepertoire & language\nParaphrase, pertanyaan terbuka, kriteria threshold, options, dissent, dan stop rule digunakan untuk menghubungkan profit dan trust.\n\n\nResponse & adaptation\nJawaban Jon mengubah framing solusi; dissent kemudian mengubah skala action dari migrasi penuh ke pilot.\n\n\nAgreement/action\nOwner, lingkup, stop rule, dan review dirumuskan. Penyelesaian pilot/review belum dibuktikan.\n\n\nRelationship outcome\nKekhawatiran Jon diakui dan diakomodasi; bukti dampak hubungan/feedback observer masih dibutuhkan.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7672,7 +7826,7 @@
     "href": "portfolio/week-15.html#penggunaan-ai",
     "title": "Capstone Performance Portfolio",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI membantu menyusun dan memeriksa narasi berdasarkan portfolio dan evidence yang tersedia. AI tidak membuat transcript Jon, tidak memverifikasi platform secara eksternal, dan tidak menggantikan keputusan Jon atau saya. Saya perlu mengungkapkan penggunaan ini sesuai kebijakan mata kuliah dan memeriksa semua klaim sebelum pengumpulan.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7683,7 +7837,7 @@
     "href": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
     "title": "Capstone Performance Portfolio",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Feedback capstone dari observer/dosen belum tersedia. Bukti percakapan Jon menunjukkan keberatan terhadap migrasi penuh dan pilihan pilot.\nAdaptation/replay: Usulan migrasi penuh diubah menjadi pilot lima produk, dengan pengecekan dan review sebelum migrasi selanjutnya.\nNext practice: Lakukan/rekam capstone dengan observer, minta feedback spesifik, ulangi bagian decisive adaptation, dan dokumentasikan respons serta hasil pilot/review jika benar-benar dilaksanakan.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7694,7 +7848,7 @@
     "href": "portfolio/week-15.html#self-assessment",
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\nSkor ditunda sampai evidence capstone baru, observer feedback, replay, dan outcome action tersedia. Nilai tidak disimpulkan hanya dari kualitas ringkasan retrospektif.\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\nPeta dan batas authority tersedia dari Weeks 9–11; stakeholder lain belum diwawancarai.\n\n\nObjective & State\n—\nPerubahan state Jon didukung chat; belum ada observasi capstone baru.\n\n\nRepertoire, Language & AI\n—\nAdaptasi dan AI boundary dijelaskan; prompt/output audit trail perlu dilampirkan.\n\n\nResponse & Adaptation\n—\nAdaptasi pilot didukung screenshot; observer feedback/replay capstone belum ada.\n\n\nAgreement, Action & Relationship\n—\nAgreement pilot tersedia; pelaksanaan, review, dan relationship feedback belum dikonfirmasi.\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20 Evidence yang mendukung: — Prioritas perbaikan: — Keputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
