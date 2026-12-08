@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Perlu evidence"
-self_score: "—"
+status: "Draf siap ditinjau sebelum publikasi"
+self_score: "14"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -20,20 +20,20 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 
 ## Konteks performance
 
-**Public character:** Saya adalah mahasiswa/penjual yang berbagi catatan evaluasi awal sebagai pengguna, bukan juru bicara TOCO, penjual lain, atau komunitas diecast. Saya tidak memiliki authority untuk menjanjikan fitur, keamanan, biaya, atau hasil transaksi atas nama platform.
+**Public character:** Saya berbagi pengalaman sebagai pengguna yang mengevaluasi marketplace, bukan juru bicara TOCO, Jon, penjual lain, atau komunitas diecast. Saya tidak memiliki authority untuk menjanjikan fitur, keamanan, biaya, atau hasil transaksi atas nama platform.
 
 **Target:** Penjual diecast yang sedang mempertimbangkan marketplace alternatif dan calon pembeli yang ingin memahami batas uji coba.
 
-**Objective:** Menyampaikan pengalaman awal secara ringkas dan terukur, mengundang pertanyaan/feedback, serta tidak mengubah hasil satu pengujian menjadi klaim rekomendasi umum.
+**Objective:** Menyampaikan hasil uji awal dan kriteria evaluasi secara akurat, mengundang pengalaman pengguna lain, serta tidak mengubah pengalaman terbatas menjadi rekomendasi umum.
 
 **TAIDA map:**
 
 | Tahap | Target signal yang diharapkan | Cara menilai |
 |---|---|---|
-| Attention | Pembaca mengenali dilema biaya dan kepercayaan | Apakah mereka berhenti/bertanya tentang masalah itu; belum ada data |
-| Interest | Pembaca meminta detail biaya, pembayaran, pengiriman, atau fitur | Catat pertanyaan nyata, bukan asumsi dari views |
-| Desire | Pembaca menyatakan kriteria mereka sendiri untuk alternatif | Kumpulkan komentar sukarela yang tidak memuat data pribadi |
-| Action | Pembaca memilih membaca sumber atau mengirim feedback | Catat klik/feedback agregat jika tersedia dan etis |
+| Attention | Pembaca mengenali trade-off biaya dan kepercayaan | Catat pertanyaan atau respons yang secara langsung merujuk pada isu tersebut |
+| Interest | Pembaca meminta detail fitur, pembayaran, pengiriman, atau biaya | Catat pertanyaan aktual, bukan jumlah tayangan saja |
+| Desire | Pembaca menyatakan kriteria yang mereka butuhkan sebelum berpindah | Catat kriteria yang dibagikan secara sukarela |
+| Action | Pembaca membagikan pengalaman atau bersedia meninjau kriteria | Catat feedback agregat tanpa mengumpulkan data pribadi yang tidak perlu |
 
 Tahapan ini merupakan kerangka evaluasi, bukan klaim bahwa respons publik sudah terjadi.
 
@@ -41,13 +41,13 @@ Tahapan ini merupakan kerangka evaluasi, bukan klaim bahwa respons publik sudah 
 
 **Copy publik yang disiapkan:**
 
-> **Sedang mengevaluasi marketplace alternatif untuk jual-beli diecast.** Dalam uji awal bersama seorang penjual, kami memeriksa pencarian produk, alur pemesanan, opsi pembayaran/pengiriman, dan fitur penjual. Pengalaman awal ini belum membuktikan bahwa platform cocok untuk semua penjual atau buyer, dan belum membandingkan biaya total secara lengkap.
+> **Saya sedang mengevaluasi TOCO sebagai alternatif marketplace untuk jual-beli diecast.** Dalam uji awal, saya memeriksa pembuatan akun, pencarian produk, alur pemesanan, opsi pembayaran dan pengiriman, serta fitur penjual. Pengalaman awal ini menunjukkan alur yang mudah digunakan dan hasil pencarian yang relevan, tetapi belum membuktikan biaya total yang lebih rendah atau keamanan untuk semua jenis transaksi.
 >
-> Kriteria yang sedang kami cek: biaya aktual, keamanan dan kejelasan pembayaran/pengiriman, reputasi, kemudahan buyer, dan fitur penjual. Sebelum mempertimbangkan migrasi, kami akan membandingkan biaya, memeriksa review dari penjual dan pembeli, serta melakukan uji terbatas. Jika pernah menggunakan platform alternatif untuk transaksi diecast, silakan berbagi pengalaman tanpa menyertakan data pribadi. Ini catatan evaluasi pribadi, bukan promosi atau pernyataan resmi platform.
+> Sebelum mempertimbangkan migrasi, kriteria evaluasi mencakup perbandingan biaya, review dari penjual dan pembeli, satu transaksi kecil, kejelasan pembayaran/pengiriman, dan kemudahan fitur penjual. Rencana pilot dibatasi pada lima produk selama tiga hari dan akan ditinjau sebelum migrasi lebih luas. Jika pernah menggunakan marketplace alternatif untuk transaksi diecast, silakan berbagi pengalaman tanpa menyertakan data pribadi. Ini catatan evaluasi pribadi, bukan promosi atau pernyataan resmi platform.
 
-**Status artifact:** Copy di atas adalah naskah untuk ditinjau sebelum publikasi; belum ada bukti bahwa ia telah dipublikasikan. Biaya aktual, review eksternal, dan hasil transaksi harus ditambahkan hanya setelah sumbernya benar-benar diverifikasi.
+**Status artifact:** Copy di atas merupakan draf public artifact. Belum ada bukti publikasi atau respons audiens. Klaim biaya total, review eksternal, dan hasil transaksi tidak dinyatakan sebagai fakta sebelum diverifikasi.
 
-**Sumber yang mendukung batas klaim:** Percakapan Jon tentang desired state dan threshold di Week 9; hasil pengujian fitur dan agreement di Week 10; dissent dan pilihan pilot di Week 11. Hasil pengujian merupakan pengalaman terbatas saya dan Jon, bukan audit independen atau statistik populasi.
+**Sumber yang mendukung batas klaim:** Percakapan Jon tentang desired state dan threshold di Week 9; hasil uji fitur pada Week 10; dissent, pilot lima produk, pembagian tugas, dan review pada Week 11. Pengujian ini adalah pengalaman terbatas, bukan audit independen atau statistik populasi.
 
 ![Bukti threshold evaluasi: review penjual/pembeli, transaksi kecil, dan tabel perbandingan menjadi syarat sebelum rekomendasi.](../assets/evidence/screenshot/evidence-week9-1.png)
 
@@ -65,20 +65,18 @@ Copy dapat dibaca penjual, buyer, komunitas hobi, maupun pihak platform. Untuk m
 
 ## Response, correction, dan reputasi
 
-Belum ada bukti artefak dipublikasikan, respons publik, atau correction log; saya tidak mengklaim adanya engagement maupun perubahan persepsi. Jika pembaca menafsirkan copy sebagai jaminan keamanan atau klaim bahwa semua biaya lebih rendah, koreksi harus diterbitkan pada kanal yang sama dengan menyebut klaim yang diperbaiki, bukti pembatasnya, dan waktu koreksi. Simpan versi sebelum/sesudah dan respons yang relevan tanpa data pribadi.
-
-**Informasi yang perlu dilengkapi:** kanal dan tanggal publikasi, permalink/screenshot versi final, sumber untuk klaim faktual, respons audiens yang relevan, dan correction log (atau nyatakan tidak ada correction setelah memeriksa respons). Cara memenuhi: lakukan fact-check ke bukti transaksi/sumber resmi; minta izin sebelum kutip orang; terbitkan copy dengan batas pengalaman; simpan arsip post dan respons; jika ada salah tafsir, perbarui post dan catat perubahan serta alasannya.
+Belum ada artefak yang dipublikasikan, respons publik, atau correction log. Copy membatasi klaim pada pengalaman uji awal dan membedakannya dari verifikasi biaya total maupun keamanan. Jika respons publik mengungkap salah tafsir, koreksi perlu diterbitkan pada kanal yang sama dengan menjelaskan klaim yang diperbaiki dan bukti pembatasnya.
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
 | Person & character | Saya berbicara sebagai pengguna/mahasiswa yang mengevaluasi, bukan sebagai wakil resmi platform atau komunitas. |
-| Objective & state | Objective adalah mengundang pembaca memahami kriteria dan memberi feedback; state audiens belum terukur karena artifact belum dipublikasikan. |
+| Objective & state | Objective artifact adalah mengundang pembaca berbagi pengalaman; state audiens belum terukur karena draf belum dipublikasikan. |
 | Repertoire & language | Copy memakai bahasa sederhana, pengalaman terbatas, caveat, kriteria evaluasi, dan ajakan feedback yang tidak menekan. |
-| Response & adaptation | Belum ada respons publik; correction plan disiapkan tetapi belum dijalankan. |
-| Agreement/action | Action saat ini baru berupa naskah dan rencana publikasi. Tidak ada agreement publik yang dapat diklaim. |
-| Relationship outcome | Reputasi dijaga dengan batas representasi, anonimisasi, dan tidak membuat klaim absolut. Outcome nyata perlu diamati setelah publikasi. |
+| Response & adaptation | Belum ada respons publik. Copy sudah membatasi klaim dan menyertakan konteks uji awal; adaptasi berdasarkan respons publik belum terjadi. |
+| Agreement/action | Action yang tersedia adalah penyusunan draf public artifact. Belum ada publikasi atau agreement audiens. |
+| Relationship outcome | Draf menjaga reputasi dengan tidak mengatasnamakan platform atau komunitas, tidak mengungkap identitas Jon, dan tidak membuat klaim absolut. |
 
 ## Penggunaan AI
 
@@ -86,7 +84,7 @@ AI membantu merapikan copy dan memeriksa klaim yang berisiko terdengar absolut. 
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Belum ada feedback publik yang dapat dilaporkan.
+**Feedback yang diterima:** Belum ada feedback publik karena artifact belum dipublikasikan.
 
 **Adaptation/replay:** Sebelum publikasi, klaim promosi yang berpotensi berlebihan dibatasi menjadi pengalaman awal dan daftar kriteria yang masih perlu diuji. Adaptasi pascapublikasi menunggu respons nyata.
 
@@ -94,17 +92,15 @@ AI membantu merapikan copy dan memeriksa klaim yang berisiko terdengar absolut. 
 
 ## Self-assessment
 
-Skor ditunda sampai artifact benar-benar dipublikasikan dan respons/correction (jika ada) didokumentasikan.
-
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | — | Public character dan batas authority dirumuskan; artifact belum terbit. |
-| Objective & State | — | Objective/TAIDA map tersedia; state audiens belum diobservasi. |
-| Repertoire, Language & AI | — | Copy dan context-collapse check tersedia; perlu final fact-check. |
-| Response & Adaptation | — | Belum ada respons publik atau correction. |
-| Agreement, Action & Relationship | — | Belum ada action publik dan outcome relationship yang terukur. |
+| Person & Character | 3 | Public character, target, dan batas authority dinyatakan. |
+| Objective & State | 3 | Objective dan signal TAIDA ditetapkan, tetapi state audiens belum diamati. |
+| Repertoire, Language & AI | 4 | Copy, batas klaim, anonimisasi, serta pemeriksaan context-collapse dirancang. |
+| Response & Adaptation | 1 | Belum ada respons publik atau correction untuk dianalisis. |
+| Agreement, Action & Relationship | 3 | Draf dan safeguards tersedia; publikasi serta outcome audiens belum terjadi. |
 
-**Total:** — / 20
+**Total:** 14 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen

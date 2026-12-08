@@ -2,7 +2,7 @@
 title: "Capstone Performance Portfolio"
 week: 15
 status: "Perlu capstone evidence"
-self_score: "—"
+self_score: "15"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -22,7 +22,7 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 
 ## Konteks performance
 
-**Status:** Bagian ini menyintesis evidence portfolio Weeks 6–11 sebagai storyline capstone. Belum ada informasi bahwa capstone baru dengan observer telah berlangsung; screenshot yang dirujuk adalah bukti percakapan sebelumnya, bukan rekaman capstone Week 15. Paket dan nilai UAS tetap terpisah sesuai arahan.
+**Ruang lingkup evidence:** Halaman ini menyintesis storyline Weeks 6–11 dan bukti negosiasi Messenger pada 5 November 2026. Bukti tersebut mendukung latihan komunikasi dan keputusan pilot, tetapi bukan rekaman performance capstone baru dengan observer. Paket dan nilai UAS tetap terpisah sesuai arahan.
 
 **Persons dan relationship:** Saya sebagai fasilitator/partner evaluasi; Jon (nama samaran) sebagai penjual diecast yang memiliki pengalaman langsung dan authority atas keputusan toko pribadinya; buyer dan komunitas diecast sebagai stakeholder yang kepentingannya penting tetapi belum diwakili oleh percakapan langsung pada evidence ini; TOCO sebagai platform yang memiliki authority atas kebijakan dan sistemnya.
 
@@ -38,11 +38,11 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 | Komunitas penjual | Berpotensi berbagi pengalaman/reputasi | Dapat memberi rekomendasi, tetapi tidak mewakili semua anggota | Belum dinilai langsung |
 | TOCO | Penyedia sistem/fitur | Mengendalikan kebijakan, fitur, pembayaran, dan pengiriman | Fitur diuji terbatas; kesesuaian keseluruhan belum disimpulkan untuk populasi |
 
-**Performance plan yang tampak pada evidence:** (1) verifikasi masalah dan kondisi yang diinginkan; (2) tanyakan risiko serta threshold bukti; (3) uji fitur sebagai pengguna; (4) buka dissent dan bandingkan opsi; (5) sepakati pilot, stop rule, owner, dan review; (6) jangan mengklaim lebih dari cakupan sample.
+**Performance plan:** (1) verifikasi masalah dan desired state Jon; (2) tanyakan risiko serta threshold bukti; (3) uji fitur sebagai pengguna; (4) dengarkan dissent sebelum memilih opsi; (5) sepakati pilot, stop rule, owner, dan review; (6) laporkan hasil sesuai cakupan evidence.
 
 ## Evidence dan decisive adaptation
 
-**Masalah/Attention:** Jon mengonfirmasi biaya admin sebagai masalah utama (Week 6). Saat konfirmasi masalah belum menunjukkan minat solusi, saya bertanya solusi apa yang masuk akal; Jon menjawab biaya lebih rendah dengan buyer tetap percaya dan proses aman.
+**Masalah/Attention:** Pada 4 November 2026, Jon mengonfirmasi biaya admin sebagai masalah utama. Pada 5 November, ia menyatakan biaya yang lebih rendah harus tetap menjaga kepercayaan buyer.
 
 ![Percakapan adaptasi dari konfirmasi masalah menuju solusi yang dianggap masuk akal Jon.](../assets/evidence/screenshot/evidence-week7.png)
 
@@ -50,50 +50,48 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 
 ![Percakapan Jon tentang desired state, reputasi, dan evidence threshold.](../assets/evidence/screenshot/evidence-week9-1.png)
 
-**Action/negotiation:** Pengujian awal mencakup akun, pencarian, alur pemesanan, opsi pembayaran/pengiriman, dan fitur penjual. Saat usulan migrasi penuh bertentangan dengan concern Jon terhadap risiko buyer, saya tidak memaksakan usulan; opsi diubah menjadi pilot lima produk.
+**Action/negotiation:** Pengujian awal mencakup akun, pencarian, pemesanan, opsi pembayaran/pengiriman, dan fitur penjual. Saat Jon menolak migrasi penuh karena risiko pembayaran/pengiriman dapat mengurangi kepercayaan buyer dan menambah pekerjaan pemulihan katalog, usulan diubah menjadi pilot lima produk selama tiga hari.
 
 ![Dissent, trade-off, dan pilihan pilot lima produk.](../assets/evidence/screenshot/evidence-week10.png)
 
-**Decisive adaptation:** Perubahan penting adalah berpindah dari rekomendasi/eksplorasi marketplace secara umum ke pilot terbatas dengan pembagian pengecekan dan review. Ini menjaga kebutuhan Jon mengurangi biaya, sekaligus mengakui risk ownership dan trust buyer.
+**Decisive adaptation:** Saya menerima dissent Jon dan mengganti usulan migrasi penuh dengan pilot lima produk selama tiga hari. Saya memeriksa pembayaran, pengiriman, dan respons buyer; Jon memeriksa fitur penjual serta data katalog; review disepakati pada Jumat. Adaptation ini menjaga tujuan mengurangi biaya sambil membatasi risiko katalog dan kepercayaan buyer.
 
 ## Agreement/action dan relationship outcome
 
-Dalam percakapan, Jon memilih pilot lima produk selama tiga hari. Saya bertanggung jawab memeriksa pembayaran/pengiriman; Jon memeriksa fitur penjual dan data katalog; review disepakati pada Jumat; migrasi penuh hanya jika tidak ada masalah. Screenshot menunjukkan kesepakatan dan rencana tersebut.
+Dalam percakapan 5 November, Jon memilih pilot lima produk selama tiga hari. Saya bertanggung jawab memeriksa pembayaran, pengiriman, dan respons buyer; Jon memeriksa fitur penjual serta data katalog; review dijadwalkan pada Jumat. Migrasi penuh hanya dipertimbangkan jika tidak ada masalah. Screenshot membuktikan kesepakatan rencana tersebut.
 
-**Batas laporan hasil:** Evidence yang ada membuktikan kesepakatan rencana dan pengujian fitur awal, tetapi tidak membuktikan bahwa pilot lima produk selesai, review Jumat terlaksana, atau katalog dimigrasikan. Hasil action tersebut harus ditambahkan hanya jika ada log/screenshot yang menunjukkan pelaksanaannya.
-
-**Informasi capstone yang perlu dilengkapi:** tanggal/setting dan peserta, rekaman atau transcript performance baru, persetujuan perekaman, observer feedback spesifik, replay setelah feedback, dan hasil nyata pilot/review (jika dilaksanakan). Cara memenuhi: lakukan capstone dengan observer, rekam dengan izin, minta observer mencatat perilaku spesifik dan response, ulangi bagian yang diperbaiki, lalu lampirkan bukti sebelum/sesudah. Jangan gunakan screenshot chat lama seolah-olah rekaman capstone Week 15.
+**Batas laporan hasil:** Evidence membuktikan kesepakatan pilot dan pengujian fitur awal. Evidence yang dirujuk tidak membuktikan bahwa pilot lima produk selesai, review Jumat terlaksana, atau katalog dimigrasikan.
 
 **Specific disagreement:** Jon menolak pemindahan semua katalog secara langsung karena risiko transaksi dan pekerjaan pemulihan. Ia memilih pilot sebagai kompromi. Buyer atau komunitas tidak hadir untuk menyatakan dissent atau agreement mereka.
 
-**Relationship outcome:** Dalam chat yang tersedia, concern Jon diterima dan masuk ke desain keputusan. Tidak tersedia observer note atau pernyataan Jon tentang dampak percakapan pada hubungan; outcome hubungan hanya dapat dinilai secara terbatas dari kelanjutan kerja sama dan adanya kesepakatan pilot.
+**Relationship outcome:** Concern Jon diterima dan memengaruhi desain keputusan. Kelanjutan diskusi dan kesepakatan pilot menunjukkan kerja sama dalam percakapan; tidak ada dasar untuk mengklaim perubahan hubungan jangka panjang.
 
 ## Observer feedback dan replay
 
-Belum ada observer feedback capstone yang diberikan. Karena itu, saya tidak mengatribusikan penilaian kepada observer. Replay yang dapat ditunjukkan dari evidence terdahulu adalah perubahan usulan migrasi penuh menjadi pilot lima produk setelah Jon menyatakan dissent. Untuk memenuhi capstone, minta observer mencatat satu perilaku yang efektif, satu risiko/bias, dan satu rekomendasi; lalu lakukan replay dan lampirkan respons setelah perubahan.
+Tidak ada observer feedback capstone dalam evidence yang tersedia. Replay retrospektif yang dapat ditunjukkan adalah perubahan usulan migrasi penuh menjadi pilot lima produk setelah Jon menyatakan dissent. Replay ini bukan replay capstone setelah feedback observer.
 
 ## AI critique dan reflection
 
-AI digunakan untuk membantu sintesis dan drafting portfolio. Pemeriksaan kritis yang diterapkan: (1) apakah rencana salah ditulis sebagai tindakan selesai; (2) apakah pengalaman Jon digeneralisasi ke buyer/komunitas; (3) apakah klaim biaya/keamanan memiliki sumber; (4) apakah AI dianggap memiliki authority atas agreement atau rekomendasi.
+AI digunakan untuk membantu sintesis dan drafting portfolio. Kritik yang diterapkan adalah memeriksa apakah rencana tertulis sebagai tindakan selesai, apakah pengalaman Jon digeneralisasi ke buyer/komunitas, apakah klaim biaya/keamanan memiliki sumber, dan apakah AI diberi authority atas agreement atau rekomendasi.
 
-**Kritik AI yang diterapkan pada portfolio:** Klaim tentang komunitas, feedback observer, publikasi, dan penyelesaian pilot tidak boleh dibuat tanpa evidence. Narasi capstone ini membatasi klaim pada chat dan screenshot yang tersedia. Keputusan tetap pada manusia dan fakta platform harus diverifikasi dari sumber yang tepat.
+**Kritik AI yang diterapkan:** Klaim tentang persetujuan komunitas, feedback observer, publikasi, dan penyelesaian pilot tidak dibuat tanpa evidence. Narasi membatasi kesimpulan pada chat dan screenshot yang tersedia. Keputusan tetap pada manusia; fakta platform memerlukan sumber yang sesuai.
 
-**Refleksi:** Kinerja komunikasi tidak hanya bergantung pada pitch solusi. Respons Jon mengubah objective dari mencari alternatif termurah menjadi menilai trade-off dengan bukti dan risiko yang dapat diterima. Dissent yang spesifik membantu merancang langkah lebih kecil tanpa menganggap semua stakeholder telah sepakat.
+**Refleksi:** Kinerja komunikasi tidak hanya bergantung pada pitch solusi. Respons dan dissent Jon mengubah objective dari mencari alternatif termurah menjadi menilai trade-off dengan bukti, batas risiko, dan trust buyer. Pilot kecil menjadi kompromi yang dapat diuji tanpa menganggap semua stakeholder telah sepakat.
 
 ## Evidence
 
-Artefak sumber tambahan terdapat pada [Week 06](./week-06.qmd), [Week 07](./week-07.qmd), [Week 09](./week-09.qmd), [Week 10](./week-10.qmd), dan [Week 11](./week-11.qmd). Screenshot di halaman ini mendukung alur adaptasi dan negosiasi. Rekaman/transcript performa capstone baru, observer feedback, replay sesudah feedback, dan hasil review/pilot belum tersedia.
+Artefak sumber terdapat pada [Week 06](./week-06.qmd), [Week 07](./week-07.qmd), [Week 09](./week-09.qmd), [Week 10](./week-10.qmd), dan [Week 11](./week-11.qmd). Screenshot mendukung alur adaptasi, dissent, dan kesepakatan pilot. Rekaman/transcript capstone baru, observer feedback, replay setelah feedback, serta hasil pilot/review tidak tercatat dalam evidence ini.
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Jon diperlakukan sebagai individu dengan experience dan authority terbatas; buyer/komunitas tidak diasumsikan memiliki pandangan yang sama. |
-| Objective & state | Tujuan berkembang dari Attention ke evaluasi Action. Perubahan state Jon didukung respons langsung, sementara state stakeholder lain tetap belum diketahui. |
-| Repertoire & language | Paraphrase, pertanyaan terbuka, kriteria threshold, options, dissent, dan stop rule digunakan untuk menghubungkan profit dan trust. |
-| Response & adaptation | Jawaban Jon mengubah framing solusi; dissent kemudian mengubah skala action dari migrasi penuh ke pilot. |
-| Agreement/action | Owner, lingkup, stop rule, dan review dirumuskan. Penyelesaian pilot/review belum dibuktikan. |
-| Relationship outcome | Kekhawatiran Jon diakui dan diakomodasi; bukti dampak hubungan/feedback observer masih dibutuhkan. |
+| Person & character | Jon diperlakukan sebagai individu dengan pengalaman dan authority atas tokonya; buyer/komunitas tidak dianggap telah menyetujui keputusan. |
+| Objective & state | Tujuan berkembang dari Attention ke evaluasi dan Action terbatas. Perubahan state Jon didukung respons langsung. |
+| Repertoire & language | Paraphrase, pertanyaan terbuka, threshold, options, dissent, dan stop rule menghubungkan profit dengan trust. |
+| Response & adaptation | Jawaban Jon mengubah framing solusi; dissent mengubah migrasi penuh menjadi pilot. |
+| Agreement/action | Owner, scope, stop rule, dan review dirumuskan dalam kesepakatan. Penyelesaian pilot/review belum dibuktikan. |
+| Relationship outcome | Kekhawatiran Jon didengar dan diakomodasi; dampak jangka panjang tidak disimpulkan dari satu rangkaian chat. |
 
 ## Penggunaan AI
 
@@ -101,25 +99,23 @@ AI membantu menyusun dan memeriksa narasi berdasarkan portfolio dan evidence yan
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Feedback capstone dari observer/dosen belum tersedia. Bukti percakapan Jon menunjukkan keberatan terhadap migrasi penuh dan pilihan pilot.
+**Feedback yang diterima:** Observer capstone belum memberikan feedback. Dalam percakapan, Jon menyatakan keberatan terhadap migrasi penuh dan memilih pilot lima produk.
 
-**Adaptation/replay:** Usulan migrasi penuh diubah menjadi pilot lima produk, dengan pengecekan dan review sebelum migrasi selanjutnya.
+**Adaptation/replay:** Usulan migrasi penuh diubah menjadi pilot lima produk dengan pengecekan dan review sebelum migrasi selanjutnya. Ini adalah adaptation dalam negosiasi terdokumentasi, bukan replay setelah feedback observer.
 
-**Next practice:** Lakukan/rekam capstone dengan observer, minta feedback spesifik, ulangi bagian decisive adaptation, dan dokumentasikan respons serta hasil pilot/review jika benar-benar dilaksanakan.
+**Next practice:** Lakukan capstone performance dengan observer, kumpulkan feedback spesifik, replay bagian decisive adaptation, dan dokumentasikan respons serta hasil pilot/review jika dilaksanakan.
 
 ## Self-assessment
 
-Skor ditunda sampai evidence capstone baru, observer feedback, replay, dan outcome action tersedia. Nilai tidak disimpulkan hanya dari kualitas ringkasan retrospektif.
-
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | — | Peta dan batas authority tersedia dari Weeks 9–11; stakeholder lain belum diwawancarai. |
-| Objective & State | — | Perubahan state Jon didukung chat; belum ada observasi capstone baru. |
-| Repertoire, Language & AI | — | Adaptasi dan AI boundary dijelaskan; prompt/output audit trail perlu dilampirkan. |
-| Response & Adaptation | — | Adaptasi pilot didukung screenshot; observer feedback/replay capstone belum ada. |
-| Agreement, Action & Relationship | — | Agreement pilot tersedia; pelaksanaan, review, dan relationship feedback belum dikonfirmasi. |
+| Person & Character | 3 | Peran Jon, saya, buyer, komunitas, dan platform dibedakan dengan batas authority. |
+| Objective & State | 3 | Storyline TAIDA Jon didukung percakapan; stakeholder lain tidak digeneralisasi. |
+| Repertoire, Language & AI | 3 | Adaptation, dissent, stop rule, dan AI critique dijelaskan secara proporsional. |
+| Response & Adaptation | 3 | Dissent mengubah usulan menjadi pilot; belum ada observer feedback/replay capstone. |
+| Agreement, Action & Relationship | 3 | Agreement pilot memiliki owner dan review, tetapi hasil pelaksanaan belum tersedia. |
 
-**Total:** — / 20
+**Total refleksi retrospektif:** 15 / 20. Skor ini menilai storyline dan evidence Weeks 6–11, bukan performance capstone baru.
 
 ::: {.assessor-only}
 ### Assessment dosen
