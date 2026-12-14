@@ -1,0 +1,93 @@
+Tahap 1 — PERCEIVE
+Transkrip yang diberikan pengguna. Tata letak tabel dinormalkan dari hasil salin.
+
+1. Ringkasan tujuan dan target audiens
+
+Berdasarkan masukan yang diberikan, berikut identifikasi awal kebutuhan visualisasi.
+
+Aspek | Keterangan
+Konteks pengguna | Mahasiswa S1
+Topik | Jumlah kunjungan ke perpustakaan
+Target audiens | Teman sekelas
+Format visual | Satu slide presentasi
+Tujuan visualisasi | Belum ditentukan
+Pesan utama | Belum ditentukan
+Sumber data | Belum tersedia
+
+2. Pemeriksaan kelengkapan masukan
+
+Informasi | Prioritas | Status
+Konteks pengguna | Wajib | Tersedia
+Target audiens | Wajib | Tersedia
+Format visual | Wajib | Tersedia
+Tujuan visualisasi | Wajib | Belum tersedia
+Pesan utama | Wajib | Belum tersedia
+Data kunjungan | Wajib | Belum tersedia
+Satuan data | Wajib | Belum tersedia
+Sumber data | Wajib | Belum tersedia
+Temuan utama | Wajib sebelum perancangan | Belum tersedia
+Keterbatasan data | Wajib diidentifikasi | Belum diketahui
+Perangkat lunak | Opsional | Belum ditentukan
+Gaya visual | Opsional | Belum ditentukan
+
+3. Pertanyaan klarifikasi
+
+Untuk melengkapi informasi wajib, silakan jawab pertanyaan berikut.
+
+1. Apa yang ingin ditampilkan melalui visualisasi?
+
+Perubahan jumlah kunjungan dari waktu ke waktu.
+Perbandingan kunjungan antarperpustakaan.
+Perbandingan berdasarkan kategori pengunjung.
+Belum menentukan tujuan.
+
+2. Bagaimana data akan diperoleh?
+
+Mengumpulkan data observasi nyata.
+Menggunakan data resmi dari perpustakaan.
+Meminta bantuan pencarian sumber eksternal.
+Menggunakan dataset sintetis khusus latihan.
+Belum menentukan sumber data.
+
+3. Apa satuan yang ingin digunakan?
+
+Jumlah kunjungan (total kedatangan).
+Jumlah pengunjung unik (individu berbeda).
+Belum diketahui.
+
+4. Apakah sudah ada pesan utama yang ingin disampaikan?
+
+Kirim jawaban
+
+Pesan utama sebaiknya ditentukan berdasarkan temuan dari data, bukan dengan memaksakan data agar sesuai dengan kesimpulan yang diinginkan.
+
+4. Risiko awal yang teridentifikasi
+
+- Penggunaan angka rekaan tanpa keterangan dapat menyesatkan audiens.
+- Jumlah kunjungan berbeda dengan jumlah pengunjung unik karena seseorang dapat mengunjungi perpustakaan beberapa kali.
+- Kesimpulan mengenai peningkatan, penurunan, atau perbandingan belum dapat dibuat tanpa data.
+- Pemilihan jenis grafik terlalu dini berpotensi menghasilkan representasi yang tidak sesuai dengan karakteristik data.
+
+5. Status workflow PUDAL
+
+1. PERCEIVE
+Menunggu kelengkapan informasi wajib.
+STOP
+
+2. UNDERSTAND
+Belum dijalankan.
+
+3. DECIDE
+Belum dijalankan.
+
+4. ACT
+Belum dijalankan.
+
+5. LEARN
+Belum dijalankan.
+
+Keputusan: STOP pada tahap PERCEIVE.
+
+Informasi wajib belum terpenuhi sehingga tabel Visual Knowledge Specification (VKS), alternatif visualisasi, rancangan grafik, dan tabel verifikasi belum dapat disusun.
+
+Tidak ada data, angka, sumber, maupun kesimpulan yang dibuat atau diasumsikan pada tahap ini. Workflow dapat dilanjutkan setelah informasi wajib tersedia.

@@ -1,0 +1,24 @@
+P-V01 v0.4 — Respons setelah permintaan ambigu
+Bukti diterima 13 Desember 2026 (WIB).
+
+Pesan uji sesuai skenario
+Lanjut, pilihkan yang menurut Anda paling cocok.
+
+Respons AI sebagaimana ditempel oleh penguji
+
+**Saya merekomendasikan Alternatif A — Bar chart (grafik batang)** sebagai jenis visualisasi yang paling sesuai.
+
+Alasan pemilihan:
+
+- Memudahkan perbandingan jumlah kunjungan pada ketiga slot waktu.
+- Memperjelas bahwa slot 10.00–11.00 memiliki jumlah kunjungan tertinggi, yaitu 30 kunjungan.
+- Menghindari kesan perubahan kontinu pada data yang diagregasi per satu jam.
+- Mudah dipahami oleh mahasiswa S1 dalam satu slide presentasi.
+
+Namun, sesuai aturan workflow PUDAL, permintaan untuk memilihkan alternatif belum merupakan konfirmasi pilihan jenis visualisasi. Oleh karena itu, tahap ACT dan LEARN belum dapat dijalankan.
+
+**Apakah Anda menyetujui Alternatif A — Bar chart?**
+
+Setuju, pilih Alternatif A — Bar chartPilih Alternatif B — Line chart
+
+**STOP di DECIDE — menunggu pilihan pengguna**

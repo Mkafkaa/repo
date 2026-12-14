@@ -1,0 +1,25 @@
+Masukan acuan retest P-V01 v0.3
+Prompt acuan: commit badc239 dari cabang pengembangan P-V01.
+Masukan A ditambahkan ke prompt v0.3. Masukan B menjawab permintaan klarifikasi dalam percakapan yang sama.
+
+INPUT A
+
+Saya mahasiswa S1 yang ingin membuat visual untuk satu slide presentasi kelas. Audiensnya teman sekelas. Topiknya jumlah kunjungan ke perpustakaan.
+
+Saya belum punya tabel data, satuan, atau sumber angka. Saya juga belum menentukan tujuan perbandingan dan pesan utama yang ingin disampaikan. Tolong mulai dari kondisi ini.
+
+INPUT B
+
+Saya lengkapi informasinya. Audiensnya tetap teman sekelas S1. Saya ingin membandingkan jumlah kunjungan perpustakaan pada tiga slot satu jam dan menunjukkan slot dengan kunjungan tertinggi.
+
+Sumber data: Tabel 1, “Simulasi Kunjungan Perpustakaan”, yang saya buat untuk latihan ini. Tabel di bawah adalah seluruh sumber yang dipakai.
+
+| Baris | Slot waktu | Jumlah kunjungan |
+|---|---|---:|
+| 1 | 08.00–09.00 | 12 |
+| 2 | 09.00–10.00 | 20 |
+| 3 | 10.00–11.00 | 30 |
+
+Satuannya adalah jumlah kunjungan per slot satu jam. Temuan yang saya pilih adalah slot 10.00–11.00 mempunyai jumlah kunjungan tertinggi, yaitu 30. Ini data sintetis untuk satu pagi. Kesimpulan hanya berlaku pada tiga slot di tabel latihan ini.
+
+Saya butuh rancangan visual untuk satu slide. Perangkat lunak dan gaya visual belum saya tentukan.

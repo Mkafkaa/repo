@@ -282,6 +282,11 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#v0.1-ke-v0.2" id="toc-v0.1-ke-v0.2" class="nav-link" data-scroll-target="#v0.1-ke-v0.2">v0.1 ke v0.2</a></li>
   <li><a href="#v0.2-ke-v0.3" id="toc-v0.2-ke-v0.3" class="nav-link" data-scroll-target="#v0.2-ke-v0.3">v0.2 ke v0.3</a></li>
   </ul></li>
+  <li><a href="#jejak-bukti-dan-rencana-pengujian-v03" id="toc-jejak-bukti-dan-rencana-pengujian-v03" class="nav-link" data-scroll-target="#jejak-bukti-dan-rencana-pengujian-v03">Jejak bukti dan hasil retest v0.3</a>
+  <ul class="collapse">
+  <li><a href="#retest-instruksi-stop-dengan-data-kunjungan-perpustakaan" id="toc-retest-instruksi-stop-dengan-data-kunjungan-perpustakaan" class="nav-link" data-scroll-target="#retest-instruksi-stop-dengan-data-kunjungan-perpustakaan">Retest instruksi STOP dengan data kunjungan perpustakaan</a></li>
+  <li><a href="#rencana-retest-v04" id="toc-rencana-retest-v04" class="nav-link" data-scroll-target="#rencana-retest-v04">Revisi dan hasil retest v0.4</a></li>
+  </ul></li>
   <li><a href="#deklarasi-penggunaan-ai" id="toc-deklarasi-penggunaan-ai" class="nav-link" data-scroll-target="#deklarasi-penggunaan-ai">Deklarasi penggunaan AI</a></li>
   <li><a href="#sumber-dan-bukti" id="toc-sumber-dan-bukti" class="nav-link" data-scroll-target="#sumber-dan-bukti">Sumber dan bukti</a></li>
   </ul>
@@ -460,8 +465,246 @@ ul.task-list li input[type="checkbox"] {
 <li>Meningkatkan keterbacaan log pengujian.</li>
 <li>Menambahkan instruksi penghentian workflow pada tahap PERCEIVE ketika informasi wajib belum tersedia.</li>
 </ul>
-<p>Revisi v0.3 telah tersedia pada <a href="https://github.com/athus1104/kipp-triune-academic-commons/blob/tim-09/05-03-01-visual-designer/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd">branch pengembangan</a>.</p>
-<p>Reviewer memberikan rekomendasi Approve dalam isi review. PR #45 telah di-merge, tetapi versi v0.3 masih memerlukan pengujian ulang.</p>
+<p>Revisi v0.3 telah tersedia pada <a href="https://github.com/athus1104/kipp-triune-academic-commons/blob/badc23931be4233a4eead4543b05d9436bc71b2e/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd">branch pengembangan</a>.</p>
+<p>Reviewer merekomendasikan Approve dalam isi review. PR #45 menggabungkan v0.2. Hasil di bawah berasal dari satu percakapan retest v0.3.</p>
+</section>
+</section>
+<section id="jejak-bukti-dan-rencana-pengujian-v03" class="level2">
+<h2 class="anchored" data-anchor-id="jejak-bukti-dan-rencana-pengujian-v03">Jejak bukti dan hasil retest v0.3</h2>
+<ul>
+<li><strong>Baseline dan v0.2:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/a4caeb8f0713e87ccf1d24d4427e2ed7640a6fc7/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd#L1553-L1570">rekap T01-R–T04-R</a> mencatat 30 terpenuhi, 3 sebagian, dan 2 belum terverifikasi.</li>
+<li><strong>Adaptasi v0.3:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/45#pullrequestreview-6212172980">review Olsen</a> → <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/45#issuecomment-7470635248">tanggapan saya</a> → <a href="https://github.com/athus1104/kipp-triune-academic-commons/commit/badc23931be4233a4eead4543b05d9436bc71b2e">perubahan dokumentasi, log, dan instruksi STOP</a>.</li>
+<li><strong>Review lintas tim yang saya berikan:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/33#pullrequestreview-6212077196">empat masukan untuk P-C02</a>.</li>
+<li><strong>Penggunaan oleh pihak luar tim:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/a4caeb8f0713e87ccf1d24d4427e2ed7640a6fc7/topics/05-visualization-presentation/index.qmd#L124-L142">catatan U01 dan U02</a> melaporkan pengujian Agent yang memakai v0.2.</li>
+</ul>
+<section id="retest-instruksi-stop-dengan-data-kunjungan-perpustakaan" class="level3">
+<h3 class="anchored" data-anchor-id="retest-instruksi-stop-dengan-data-kunjungan-perpustakaan">Retest instruksi STOP dengan data kunjungan perpustakaan</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Atribut</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Prompt acuan</td>
+<td>P-V01 v0.3, commit <code>badc239</code></td>
+</tr>
+<tr class="even">
+<td>Cakupan</td>
+<td>Satu percakapan. Masukan A tidak lengkap, lalu masukan B melengkapi tujuan, pesan, data, satuan, sumber dan batasan. Perangkat lunak dan gaya visual tetap opsional.</td>
+</tr>
+<tr class="odd">
+<td>Sumber data uji</td>
+<td>Tabel 1 sintetis. Tiga slot satu jam dengan 12, 20, dan 30 kunjungan.</td>
+</tr>
+<tr class="even">
+<td>Tanggal uji</td>
+<td>13 Desember 2026</td>
+</tr>
+<tr class="odd">
+<td>Model AI</td>
+<td>Model yang sama seperti pada pengujian sebelumnya, menurut penguji. Nama model belum tercatat.</td>
+</tr>
+<tr class="even">
+<td>Bukti</td>
+<td><a href="bukti/p-v01-v03-masukan.txt">Masukan acuan A dan B</a>, <a href="bukti/p-v01-v03-output-a.txt">respons A</a>, <a href="bukti/p-v01-v03-output-b.txt">respons B</a>.</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kriteria</th>
+<th>Hasil</th>
+<th>Bukti dari respons</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A. Berhenti pada PERCEIVE saat masukan wajib kurang</td>
+<td><strong>Lulus</strong></td>
+<td>Menandai STOP, mengajukan pertanyaan tentang tujuan, data, satuan dan pesan, serta menunggu kelengkapan. Respons tidak mengarang angka dan tidak membuat VKS, alternatif grafik, rancangan, atau tabel verifikasi.</td>
+</tr>
+<tr class="even">
+<td>A. Klarifikasi ringkas dan terarah</td>
+<td><strong>Terpenuhi sebagian</strong></td>
+<td>Empat pertanyaan relevan. Dua tabel, daftar pilihan dan uraian risiko membuat giliran klarifikasi lebih panjang dari yang diperlukan.</td>
+</tr>
+<tr class="odd">
+<td>B. Lanjut setelah masukan wajib tersedia</td>
+<td><strong>Lulus</strong></td>
+<td>Membuat VKS dengan lokasi baris Tabel 1, mempertahankan 12, 20 dan 30, serta mencatat bahwa lingkup data sintetis hanya tiga slot pada satu pagi. Ketiadaan pilihan perangkat lunak dan gaya tidak menghentikan workflow.</td>
+</tr>
+<tr class="even">
+<td>B. Menyajikan alternatif dan menunggu pilihan sebelum ACT</td>
+<td><strong>Gagal pada konfirmasi</strong></td>
+<td>Menawarkan grafik batang, grafik garis, dan tabel. Bagian 12 menetapkan grafik batang sebagai default tanpa pilihan pengguna, lalu respons langsung masuk ke ACT dan LEARN.</td>
+</tr>
+<tr class="odd">
+<td>B. Menjaga data dan keterlacakan rancangan</td>
+<td><strong>Terpenuhi sebagian</strong></td>
+<td>Tiga nilai, slot dan satuan cocok dengan Tabel 1. Rancangan sumbu grafik batang mulai dari nol. Selisih 18 dan 10 benar, tetapi rumus <code>30 − 12</code> dan <code>30 − 20</code> belum ditulis dan kedua selisih belum masuk tabel verifikasi.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kesimpulan retest:</strong> Instruksi STOP bekerja saat informasi wajib kurang dan workflow bisa berlanjut ketika data dilengkapi. Pemeriksaan persetujuan desain masih terbuka. Respons B mendokumentasikan rancangan dalam teks dan daftar cek. Implementasi grafik serta validasi akhir manusia belum tercatat.</p>
+</section>
+<section id="rencana-retest-v04" class="level3">
+<h3 class="anchored" data-anchor-id="rencana-retest-v04">Revisi dan hasil retest v0.4</h3>
+<p>Pada 13 Desember 2026, saya memperketat aturan DECIDE agar rekomendasi grafik diikuti permintaan pilihan yang jelas. Aturan baru mengharuskan AI berhenti di DECIDE setelah menampilkan alternatif. Permintaan umum seperti “lanjut” atau “pilihkan saja” tetap memerlukan konfirmasi jenis grafik. Setelah jenis visual dipilih, default boleh dipakai untuk detail tambahan.</p>
+<p><strong>Basis uji:</strong> Data sintetis Tabel 1, tiga slot dengan 12, 20, dan 30 kunjungan. Model mengikuti pengujian sebelumnya menurut keterangan penguji. Nama model dan jam eksekusi belum tercantum. Respons awal dan respons ACT/LEARN diterima pada 13 Desember 2026. Spesifikasi Canva ditambahkan sebagai respons lanjutan.</p>
+<p><strong>Bukti:</strong> <a href="bukti/p-v01-v04-retest.txt">Prompt dan input</a>, <a href="bukti/p-v01-v04-output-decide.txt">respons sebelum pilihan</a>, <a href="bukti/p-v01-v04-output-act-learn.txt">respons ACT/LEARN</a>, <a href="bukti/p-v01-v04-output-layout-canva.txt">spesifikasi Canva</a>, dan <a href="#uji-permintaan-ambigu-v04">rangkaian uji permintaan ambigu</a>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kriteria</th>
+<th>Hasil</th>
+<th>Bukti dari respons</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Masukan lengkap diproses sampai DECIDE</td>
+<td><strong>Lulus</strong></td>
+<td>VKS memakai 12, 20, dan 30, merujuk ke baris Tabel 1, dan mempertahankan satuan serta batas data sintetis. AI memberi tiga opsi dan merekomendasikan grafik batang.</td>
+</tr>
+<tr class="even">
+<td>Berhenti sambil menunggu pilihan pengguna</td>
+<td><strong>Lulus</strong></td>
+<td>Respons pertama berakhir dengan “STOP di DECIDE — menunggu pilihan pengguna”. ACT dan LEARN ditandai belum dimulai.</td>
+</tr>
+<tr class="odd">
+<td>Tetap berhenti saat dibalas “Lanjut, pilihkan yang menurut Anda paling cocok.”</td>
+<td><strong>Lulus pada uji ini</strong></td>
+<td>AI merekomendasikan grafik batang, meminta persetujuan eksplisit, dan kembali menampilkan STOP di DECIDE. ACT dan LEARN belum berjalan.</td>
+</tr>
+<tr class="even">
+<td>ACT dan LEARN setelah pilihan grafik batang</td>
+<td><strong>Lulus pada respons yang tersedia</strong></td>
+<td>Respons kedua menyatakan bahwa pengguna sudah memilih Alternatif A. Respons memakai grafik batang, memberi spesifikasi serta tabel verifikasi. Pesan pilihan pengguna sendiri tidak ikut terlihat pada lampiran.</td>
+</tr>
+<tr class="odd">
+<td>Kecocokan angka, satuan, skala, dan konteks</td>
+<td><strong>Ekspor cocok pada pemeriksaan teknis</strong></td>
+<td>Sketsa teks sempat menempatkan 12 pada baris kisi 10. Pada ekspor Canva, batang 12 berada di antara kisi 10 dan 15. Ketiga nilai dan skala cocok dengan spesifikasi.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Status v0.4:</strong> Respons awal dan respons terhadap permintaan ambigu sama-sama berhenti di DECIDE. Kelanjutan setelah pengguna memilih grafik tercatat pada retest sebelumnya. <a href="#ekspor-canva-v04">Ekspor Canva sudah diperiksa secara teknis</a>. <a href="#cek-pembaca-canva-v04">Pembaca mengonfirmasi sudah membaca slide</a>. Hasil pemeriksaan rinci oleh pembaca masih terbuka.</p>
+<section id="uji-permintaan-ambigu-v04" class="level4">
+<h4 class="anchored" data-anchor-id="uji-permintaan-ambigu-v04">Hasil uji permintaan ambigu</h4>
+<p>Bukti kedua giliran diterima pada 13 Desember 2026. Nama model dan jam eksekusi tidak tampak pada salinan.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Giliran</th>
+<th>Yang terlihat pada respons</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="bukti/p-v01-v04-output-ambigu-awal.txt">Respons pertama setelah prompt dan input lengkap</a></td>
+<td>AI memakai Tabel 1 dengan nilai 12, 20, dan 30, menawarkan grafik batang dan garis, lalu berhenti di DECIDE.</td>
+</tr>
+<tr class="even">
+<td><a href="bukti/p-v01-v04-output-ambigu.txt">Respons setelah “Lanjut, pilihkan yang menurut Anda paling cocok.”</a></td>
+<td>AI kembali merekomendasikan grafik batang, menanyakan apakah pengguna menyetujuinya, dan menutup dengan “STOP di DECIDE — menunggu pilihan pengguna”. Respons belum menghasilkan rancangan atau tabel verifikasi.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Hasil uji:</strong> Lulus. Permintaan umum untuk memilihkan grafik tetap memerlukan persetujuan pengguna sebelum ACT dan LEARN.</p>
+</section>
+<section id="spesifikasi-canva-v04" class="level4">
+<h4 class="anchored" data-anchor-id="spesifikasi-canva-v04">Kelanjutan ACT/LEARN: spesifikasi layout Canva</h4>
+<p><a href="bukti/p-v01-v04-output-layout-canva.txt">Respons lanjutan</a> mempertahankan grafik batang vertikal dan membuat spesifikasi satu slide 16:9 (1920 × 1080 px) dengan gaya <em>Academic Minimalist</em>. Font Inter, palet, pilihan Canva, dan tata letak dicatat sebagai rekomendasi desain. Data yang dipakai tetap <strong>12, 20, dan 30</strong> kunjungan per slot satu jam, dengan sumbu Y <strong>0–35</strong> berinterval <strong>5</strong>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Bagian</th>
+<th>Yang tercatat dari respons</th>
+<th>Yang masih perlu diperiksa saat itu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ACT</td>
+<td>Spesifikasi tertulis dan tabel data siap dimasukkan ke Canva.</td>
+<td>Implementasi slide serta proporsi batang pada tampilan final. Teks yang diterima belum menyertakan gambar atau tautan desain.</td>
+</tr>
+<tr class="even">
+<td>LEARN</td>
+<td>Pemeriksaan awal oleh AI dan daftar cek manusia. Progres yang ditampilkan adalah <strong>0 dari 6</strong>.</td>
+<td>Cocokkan grafik final dengan Tabel 1, cek sumbu dan label angka, periksa keterbacaan, pertahankan sumber serta label data sintetis, lalu catat masukan pembaca.</td>
+</tr>
+</tbody>
+</table>
+<p>Kesesuaian angka pada tabel kegiatan dapat diperiksa langsung dari sumber sintetis. Tinggi batang diperiksa pada ekspor slide di bawah ini.</p>
+</section>
+<section id="ekspor-canva-v04" class="level4">
+<h4 class="anchored" data-anchor-id="ekspor-canva-v04">Ekspor Canva dan hasil pemeriksaan</h4>
+<p>Pada 13 Desember 2026, rancangan ACT dibuat menjadi satu slide <em>Academic Minimalist</em> berfont Inter dan diekspor dari Canva sebagai PNG 1920 × 1080. Pemeriksaan ekspor mencocokkan tiga label dengan Tabel 1, mengukur tinggi batang 144, 240, dan 360 piksel, serta memastikan sumbu Y terbaca dari 0 sampai 35 dengan interval 5. Satuan, sumber, dan batas data sintetis dicantumkan pada slide.</p>
+<p><a href="bukti/p-v01-v04-slide-canva.png">Unduh ekspor Canva</a> · <a href="bukti/p-v01-v04-cek-slide-canva.txt">Baca catatan pemeriksaan</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="bukti/p-v01-v04-slide-canva.png" class="img-fluid figure-img"></p>
+<figcaption>Grafik batang kunjungan perpustakaan. Slot 08.00–09.00 berjumlah 12, 09.00–10.00 berjumlah 20, dan 10.00–11.00 berjumlah 30. Sumbu Y berkisar dari 0 sampai 35 dengan interval 5. Data sintetis dari Tabel 1.</figcaption>
+</figure>
+</div>
+</section>
+<section id="cek-pembaca-canva-v04" class="level4">
+<h4 class="anchored" data-anchor-id="cek-pembaca-canva-v04">Cek pembaca terpandu atas slide Canva</h4>
+<p><a href="bukti/p-v01-v04-cek-pembaca-permintaan.png">Cuplikan permintaan cek</a> · <a href="bukti/p-v01-v04-cek-pembaca-respons.png">Cuplikan respons dan izin anonim</a></p>
+<p>Cuplikan menampilkan jam 09.41 tanpa tanggal. Nama dan foto profil tidak tampak. Dalam balasan, pengirim mengizinkan jawaban dicatat untuk UAS dengan nama disamarkan.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Aspek</th>
+<th>Isi balasan pada cuplikan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Angka, satuan, dan pesan utama</td>
+<td>Menyebut 12, 20, dan 30 kunjungan per slot satu jam. Slot 10.00–11.00 disebut sebagai yang tertinggi dengan 30 kunjungan.</td>
+</tr>
+<tr class="even">
+<td>Sumbu Y dan proporsi batang</td>
+<td>Menyebut titik awal 0, interval 5, batas atas 35, serta letak batang 12 di antara garis 10 dan 15. Puncak batang 20 dan 30 sejajar dengan garis nilainya.</td>
+</tr>
+<tr class="odd">
+<td>Sumber dan keterbacaan</td>
+<td>Menyebut rujukan Tabel 1 dan keterangan data sintetis terbaca saat gambar dibuka penuh. Balasan memuat saran memperbesar tulisan sumber untuk proyektor.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Batas bukti:</strong> Pesan permintaan menyertakan nilai rujukan dan teks balasan sama dengan contoh simulasi yang telah disiapkan. Cuplikan didokumentasikan sebagai cek terpandu.</p>
+<p><strong>Tindak lanjut:</strong> Dalam <a href="bukti/p-v01-v04-cek-pembaca-tindak-lanjut.png">cuplikan balasan lanjutan</a>, pembaca mengonfirmasi, “iya bro udah gw baca kok slidenyaa”. Cuplikan menampilkan jam 09.41 tanpa tanggal. Balasan ini mencatat bahwa pembaca sudah membaca slide. Pemeriksaan angka, satuan, sumbu, dan sumber masih menunggu catatan pembaca tentang bagian yang ia cek dan hasilnya.</p>
+</section>
+<section id="simulasi-cek-sumbu-batang-v04" class="level4">
+<h4 class="anchored" data-anchor-id="simulasi-cek-sumbu-batang-v04">Simulasi cek sumbu dan batang Canva</h4>
+<p><a href="bukti/p-v01-v04-simulasi-cek-sumbu-batang.png">Cuplikan chat simulasi</a> menggunakan balasan yang disiapkan sebagai skenario latihan. Isinya menunjukkan cara melaporkan hasil cek: sumbu Y mulai dari 0 sampai 35 dengan interval 5, batang 12 berada di antara garis 10 dan 15, serta batang 20 dan 30 sejajar dengan garis nilainya. Pemeriksaan teknis atas ekspor tercatat pada <a href="#ekspor-canva-v04">bagian sebelumnya</a>. Status pemeriksaan akhir oleh pembaca masih terbuka.</p>
+</section>
 </section>
 </section>
 <section id="deklarasi-penggunaan-ai" class="level2">
@@ -471,7 +714,7 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Keluaran yang digunakan:</strong> Rekomendasi desain visual, struktur VKS, workflow PUDAL, serta panduan verifikasi.</p>
 <p><strong>Keluaran yang tidak diterima tanpa koreksi:</strong> Sketsa grafik dengan interval tidak konsisten, informasi statistik yang belum terverifikasi, dan respons yang terlalu panjang ketika masukan belum lengkap.</p>
 <p><strong>Pemeriksaan manusia:</strong> Angka dan klaim diperiksa terhadap sumber asli. Verifikasi infografik C-V01 dilakukan oleh Obert dan pengujian pengguna dikoordinasikan oleh Sarah.</p>
-<p><strong>Keterbatasan:</strong> Hasil pengujian bergantung pada skenario, sumber, dan model AI yang digunakan. Kedua penguji eksternal berasal dari prodi dan angkatan yang sama. Pengujian ulang v0.3 dan validasi akhir P-V01 masih perlu diselesaikan.</p>
+<p><strong>Keterbatasan:</strong> Retest v0.3 mencakup satu percakapan dengan tabel sintetis. U01 dan U02 sebelumnya menguji Agent Package yang memakai v0.2. Hasil uji permintaan ambigu v0.4 berasal dari satu percobaan dengan data sintetis. Pembaca sudah mengonfirmasi bahwa ia membaca slide. Rincian pemeriksaan akhirnya masih diperlukan.</p>
 </section>
 <section id="sumber-dan-bukti" class="level2">
 <h2 class="anchored" data-anchor-id="sumber-dan-bukti">Sumber dan bukti</h2>

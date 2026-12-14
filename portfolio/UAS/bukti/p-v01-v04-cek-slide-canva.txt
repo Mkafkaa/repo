@@ -1,0 +1,37 @@
+P-V01 v0.4 — Pemeriksaan ekspor slide Canva
+Tanggal pemeriksaan 13 Desember 2026 (WIB)
+Artefak p-v01-v04-slide-canva.png
+
+Basis pemeriksaan
+Tabel 1, Simulasi Kunjungan Perpustakaan, dari masukan retest P-V01 v0.4
+(p-v01-v04-retest.txt). Data sintetis untuk tiga slot satu jam pada satu pagi.
+
+Slot waktu    | Tabel 1 | Label di PNG | Tinggi batang | Hasil
+08.00–09.00   | 12      | 12           | 144 px         | Sesuai
+09.00–10.00   | 20      | 20           | 240 px         | Sesuai
+10.00–11.00   | 30      | 30           | 360 px         | Sesuai
+
+Hasil visual dan pengukuran
+- Ketiga batang memakai garis dasar nol yang sama. Skala Y memiliki label
+  0, 5, 10, 15, 20, 25, 30, dan 35. Jarak 60 piksel per interval 5 setara
+  dengan 12 piksel per kunjungan. Batang 12 berada di antara garis 10 dan 15.
+- Grafik batang vertikal memakai satuan kunjungan per slot satu jam. Dua
+  batang awal berwarna #A7B7CD dan batang 30 disorot dengan #2455A4.
+- Ekspor berisi satu slide PNG 1920 × 1080 (16:9). Judul, nilai, label sumbu,
+  slot waktu, sumber Tabel 1, dan keterangan data sintetis terbaca pada PNG.
+  Kesimpulan pada slide dibatasi pada tiga slot simulasi.
+- Desain memakai font Inter. Sumbu, batang dan label disusun dari elemen
+  Canva yang dapat diedit agar jarak skala dan warna tetap tepat saat diekspor.
+
+Status verifikasi
+Codex mencocokkan isi PNG dengan Tabel 1 dan mengukur piksel dari file unduhan
+Canva.
+
+Setelah pemeriksaan teknis, dua cuplikan cek pembaca terpandu ditambahkan
+ke bagian Review, Uji Pengguna, dan Revisi. Teks balasan sama dengan contoh
+simulasi yang sudah disiapkan. Pada p-v01-v04-cek-pembaca-tindak-lanjut.png,
+pembaca mengonfirmasi sudah membaca slide. Rincian pemeriksaan akhir dari
+pembaca masih diperlukan.
+
+Cuplikan p-v01-v04-simulasi-cek-sumbu-batang.png mendokumentasikan skenario
+latihan untuk menyampaikan hasil cek sumbu dan proporsi batang.
