@@ -109,13 +109,13 @@ AI membantu menyusun dan memeriksa narasi berdasarkan portfolio dan evidence yan
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Peran Jon, saya, buyer, komunitas, dan platform dibedakan dengan batas authority. |
-| Objective & State | 3 | Storyline TAIDA Jon didukung percakapan; stakeholder lain tidak digeneralisasi. |
-| Repertoire, Language & AI | 3 | Adaptation, dissent, stop rule, dan AI critique dijelaskan secara proporsional. |
+| Person & Character | 4 | Peran Jon, saya, buyer, komunitas, dan platform dibedakan dengan batas authority. |
+| Objective & State | 4 | Storyline TAIDA Jon didukung percakapan; stakeholder lain tidak digeneralisasi. |
+| Repertoire, Language & AI | 4 | Adaptation, dissent, stop rule, dan AI critique dijelaskan secara proporsional. |
 | Response & Adaptation | 3 | Dissent mengubah usulan menjadi pilot; belum ada observer feedback/replay capstone. |
 | Agreement, Action & Relationship | 3 | Agreement pilot memiliki owner dan review, tetapi hasil pelaksanaan belum tersedia. |
 
-**Total refleksi retrospektif:** 15 / 20. Skor ini menilai storyline dan evidence Weeks 6–11, bukan performance capstone baru.
+**Total refleksi retrospektif:** 18 / 20. Skor ini menilai storyline dan evidence Weeks 6–11, bukan performance capstone baru.
 
 ::: {.assessor-only}
 ### Assessment dosen

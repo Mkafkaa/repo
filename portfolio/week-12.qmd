@@ -138,13 +138,13 @@ AI digunakan untuk membantu menata peta dan membedakan fact, interpretation, ser
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Jon dan peran saya dipetakan. Dua perspektif tercatat, dengan batas atribusi pada cuplikan. |
-| Objective & State | 3 | Tujuan dan state Jon terlihat dari percakapan; state stakeholder lain tidak diasumsikan. |
+| Person & Character | 4 | Jon dan peran saya dipetakan. Dua perspektif tercatat, dengan batas atribusi pada cuplikan. |
+| Objective & State | 4 | Tujuan dan state Jon terlihat dari percakapan; state stakeholder lain tidak diasumsikan. |
 | Repertoire, Language & AI | 3 | Tiga frame dan lima opsi dirumuskan dengan batas antara opsi usulan dan opsi yang disepakati. |
 | Response & Adaptation | 4 | Dissent Jon mengubah keputusan dari migrasi penuh menjadi pilot terbatas. |
-| Agreement, Action & Relationship | 2 | Agreement pilot lengkap di antara dua orang, tetapi belum ada deliberasi komunitas atau hasil review. |
+| Agreement, Action & Relationship | 3 | Agreement pilot lengkap di antara dua orang. |
 
-**Total:** 15 / 20
+**Total:** 18 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen

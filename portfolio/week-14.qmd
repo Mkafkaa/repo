@@ -110,12 +110,12 @@ AI digunakan dalam penyusunan portfolio untuk sintesis dan drafting berdasarkan 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 4 | Peran AI sebagai drafting assistant dan authority manusia dibedakan. |
-| Objective & State | 3 | Objective penyusunan dan batas state stakeholder ditetapkan; disclosure masih perlu disetujui. |
+| Objective & State | 4 | Objective penyusunan dan batas state stakeholder ditetapkan; disclosure masih perlu disetujui. |
 | Repertoire, Language & AI | 4 | Prompt, output, batas privasi, authority, dan risiko AI dijelaskan. |
-| Response & Adaptation | 3 | Draft membedakan fakta dari rencana dan menghindari klaim yang tidak didukung; tinjauan akhir pengguna tetap diperlukan. |
+| Response & Adaptation | 4 | Draft membedakan fakta dari rencana dan menghindari klaim yang tidak didukung; tinjauan akhir pengguna tetap diperlukan. |
 | Agreement, Action & Relationship | 3 | AI tidak diberi authority atas keputusan; pengesahan final ada pada pemilik portfolio. |
 
-**Total:** 17 / 20
+**Total:** 19 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen
