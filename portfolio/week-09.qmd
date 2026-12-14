@@ -2,7 +2,7 @@
 title: "Desire-State Communication"
 week: 9
 status: "Selesai"
-self_score: "18"
+self_score: "19"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -78,12 +78,37 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 >
 > **Jon:** “Lihat review orang-orang yang sudah pernah memakai, baik penjual maupun pembeli. Saya juga mau mencoba menjadi pembeli dulu sebelum berjualan di situ.”
 
-Transcript discovery, consent, dan konfirmasi problem statement dari Week 5 menjadi evidence pendukung. Bukti transaksi kecil dan persetujuan threshold pada screenshot mengubah rencana eksplorasi menjadi action yang terverifikasi.
+[Discovery dan konfirmasi masalah](week-05.qmd#evidence-feedback-dan-next-step) mendukung latar pembicaraan. Cuplikan lanjutan berisi pernyataan saya bahwa transaksi kecil sudah dicoba dan respons Jon tentang syarat sebelum lanjut. Rincian pembayaran, pengiriman, dan hasil transaksi memerlukan bukti transaksi terpisah.
 
-![Bukti transaksi kecil, kebutuhan review penjual/pembeli, dan threshold yang disepakati.](../assets/evidence/screenshot/evidence-week9-1.png)
+![Cuplikan tujuan biaya dan kepercayaan, kebutuhan ulasan, dan usulan mencoba sebagai pembeli.](../assets/evidence/screenshot/evidence-week9-1.png)
 
 ![Bukti persetujuan threshold dan stop rule untuk pembayaran/pengiriman sebelum migrasi.](../assets/evidence/screenshot/evidence-week9-2.png)
 :::
+
+### Status kriteria sebelum keputusan migrasi
+
+Ulasan pembeli dan penjual membantu menemukan masalah yang perlu diuji. Transaksi kecil dipakai untuk memeriksa apakah total biaya, pembayaran, nomor pesanan, dan penerimaan barang bisa ditelusuri. Perbandingan biaya memakai barang dan kondisi pengiriman yang setara.
+
+| Kriteria | Yang bisa diperiksa sekarang | Lampiran pendukung berikutnya |
+|---|---|---|
+| Tiga ulasan penjual dan tiga ulasan pembeli | Jumlah dan peran disepakati di chat. | Tautan atau kutipan ulasan, tanggal, dan ringkasan tema. |
+| Satu transaksi kecil | Jon mengonfirmasi bahwa pengecekan berhenti pada alur pemesanan dan opsi pembayaran. Transaksi sampai pembayaran dan penerimaan barang belum dilakukan. | Jika transaksi kelak dilakukan, simpan total checkout, penerimaan bersih penjual, status pesanan, dan bukti penerimaan barang. |
+| Perbandingan biaya | Chat menyebut tabel sebagai syarat review. | Bandingkan item, harga awal, ongkir, dan komponen biaya pada kondisi yang setara. Catat sumber dan tanggal. |
+| Aturan berhenti | Jon menyetujui penundaan migrasi jika pembayaran atau pengiriman bermasalah. Contoh pemicu adalah pembayaran berhasil tetapi pesanan tidak muncul, atau barang belum dapat dipastikan diterima. | Catatan review bersama dan keputusan jika salah satu pemicu ditemukan. |
+
+### Tindak lanjut dengan Jon
+
+Pada wawancara tindak lanjut, Jon mengingat bahwa kami sempat melihat alur pemesanan dan pilihan pembayaran. Ia menjelaskan bahwa melihat opsi kurir saja belum cukup. Sebelum pindah katalog, ia ingin mengetahui biaya akhir dan memastikan barang benar-benar sampai. Tanggal wawancara tidak terlihat pada cuplikan. Jon memberi izin mengutip percakapan dengan namanya disamarkan.
+
+**Implikasi bagi ambang kelayakan:** Saya mencatat dua bukti yang perlu diperiksa sebelum memberi rekomendasi, yakni rincian biaya akhir dan status barang diterima. Cuplikan lama memuat pernyataan saya tentang percobaan transaksi kecil. Jon kemudian menjelaskan batas pengecekan yang benar-benar dilakukan.
+
+![Cuplikan tindak lanjut tentang alur pesan, biaya akhir, pengiriman, dan izin kutip.](../assets/evidence/screenshot/follow-up-a09-a11-jon.png){width=70%}
+
+#### Konfirmasi tahap yang sempat diperiksa {#a09-konfirmasi-tahap-transaksi}
+
+Pada tindak lanjut terbaru, Jon mengonfirmasi bahwa kami baru melihat alur pesan dan opsi pembayaran. Transaksi sampai barang diterima belum terjadi. Karena itu, rincian total checkout, penerimaan bersih penjual, dan status penerimaan barang belum tersedia. Jon mengizinkan balasannya dicatat untuk tugas pada [lanjutan percakapan](../assets/evidence/screenshot/a09-a11-konfirmasi-jon-2.png). Status pilot dan review dirinci di [Minggu 11](week-11.qmd#konfirmasi-lanjutan-status-pilot).
+
+![Balasan Jon yang mengonfirmasi batas pengecekan awal TOCO dan status transaksi.](../assets/evidence/screenshot/a09-a11-konfirmasi-jon-1.png){width=70%}
 
 ## Analisis komunikasi
 
@@ -104,7 +129,7 @@ AI digunakan untuk menata hasil interview. Saya memeriksa ulang angka, batas evi
 
 **Feedback yang diterima:** Jon menginginkan biaya admin yang lebih murah atau tidak ada, dengan kepercayaan pembeli tetap terjaga. Ia menerima kemungkinan membangun reputasi baru melalui reputasi Facebook dan membutuhkan review pengguna serta pengalaman sebagai pembeli sebelum berjualan.
 **Adaptation/replay:** Saya mengubah fokus dari marketplace dengan biaya paling rendah menjadi marketplace yang seimbang dalam biaya, keamanan, reputasi, fitur, dan kemudahan.
-**Next practice:** Mengeksplorasi fitur, antarmuka, sistem pembayaran, dan sistem pengiriman marketplace alternatif dengan memulai sebagai pembeli.
+**Langkah berikutnya:** Lengkapi perbandingan biaya yang setara dan ulasan pembeli serta penjual. Jika transaksi kecil dilakukan, catat biaya akhir, status pesanan, dan penerimaan barang sebelum meninjau ambang kelayakan bersama Jon.
 
 ## Self-assessment
 
@@ -114,7 +139,7 @@ AI digunakan untuk menata hasil interview. Saya memeriksa ulang angka, batas evi
 | Objective & State | 4 | Current state dan desired state dikonfirmasi melalui percakapan langsung. |
 | Repertoire, Language & AI | 3 | Pertanyaan terbuka, value language, chain, dan penggunaan AI dijelaskan. |
 | Response & Adaptation | 4 | Jawaban Jon mengubah fokus solusi dari biaya rendah menjadi keseimbangan beberapa value. |
-| Agreement, Action & Relationship | 4 | Threshold, bukti transaksi kecil, review, tabel perbandingan, dan stop rule disepakati secara eksplisit. |
+| Agreement, Action & Relationship | 4 | Ambang evaluasi dan aturan berhenti disepakati. Tindak lanjut memperjelas bukti biaya akhir dan penerimaan barang yang perlu dicek. |
 
 **Total:** 19 / 20
 

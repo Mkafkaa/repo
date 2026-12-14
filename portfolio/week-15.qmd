@@ -52,7 +52,7 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 
 **Action/negotiation:** Pengujian awal mencakup akun, pencarian, pemesanan, opsi pembayaran/pengiriman, dan fitur penjual. Saat Jon menolak migrasi penuh karena risiko pembayaran/pengiriman dapat mengurangi kepercayaan buyer dan menambah pekerjaan pemulihan katalog, usulan diubah menjadi pilot lima produk selama tiga hari.
 
-![Dissent, trade-off, dan pilihan pilot lima produk.](../assets/evidence/screenshot/evidence-week10.png)
+![Penolakan migrasi seluruh katalog dan pilihan pilot lima produk.](../assets/evidence/screenshot/evidence-week11.png)
 
 **Decisive adaptation:** Saya menerima dissent Jon dan mengganti usulan migrasi penuh dengan pilot lima produk selama tiga hari. Saya memeriksa pembayaran, pengiriman, dan respons buyer; Jon memeriksa fitur penjual serta data katalog; review disepakati pada Jumat. Adaptation ini menjaga tujuan mengurangi biaya sambil membatasi risiko katalog dan kepercayaan buyer.
 
@@ -60,7 +60,7 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 
 Dalam percakapan 5 November, Jon memilih pilot lima produk selama tiga hari. Saya bertanggung jawab memeriksa pembayaran, pengiriman, dan respons buyer; Jon memeriksa fitur penjual serta data katalog; review dijadwalkan pada Jumat. Migrasi penuh hanya dipertimbangkan jika tidak ada masalah. Screenshot membuktikan kesepakatan rencana tersebut.
 
-**Batas laporan hasil:** Evidence membuktikan kesepakatan pilot dan pengujian fitur awal. Evidence yang dirujuk tidak membuktikan bahwa pilot lima produk selesai, review Jumat terlaksana, atau katalog dimigrasikan.
+**Batas hasil:** Dokumen yang ada mencatat kesepakatan pilot dan cek fitur awal. [Tindak lanjut Minggu 11](week-11.qmd#konfirmasi-lanjutan-status-pilot) mencatat bahwa menurut Jon pilot belum berjalan dan review Jumat belum bisa dipastikan.
 
 **Specific disagreement:** Jon menolak pemindahan semua katalog secara langsung karena risiko transaksi dan pekerjaan pemulihan. Ia memilih pilot sebagai kompromi. Buyer atau komunitas tidak hadir untuk menyatakan dissent atau agreement mereka.
 
@@ -103,7 +103,7 @@ AI membantu menyusun dan memeriksa narasi berdasarkan portfolio dan evidence yan
 
 **Adaptation/replay:** Usulan migrasi penuh diubah menjadi pilot lima produk dengan pengecekan dan review sebelum migrasi selanjutnya. Ini adalah adaptation dalam negosiasi terdokumentasi, bukan replay setelah feedback observer.
 
-**Next practice:** Lakukan capstone performance dengan observer, kumpulkan feedback spesifik, replay bagian decisive adaptation, dan dokumentasikan respons serta hasil pilot/review jika dilaksanakan.
+**Rencana capstone:** Ajukan usulan pilot lima produk dan beri ruang bagi lawan bicara untuk menyampaikan keberatan. Simpan respons awal, masukan observer tentang satu hal yang perlu diubah, serta replay pada bagian yang sama. Saat membandingkan kedua versi, periksa apakah keberatan dirangkum dengan tepat dan apakah pihak yang terlibat dapat menyebutkan penanggung jawab, batas pilot, serta waktu review. Catat hasil pelaksanaan pilot secara terpisah jika sudah tersedia.
 
 ## Self-assessment
 

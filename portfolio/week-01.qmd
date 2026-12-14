@@ -2,7 +2,7 @@
 title: "Character Map"
 week: 1
 status: "Selesai"
-self_score: "17"
+self_score: "18"
 assessor_score: "18"
 description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
 categories: [Fondasi, Person]
@@ -81,7 +81,7 @@ AI digunakan sebagai alat bantu untuk mengelompokkan pengalaman yang sudah saya 
 
 **Feedback yang diterima:** Balasan teman dan Mama pada screenshot menunjukkan pesan dipahami dan diterima. Berdasarkan pengamatan langsung saya, keluarga tidak menunjukkan kekecewaan emosional yang berlanjut; perasaan mereka tetap biasa saja karena memahami kondisi saya yang kelelahan. Hubungan keluarga setelah kejadian tetap harmonis.
 
-**Batas evidence:** Pernyataan tentang perasaan keluarga dan hubungan yang tetap harmonis berasal dari pengamatan serta penilaian saya, bukan kutipan tertulis baru dari orang tua. Screenshot chat yang terlampir tetap menjadi bukti langsung bahwa batas disampaikan dan diterima.
+**Batas bukti:** Pesan awal menunjukkan bahwa keluarga menerima keputusan saya untuk beristirahat. Check-in pada hari yang sama mencatat respons Mama. Dampak pada hubungan jangka panjang belum dapat dinilai dari percakapan ini.
 
 **Adaptation/replay:** Pada tugas berikutnya saya akan membuat checkpoint Git, mengirim ringkasan status, menyampaikan batas lebih awal, dan menyimpan screenshot chat yang dianonimkan serta feedback dengan izin.
 
@@ -96,7 +96,7 @@ AI digunakan sebagai alat bantu untuk mengelompokkan pengalaman yang sudah saya 
 
 ![Konfirmasi perasaan keluarga setelah saya tidak ikut perjalanan](../assets/evidence/screenshot/ss-whatsapp-mamah4.png){width=85%}
 
-**Interpretasi emosional dan outcome jangka panjang:** Pada 29 Mei 2026 pukul 12.42, Mama menyatakan bahwa Mama dan Papah biasa saja, tidak tersinggung, memahami saya perlu istirahat, dan hubungan tetap baik. Ini merupakan bukti tertulis langsung untuk outcome emosional keluarga, bukan hanya pengamatan saya.
+**Check-in setelah istirahat:** Pada 29 Mei 2026 pukul 12.42, Mama mengatakan ia dan Papah memahami alasan saya serta tidak tersinggung. Balasan itu menunjukkan bagaimana keluarga menerima batas saya pada hari tersebut.
 
 Screenshot lain pada pukul 06.44 juga menunjukkan bahwa Mama memahami alasan saya tidak ikut dan mengonfirmasi rangkuman saya. Screenshot ini memperkuat bukti bahwa keputusan tersebut dipahami dalam komunikasi keluarga.
 
@@ -112,7 +112,7 @@ Screenshot lain pada pukul 06.44 juga menunjukkan bahwa Mama memahami alasan say
 | Response & Adaptation | 3 | Respons terhadap deadline, ajakan, perjalanan, dan kelelahan dianalisis. |
 | Agreement, Action & Relationship | 4 | Screenshot teman dan Mama memverifikasi bahwa batas disampaikan, dipahami, dan diterima pada percakapan tersebut. |
 
-**Total sementara:** 17 / 20
+**Total:** 18 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen

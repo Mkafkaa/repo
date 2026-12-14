@@ -2,7 +2,7 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Draf siap ditinjau sebelum publikasi"
-self_score: "14"
+self_score: "16"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -39,13 +39,48 @@ Tahapan ini merupakan kerangka evaluasi, bukan klaim bahwa respons publik sudah 
 
 ## Public artifact dan sumber evidence
 
-**Copy publik yang disiapkan:**
+**Makna inti:** Uji fitur awal bisa membantu menyaring opsi marketplace. Keputusan migrasi katalog perlu perbandingan biaya total, pemeriksaan pembayaran dan pengiriman, serta masukan pembeli dan penjual.
 
-> **Saya sedang mengevaluasi TOCO sebagai alternatif marketplace untuk jual-beli diecast.** Dalam uji awal, saya memeriksa pembuatan akun, pencarian produk, alur pemesanan, opsi pembayaran dan pengiriman, serta fitur penjual. Pengalaman awal ini menunjukkan alur yang mudah digunakan dan hasil pencarian yang relevan, tetapi belum membuktikan biaya total yang lebih rendah atau keamanan untuk semua jenis transaksi.
+Empat versi di bawah adalah draf berdasarkan catatan Minggu 9–11. Status uji pembaca, publikasi, dan respons audiens dicatat di bagian berikutnya.
+
+### A. Pitch lisan 30 detik
+
+> Lagi jual diecast dan kepikiran pindah marketplace karena biaya admin? Saya mencoba alur pencarian, pemesanan, dan fitur penjual di TOCO. Uji awal membantu saya melihat cara kerjanya. Sebelum pindah katalog, cek biaya total, pembayaran, pengiriman, dan pengalaman pengguna. Mulai dengan pilot kecil, lalu lanjutkan hanya jika hasilnya memenuhi kriteria yang sudah disepakati.
+
+### B. Penjelasan lisan 3 menit
+
+> Bayangkan lu jual diecast. Supaya margin bertahan, lu mempertimbangkan marketplace lain. Biaya admin penting karena bisa memengaruhi harga yang dilihat pembeli. Tapi ada pertanyaan lain yang sama pentingnya: kalau tempat jualannya berubah, apa yang bikin pembeli tetap percaya dan mau menyelesaikan pesanan?
 >
-> Sebelum mempertimbangkan migrasi, kriteria evaluasi mencakup perbandingan biaya, review dari penjual dan pembeli, satu transaksi kecil, kejelasan pembayaran/pengiriman, dan kemudahan fitur penjual. Rencana pilot dibatasi pada lima produk selama tiga hari dan akan ditinjau sebelum migrasi lebih luas. Jika pernah menggunakan marketplace alternatif untuk transaksi diecast, silakan berbagi pengalaman tanpa menyertakan data pribadi. Ini catatan evaluasi pribadi, bukan promosi atau pernyataan resmi platform.
+> Saya mencoba melihat masalah itu dari dua sisi. Dari sisi pembeli, saya periksa apakah barang bisa ditemukan, sampai mana alur pemesanan bisa dijalankan, dan pilihan pembayaran serta pengiriman apa yang muncul. Dari sisi penjual, saya melihat cara membuka toko dan mengelola katalog. Di uji awal pada TOCO, pencarian menemukan barang relevan dan pilihan pembayaran serta pengiriman terlihat di alur pemesanan. Ini berguna untuk memahami cara kerja platform. Untuk menilai biaya total dan kelancaran transaksi, saya perlu bukti yang lebih spesifik.
+>
+> Langkah berikutnya adalah bikin perbandingan yang setara. Ambil satu jenis barang dan satu contoh kondisi pengiriman. Tulis harga awal, biaya yang terlihat, dan totalnya, lalu kasih tanggal supaya orang bisa mengecek ulang. Tambahkan pengalaman pembeli dan penjual. Kalau ada yang menyebut transaksi lancar, tanyakan bagian mana yang ia alami sendiri. Periksa juga bagaimana status pembayaran dan pengiriman bisa dilacak. Dengan begitu, kita bisa membedakan fitur yang muncul di layar dari pengalaman setelah transaksi berjalan.
+>
+> Saat membahas pilihan, satu kekhawatiran mengubah rencana. Kalau seluruh katalog dipindahkan sejak awal dan transaksi bermasalah, penjual perlu mengembalikan katalog sekaligus menjaga kepercayaan pembeli. Kami memilih pilot lima produk selama tiga hari. Rencananya adalah mengecek transaksi, fitur penjual, dan respons pembeli, lalu meninjau hasil sebelum mengambil keputusan. Kalau pembayaran atau pengiriman bermasalah, proses migrasi dihentikan sampai masalahnya jelas.
+>
+> Kalau lu pernah mencoba marketplace lain untuk jual-beli diecast, saya ingin tahu bukti apa yang bikin lu yakin atau ragu. Ceritakan satu pengalaman yang pernah lu cek sendiri, misalnya biaya akhirnya berbeda dari perkiraan atau langkah pembayaran sulit dipahami. Masukan itu bisa membantu memperbaiki kriteria pilot.
 
-**Status artifact:** Copy di atas merupakan draf public artifact. Belum ada bukti publikasi atau respons audiens. Klaim biaya total, review eksternal, dan hasil transaksi tidak dinyatakan sebagai fakta sebelum diverifikasi.
+### C. Ringkasan tulisan profesional (sekitar 200 kata)
+
+> Penjual diecast yang sedang menimbang marketplace baru perlu menilai biaya transaksi sekaligus kepercayaan pembeli. Catatan ini baru mencakup uji fitur awal TOCO. Kelayakan untuk migrasi masih perlu diperiksa dari biaya akhir dan hasil transaksi. Uji awal mencakup pencarian produk, peninjauan langkah pemesanan dan opsi bayar serta kirim yang tampil, dan eksplorasi fitur penjual. Pencarian menemukan contoh produk yang sesuai dengan kata kunci. Total akhir saat checkout, keberhasilan pembayaran yang tercatat sebagai pesanan, dan penerimaan barang masih perlu diverifikasi.
+>
+> Saya mengusulkan perbandingan biaya dengan barang, harga dasar, dan kondisi pengiriman yang setara. Sumber dan tanggal tiap angka perlu dicatat. Kriteria yang dibahas juga mencakup tiga ulasan penjual, tiga ulasan pembeli, dan satu transaksi bernilai rendah. Setiap ulasan membantu menjelaskan pengalaman tertentu. Baca hasilnya bersama bukti transaksi dan konteks pemakaian.
+>
+> Dalam diskusi lanjutan, risiko kehilangan kepercayaan dan pekerjaan mengembalikan katalog membuat kami memilih pilot lima produk selama tiga hari. Hasil pilot perlu ditinjau sebelum migrasi lebih luas. Jika ada masalah pembayaran atau pengiriman, migrasi ditunda sampai penyebabnya dipahami. Bukti yang diperlukan mencakup biaya akhir, status pembayaran, status pengiriman, dan masukan pengguna yang langsung mencoba. Pembaca yang punya pengalaman serupa dapat menyampaikan satu temuan yang bisa diperiksa, tanpa menyertakan identitas akun, alamat, atau nomor pesanan.
+
+### D. Diagram untuk satu slide
+
+```{mermaid}
+flowchart TD
+  A["Uji awal: cek pencarian, alur pemesanan, dan fitur penjual"]
+  B["Kumpulkan bukti: bandingkan biaya total, ulasan, dan hasil transaksi kecil"]
+  C["Pilot terbatas: lima produk, tiga hari, lalu review"]
+  D{"Ada masalah pembayaran atau pengiriman?"}
+  E["Tunda migrasi dan periksa penyebabnya"]
+  F["Pertimbangkan tahap berikutnya jika hasil memenuhi kriteria"]
+  A --> B --> C --> D
+  D -->|Ya| E
+  D -->|Tidak| F
+```
 
 **Sumber yang mendukung batas klaim:** Percakapan Jon tentang desired state dan threshold di Week 9; hasil uji fitur pada Week 10; dissent, pilot lima produk, pembagian tugas, dan review pada Week 11. Pengujian ini adalah pengalaman terbatas, bukan audit independen atau statistik populasi.
 
@@ -65,42 +100,64 @@ Copy dapat dibaca penjual, buyer, komunitas hobi, maupun pihak platform. Untuk m
 
 ## Response, correction, dan reputasi
 
-Belum ada artefak yang dipublikasikan, respons publik, atau correction log. Copy membatasi klaim pada pengalaman uji awal dan membedakannya dari verifikasi biaya total maupun keamanan. Jika respons publik mengungkap salah tafsir, koreksi perlu diterbitkan pada kanal yang sama dengan menjelaskan klaim yang diperbaiki dan bukti pembatasnya.
+### Uji pembaca sebelum publikasi
+
+Saya meminta seorang pembaca mengulang kesimpulan draf dengan kata-katanya sendiri. Ia menangkap bahwa TOCO sudah layak dipakai dan tinggal memindahkan lima produk karena alur pesan mudah serta tersedia banyak pilihan bayar. Ketika ditanya bagian yang memicu kesan itu, ia menunjuk hasil uji awal dan mengatakan bahwa batas antara cek fitur dan bukti biaya/transaksi belum terlihat jelas.
+
+![Uji awal: pembaca menyampaikan kesan bahwa TOCO sudah layak dan menunjukkan pemicunya.](../assets/evidence/screenshot/follow-up-a13-tanggapan-awal.png){width=70%}
+
+**Revisi di portfolio:** Pada pembuka ringkasan tertulis, saya menambahkan batas klaim: “Catatan ini baru mencakup uji fitur awal TOCO. Kelayakan untuk migrasi masih perlu diperiksa dari biaya akhir dan hasil transaksi.” Saya tempatkan batas ini sebelum uraian fitur, bagian yang ditunjuk pembaca.
+
+**Cek ulang melalui chat:** Setelah ditanya ulang, pembaca menyatakan versi revisi sudah cukup menggambarkan penggunaan TOCO dalam transaksi dan memberi izin untuk mencatat masukannya. Balasan belum menyebut rincian biaya atau status transaksi yang masih perlu diperiksa. Cuplikan juga tidak memperlihatkan teks lengkap draf yang dikirim pada cek ulang. Kalimat yang ditambahkan di halaman ini mendokumentasikan perbaikan lokal berdasarkan masukan tersebut.
+
+![Cek ulang: respons pembaca terhadap versi perbaikan dan izin pencatatan anonim.](../assets/evidence/screenshot/follow-up-a13-cek-ulang.png){width=70%}
+
+Bukti ini mencatat uji pembaca melalui chat sebelum publikasi. Status publikasi dan respons publik belum tercatat.
+
+**Simulasi cek ulang batas klaim:** Skenario balasan membedakan peninjauan alur pesan dan opsi bayar dari bukti biaya akhir, pembayaran, dan barang sampai. Istilah “uji pemesanan” sempat memberi kesan bahwa pembayaran sudah terjadi. Ringkasan di atas kini menyebut langkah dan opsi yang terlihat serta tiga hal yang masih perlu diverifikasi.
+
+![Simulasi balasan pembaca tentang batas pengecekan fitur TOCO.](../assets/evidence/screenshot/simulasi-a13-batas-uji-toco.png){width=70%}
+
+#### Tanggapan pembaca atas ringkasan revisi {#a13-tanggapan-pembaca}
+
+Dalam balasan terbaru, pembaca menyebut pengecekan yang sudah dilakukan sebatas alur pesan dan pilihan bayar. Ia menyebut tiga bukti yang masih diperlukan, yaitu total checkout, apakah pembayaran tercatat sebagai pesanan, dan apakah barang diterima. Menurutnya, pembuka sudah menjelaskan bahwa ini uji fitur awal, tetapi istilah “uji pemesanan” sempat memberi kesan bahwa pembayaran sudah dilakukan. [Ringkasan tertulis](#c.-ringkasan-tulisan-profesional-sekitar-200-kata) kini menyebut peninjauan langkah pemesanan dan opsi yang terlihat serta mencatat ketiga hal yang masih perlu diperiksa.
+
+![Balasan pembaca atas ringkasan A13 pada pukul 10.02, termasuk bagian yang masih dapat disalahartikan.](../assets/evidence/screenshot/a13-tindak-lanjut-pembaca.png){width=70%}
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
 | Person & character | Saya berbicara sebagai pengguna/mahasiswa yang mengevaluasi, bukan sebagai wakil resmi platform atau komunitas. |
-| Objective & state | Objective artifact adalah mengundang pembaca berbagi pengalaman; state audiens belum terukur karena draf belum dipublikasikan. |
+| Objective & state | Objective artifact adalah mengundang pembaca berbagi pengalaman. Satu uji pembaca memberi gambaran tentang pemahaman draf sebelum publikasi. |
 | Repertoire & language | Copy memakai bahasa sederhana, pengalaman terbatas, caveat, kriteria evaluasi, dan ajakan feedback yang tidak menekan. |
-| Response & adaptation | Belum ada respons publik. Copy sudah membatasi klaim dan menyertakan konteks uji awal; adaptasi berdasarkan respons publik belum terjadi. |
+| Response & adaptation | Pembaca mengira TOCO sudah layak dipakai. Pembuka ringkasan diperjelas untuk membedakan cek fitur dari verifikasi kelayakan migrasi. |
 | Agreement/action | Action yang tersedia adalah penyusunan draf public artifact. Belum ada publikasi atau agreement audiens. |
 | Relationship outcome | Draf menjaga reputasi dengan tidak mengatasnamakan platform atau komunitas, tidak mengungkap identitas Jon, dan tidak membuat klaim absolut. |
 
 ## Penggunaan AI
 
-AI membantu merapikan copy dan memeriksa klaim yang berisiko terdengar absolut. Fakta, sumber, status publikasi, dan keputusan untuk menerbitkan tetap harus diverifikasi dan disetujui oleh saya. Saya tidak memasukkan transcript lengkap, identitas asli Jon, atau data pribadi pembeli ke dalam artifact.
+AI membantu menyusun empat format dari catatan Minggu 9–11 dan memeriksa klaim yang berisiko terdengar absolut. Fakta, sumber, status publikasi, dan keputusan untuk menerbitkan tetap harus diverifikasi dan disetujui oleh saya. Saya tidak memasukkan transcript lengkap, identitas asli Jon, atau data pribadi pembeli ke dalam artifact.
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Belum ada feedback publik karena artifact belum dipublikasikan.
+**Feedback yang diterima:** Seorang pembaca menafsirkan hasil uji awal sebagai rekomendasi migrasi. Masukannya dicatat pada uji prapublikasi.
 
-**Adaptation/replay:** Sebelum publikasi, klaim promosi yang berpotensi berlebihan dibatasi menjadi pengalaman awal dan daftar kriteria yang masih perlu diuji. Adaptasi pascapublikasi menunggu respons nyata.
+**Adaptation/replay:** Batas uji fitur dipindahkan ke pembuka ringkasan. Pada balasan terbaru, pembaca dapat menyebut apa yang sudah diperiksa dan tiga bukti yang masih diperlukan. Saya memakai masukannya untuk memperjelas istilah “uji pemesanan”.
 
-**Next practice:** Tinjau sumber dan copy bersama seorang pembaca yang tidak terlibat dalam pengujian, publikasikan hanya setelah verifikasi, lalu simpan bukti publikasi, sumber, respons, serta correction jika ada.
+**Langkah berikutnya:** Simpan salinan lengkap draf yang dikirim pada tiap putaran agar tanggapan bisa dicocokkan dengan redaksi yang dibaca.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 3 | Public character, target, dan batas authority dinyatakan. |
-| Objective & State | 3 | Objective dan signal TAIDA ditetapkan, tetapi state audiens belum diamati. |
+| Objective & State | 3 | Tujuan pesan jelas. Uji satu pembaca menemukan kesan keliru bahwa tahap uji awal sudah mendukung migrasi. |
 | Repertoire, Language & AI | 4 | Copy, batas klaim, anonimisasi, serta pemeriksaan context-collapse dirancang. |
-| Response & Adaptation | 1 | Belum ada respons publik atau correction untuk dianalisis. |
+| Response & Adaptation | 3 | Saya memperjelas pembuka setelah pembaca salah menafsirkan uji awal. Balasan cek ulang masih berupa tanggapan umum. |
 | Agreement, Action & Relationship | 3 | Draf dan safeguards tersedia; publikasi serta outcome audiens belum terjadi. |
 
-**Total:** 14 / 20
+**Total:** 16 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen

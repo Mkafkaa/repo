@@ -144,16 +144,35 @@ Konfirmasi penilaian 6 dimensi dan ringkasan hasil laporan Sesi 2b disetujui den
 | Evaluasi dan adaptasi | 4 | U003 | Merespons penambahan beban kerja secara adaptif tanpa mengubah kesepakatan tenggat. |
 | Refleksi dan lesson learned | 4 | D) Hasil & Refleksi | Mampu membandingkan adaptasi gaya komunikasi antara profil INFP dan ISTJ. |
 
-**Nilai sesi:** 100 ($24 / 24 \times 100$).
+**Usulan skor AI untuk sesi:** 100 ($24 / 24 \times 100$).
 
 ## Refleksi dan lesson learned mahasiswa
 
-* **Dugaan yang dikoreksi:** Dugaan bahwa penenangan emosional akan berhasil dikoreksi; Budi tidak butuh simpati, melainkan kejelasan angka dan prosedur tertulis.
-* **Stimulus efektif/tidak efektif:** Menyajikan estimasi jam pengerjaan dan mengambil alih kelebihan beban kerja secara terbuka sangat efektif membangun kepercayaan Budi.
-* **Pertumbuhan PASK/ASK diri:** Memahami cara melakukan negosiasi profesional berbasis data rasional dan ekuitas beban kerja.
-* **Relasi:** Dalam hubungan profesional, kepedulian yang tulus dibuktikan melalui tindakan adil, konsistensi janji, dan penyesuaian transparan.
-* **Preferensi, peran, budaya:** Tokoh dengan preferensi ISTJ menghargai kepastian, data konkret, dan komitmen tertulis dibanding ungkapan emosional.
-* **Pelajaran untuk situasi berikutnya:** Sesuaikan gaya komunikasi dengan preferensi lawan bicara; berikan kepastian data untuk orang berorientasi prosedur.
+Budi meminta alasan pembagian kerja dan tenggat yang bisa diperiksa (AI001). Setelah melihat estimasi awal 4/3/3 jam dan usulan tenggat tertulis di U002, ia menyetujui pembagian (AI002). Dari respons itu, saya belajar menyertakan dasar estimasi saat membicarakan keadilan beban kerja.
+
+Ketika lampiran baru menambah dua jam analisis, saya menawarkan mengambil bagian tambahan dan memperbarui catatan pembagian (U003). Budi menyetujui usulan itu di AI003. Kesepakatan dalam simulasi memberi dasar untuk memeriksa pembagian berikutnya. Penyelesaian pekerjaan berada di luar transkrip.
+
+Jika beban berubah lagi, saya akan mengonfirmasi kapasitas setiap pemilik tugas sebelum menyepakati pembagian, lalu memeriksa kemajuannya pada waktu yang disetujui bersama.
+
+### Bukti dan kriteria pemeriksaan tindak lanjut
+
+U002 memuat estimasi awal 4/3/3 jam dan pertanyaan tentang perbedaan tingkat kesulitan. U003 menawarkan mengambil dua jam bagian analisis dan mendokumentasikan pembagian revisi. Bila ada kelanjutan simulasi, catat konfirmasi dari anggota bahwa kapasitasnya mencukupi, lalu hubungkan masing-masing pemilik dengan hasil, tenggat, dan satu checkpoint. Pada checkpoint, periksa apakah hasil analisis dan laporan tiba sesuai pembagian revisi.
+
+**Draf respons retest:**
+
+> Budi, data tambahan ini diperkirakan butuh dua jam. Gue bisa ambil kalau jadwal gue memang cukup sampai tenggat. Sebelum kita sepakat, ayo cek kapasitas masing-masing dan tulis siapa yang pegang tiap keluaran. Di checkpoint, kita lihat apakah analisis tambahan sudah siap dipakai di laporan. Kalau belum, kita tentukan bagian wajib yang bisa selesai dulu dan sepakati bagian mana yang perlu dibagi ulang.
+
+### Pelaksanaan retest pembagian kerja dengan fasilitator AI {#pelaksanaan-retest-uts2b}
+
+Retest berbasis peran dijalankan dalam chat. Fasilitator AI memerankan Budi dan memberi umpan balik pada akhir sesi. Tanggal sesi tidak terlihat pada cuplikan.
+
+| Tahap | Respons yang terlihat | Bukti |
+|---|---|---|
+| Beban baru menjelang tenggat | Pembagian awal adalah 4, 3, dan 3 jam. Budi menyampaikan bahwa lampiran data baru memerlukan sekitar dua jam analisis tambahan. Saya mengapresiasi pemberitahuan lebih awal agar tim punya waktu menyesuaikan pembagian. | [Cuplikan perubahan beban](../../assets/evidence/screenshot/uts2b-retest-01-perubahan-beban.png) |
+| Konfirmasi kapasitas dan pembagian ulang | Budi menyatakan hanya sanggup menyelesaikan porsi awalnya yang empat jam. Ia melaporkan bahwa anggota ketiga bisa mengambil satu jam tambahan dan meminta perincian pemilik tugas, keluaran, serta waktu pengecekan. Saya mengonfirmasi kapasitas untuk mengambil sisa satu jam, sehingga pembagian berdasarkan cek kapasitas menjadi 4, 4, dan 4 jam. | [Cuplikan konfirmasi kapasitas](../../assets/evidence/screenshot/uts2b-retest-02-konfirmasi-kapasitas.png) |
+| Umpan balik dan refleksi | Fasilitator menyarankan saya memakai “kita” sejak awal agar posisi saya jelas sebagai anggota yang ikut membagi beban. Saya menanggapi dengan merefleksikan cara saya menempatkan diri sebagai rekan satu tim. | [Cuplikan umpan balik fasilitator](../../assets/evidence/screenshot/uts2b-retest-03-umpan-balik.png) |
+
+**Batas bukti:** Kapasitas anggota ketiga disampaikan oleh Budi dalam skenario. Rincian keluaran per anggota, tenggat yang disepakati, dan hasil pengecekan kemajuan belum terlihat pada cuplikan yang tersedia.
 
 ## Tindak lanjut dan batas bukti
 

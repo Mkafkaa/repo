@@ -74,7 +74,7 @@ Desire–action gap berada pada jarak antara keinginan menggunakan marketplace d
 **Evidence pendukung:** Catatan percakapan Messenger, catatan hasil pengujian, dan catatan rencana migrasi stok serta katalog.
 :::
 
-![Evidence trade-off: Jon menyatakan keberatan terhadap penundaan, dua opsi dibandingkan, dan pilot lima produk dipilih.](../assets/evidence/screenshot/evidence-week11.png)
+![Jon menanggapi usulan penundaan satu minggu dan memilih pilot lima produk.](../assets/evidence/screenshot/evidence-week10.png)
 
 **Hasil negosiasi:** Jon memilih pilot lima produk selama tiga hari sebagai kompromi antara kecepatan mengurangi biaya admin dan risiko fitur yang belum lengkap. Saya bertanggung jawab memeriksa pembayaran/pengiriman, Jon memeriksa fitur penjual/data katalog, dan review dijadwalkan pada Jumat. Migrasi penuh hanya dilakukan apabila hasil pilot tidak menunjukkan masalah.
 
@@ -95,9 +95,9 @@ AI digunakan untuk membantu menata hasil pengujian ke dalam struktur portfolio. 
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Jon dan saya menilai TOCO memiliki proses pembuatan akun yang mudah, pencarian produk yang relevan, pemesanan yang responsif, banyak pilihan pembayaran dan pengiriman, serta fitur penjual yang rapi dan mudah digunakan. Reputasi TOCO juga dinilai baik karena telah digunakan oleh lebih dari 200.000 penjual.
+**Feedback yang diterima:** Jon dan saya menilai TOCO memiliki proses pembuatan akun yang mudah, pencarian produk yang relevan, pemesanan yang responsif, banyak pilihan pembayaran dan pengiriman, serta fitur penjual yang rapi dan mudah digunakan. Jumlah penjual dan reputasi platform memerlukan rujukan terpisah. Catatan uji ini mendukung penilaian kami tentang fitur yang terlihat.
 **Adaptation/replay:** Setelah TOCO dinilai layak sebagai alternatif, fokus berikutnya diarahkan pada persiapan migrasi stok dan katalog dari marketplace lama.
-**Next practice:** Menyusun proses migrasi stok dan katalog secara bertahap dengan memeriksa kesesuaian data, format katalog, dan kesiapan fitur penjual TOCO.
+**Langkah berikutnya:** Periksa ulang biaya, pembayaran, dan pengiriman sebelum menjalankan pilot. Rencana lima produk dan status pelaksanaannya dirujuk di [Minggu 11](week-11.qmd#konfirmasi-lanjutan-status-pilot).
 
 ## Self-assessment
 

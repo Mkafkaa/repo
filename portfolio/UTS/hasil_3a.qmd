@@ -147,16 +147,36 @@ Konfirmasi penilaian 6 dimensi dan ringkasan hasil laporan Sesi 3a disetujui den
 | Evaluasi dan adaptasi | 4 | U003 | Beradaptasi dengan cepat saat muncul godaan penambahan fitur tanpa mengorbankan pilot. |
 | Refleksi dan lesson learned | 4 | D) Hasil & Refleksi | Mampu menganalisis pentingnya penentuan *milestone* dalam konsultasi TI/AI. |
 
-**Nilai sesi:** 100 ($24 / 24 \times 100$).
+**Usulan skor AI untuk sesi:** 100 ($24 / 24 \times 100$).
 
 ## Refleksi dan lesson learned mahasiswa
 
-* **Dugaan yang dikoreksi:** Dugaan awal bahwa customer ingin langsung solusi kompleks dikoreksi; customer sebenarnya butuh kemudahan operasional awal yang tidak menambah beban kerja.
-* **Stimulus efektif/tidak efektif:** Menawarkan bantuan pembuatan format awal dan mengapresiasi ide baru sambil menundanya hingga sesi evaluasi sangat efektif menjaga ritme kerja.
-* **Pertumbuhan PASK/ASK diri:** Memahami seni konsultasi teknologi, yaitu membatasi *scope creep* dan mendampingi implementasi bertahap.
-* **Relasi:** Mendengarkan kekhawatiran operasional customer membangun rasa dipercaya tanpa harus menuruti semua permintaan fitur secara terburu-buru.
-* **Preferensi, peran, budaya:** Tokoh berkarakter ENFP memerlukan pengakuan atas ide-ide kreatifnya serta struktur *milestone* yang jelas agar fokusnya tidak terpecah.
-* **Pelajaran untuk situasi berikutnya:** Dalam menawarkan solusi TI/AI, selalu mulai dari proyek pilot terkecil yang paling cepat memberikan dampak (*quick win*).
+Dalam simulasi, pesanan tercecer memberi saya dasar untuk memulai dari pencatatan. Saya menawarkan bantuan menyiapkan Google Forms dan membatasi pilot awal menjadi satu minggu (U002). Cyntia menerima lingkup dan jadwal review Senin (AI002).
+
+Saat Cyntia mengusulkan bot harga dan ongkir, saya mengakui manfaat idenya dan menyimpannya untuk peninjauan setelah uji pencatatan (U003). Ia sepakat menuntaskan pilot formulir terlebih dahulu (AI003). Pelajaran saya adalah menjaga kerja sama dengan menunjukkan kapan usulan akan dinilai kembali.
+
+Pada review berikutnya, saya akan meminta contoh pesanan yang masuk, yang masih tercecer, dan waktu input staf. Data itu akan membantu menentukan apakah perlu memperbaiki formulir terlebih dahulu atau membahas otomasi lanjutan.
+
+### Bukti dan kriteria pemeriksaan tindak lanjut
+
+U002 dan AI002 menetapkan satu minggu pencatatan pesanan dan review Senin. U003 menjaga lingkup saat pelanggan meminta bot harga dan ongkir. Pada review simulasi lanjutan, gunakan jumlah atau contoh pesanan yang tercatat, pesanan yang tercecer, dan beban input staf. Pertahankan lingkup jika pencatatan belum stabil. Jika stabil, tanyakan kebutuhan spesifik sebelum memutuskan apakah bot layak masuk pilot berikutnya. Pada pelanggan dengan data pesanan yang belum rapi, utamakan perbaikan input sebelum menambah otomatisasi.
+
+**Draf respons retest:**
+
+> Cyntia, sebelum memutuskan soal bot ongkir, ayo lihat contoh pesanan yang tercatat, yang masih tercecer, dan bagian formulir yang paling menyita waktu staf. Kalau pesanan masih tercecer karena formulir belum dipakai konsisten, kita perbaiki alur pencatatannya dulu. Kalau pencatatan sudah stabil dan hitung ongkir terbukti jadi kendala utama, baru kita tentukan tugas kecil untuk pilot bot. Cara ini juga bisa dipakai untuk stok. Cek dulu apakah barang masuk dan keluar tercatat sebelum mengotomatisasi pengingat stok.
+
+### Pelaksanaan retest review pilot dengan fasilitator AI {#pelaksanaan-retest-uts3a}
+
+Retest berbasis peran dijalankan dalam chat. Fasilitator AI memberikan skenario dan memerankan Cyntia. Tanggal sesi tidak terlihat pada cuplikan.
+
+| Tahap | Hasil dan tanggapan yang terlihat | Bukti |
+|---|---|---|
+| Review pilot satu minggu | Dalam skenario, 8 dari 10 pesanan masuk melalui Google Forms dan 2 melalui chat. Cyntia ingin langsung menambah bot ongkir. Saya menyebut angka 8 dari 10 atau 80% sebagai tanda awal bahwa formulir dipakai. | [Cuplikan review pilot](../../assets/evidence/screenshot/uts3a-retest-01-review-pilot.png) |
+| Batas kesimpulan dan lingkup pilot | Cyntia mengakui belum mengecek alasan dua pesanan masih lewat chat maupun kelengkapan delapan entri formulir tanpa konfirmasi ulang. Fasilitator meminta saya menjelaskan apa yang sudah diketahui, apa yang perlu diperiksa, dan syarat memperluas pilot. Bagian jawaban yang terlihat menyebut bahwa penggunaan dalam satu minggu belum cukup untuk menyimpulkan formulir efektif sepenuhnya. | [Cuplikan batas kesimpulan](../../assets/evidence/screenshot/uts3a-retest-02-batas-kesimpulan.png) |
+| Penerapan pada pencatatan stok | Saya menerapkan prinsip yang sama pada stok dengan menyoroti kebutuhan mencatat barang masuk dan keluar sebelum mengotomatisasi pengingat. Dalam tanggapan sebagai Cyntia, fasilitator menyimpulkan bahwa pencatatan harian dan akurasi stok fisik perlu stabil agar notifikasi akurat dan berguna. | [Cuplikan penerapan pada kasus stok dan tanggapan Cyntia](../../assets/evidence/screenshot/uts3a-retest-03-transfer-ke-stok.png) |
+| Umpan balik penutup | Fasilitator menilai bahwa saya berhasil menerapkan pelajaran dari formulir pesanan ke kasus stok: proses pencatatan dan akurasi data fisik perlu stabil sebelum otomasi. Ia menyarankan agar saya menetapkan penanggung jawab untuk pencatatan harian dan pengecekan fisik stok mingguan agar tugas antarstaf jelas saat toko ramai. | [Cuplikan umpan balik penutup](../../assets/evidence/screenshot/uts3a-retest-04-umpan-balik.png) |
+
+**Batas bukti:** Angka pesanan berasal dari skenario retest. Rincian lengkap syarat perluasan pilot dan ukuran keberhasilan uji stok belum terlihat pada lampiran. Pembagian tanggung jawab pencatatan dan pengecekan stok dicatat sebagai saran fasilitator.
 
 ## Tindak lanjut dan batas bukti
 
@@ -165,6 +185,6 @@ Konfirmasi penilaian 6 dimensi dan ringkasan hasil laporan Sesi 3a disetujui den
 | Pembuatan Template Google Forms & Sheets | Muhammad Kafka Ghaisan Yusuf | Hari ini | Google Workspace | Template siap digunakan oleh tim Cyntia | Rencana |
 | Sesi Evaluasi Pilot & Diskusi Fitur Bot AI | Cyntia & Muhammad Kafka Ghaisan Yusuf | Senin mendatang | Diskusi Online | Rekap pesanan 1 minggu ditinjau & kelayakan bot dinilai | Rencana |
 
-[Batas bukti: Simulasi peran berbasis teks; respons Cyntia merupakan pemodelan karakter AI; penerapaan nyata bergantung pada adopsi staf di lapangan.]
+[Batas bukti: Simulasi peran berbasis teks; respons Cyntia merupakan pemodelan karakter AI; penerapan nyata bergantung pada adopsi staf di lapangan.]
 
 **Konfirmasi akhir:** AI004 - Seluruh identitas, transkrip, evaluasi, dan refleksi Sesi 3a telah dikonfirmasi pada 11 Oktober 2026.

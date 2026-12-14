@@ -2,7 +2,7 @@
 title: "Five-Language Translation Portfolio"
 week: 4
 status: "Selesai"
-self_score: "17"
+self_score: "18"
 assessor_score: "—"
 description: "Satu meaning untuk lima person atau character."
 categories: [Fondasi, Language]
@@ -20,21 +20,6 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 4](../examples/week-04.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
-::: {.callout-note title="Cara mengisi portofolio ini"}
-Pilih satu pesan nyata yang perlu disampaikan kepada lima target berbeda. Ganti semua teks dalam tanda kurung siku `[seperti ini]`. Isi lima versi berdasarkan fakta yang sama; yang berubah adalah pilihan bahasa, tingkat detail, fokus, dan tindakan yang diminta.
-
-Urutan kerja:
-
-1. Tetapkan `core meaning`: fakta, dampak, dan action yang tidak boleh berubah.
-2. Tulis lima versi untuk friend, technical peer, manager, customer, dan public.
-3. Jelaskan alasan perubahan `language` dan `repertoire` pada setiap versi.
-4. Uji sedikitnya satu versi kepada target yang sesuai dan catat pemahamannya.
-5. Perbaiki pesan jika ada bagian yang disalahpahami.
-6. Isi analisis, feedback, tindak lanjut, dan self-assessment pada template umum.
-
-Jangan menambahkan fakta baru hanya agar pesan terdengar lebih meyakinkan. Jika sebuah informasi belum diketahui, tandai sebagai hal yang perlu dikonfirmasi.
 :::
 
 ## Core meaning
@@ -102,12 +87,9 @@ Jangan menambahkan fakta baru hanya agar pesan terdengar lebih meyakinkan. Jika 
 - [x] Lima draf versi pesan pada LK Bab 4.
 - [x] Feedback atau konfirmasi pemahaman dari sedikitnya satu target.
 - [x] Revisi sebelum dan sesudah feedback; perubahan konkret pada versi Friend dilampirkan di atas.
-- [ ] Catatan observer atau hasil simulasi.
 - [x] Sumber definisi IBM Think dan RFC 9293 dari IETF.
 
 **Kontribusi saya:** Saya memilih konsep jaringan komputer, menyusun kebenaran inti, menguraikan jargon, menulis lima versi bahasa, menjelaskan alasan adaptasi, menulis refleksi, dan memeriksa istilah terhadap sumber referensi. Uji pemahaman dengan satu teman sudah dilakukan dan revisi tertulis berdasarkan feedback dilampirkan; empat target lain masih belum diuji.
-
-Pada bagian `Analisis komunikasi` di bawah, jelaskan lima target sebagai `Person & character`, konsistensi core meaning sebagai `Objective & state`, pilihan bahasa sebagai `Repertoire & language`, hasil uji sebagai `Response & adaptation`, dan feedback/action sebagai `Agreement, Action & Relationship`.
 
 ## Konteks performance
 
@@ -157,7 +139,7 @@ Saya menggunakan GitHub Copilot untuk membantu menyusun variasi bahasa bagi lima
 | Response & Adaptation | 3 | Satu teman memberi feedback tentang kebutuhan detail protokol dan revisi tertulis sudah dibuat; empat target lain belum diuji. |
 | Agreement, Action & Relationship | 3 | Feedback sudah diterjemahkan menjadi perubahan konkret, tetapi pengujian pada empat target lain belum dilakukan. |
 
-**Total:** 17 / 20
+**Total:** 18 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen

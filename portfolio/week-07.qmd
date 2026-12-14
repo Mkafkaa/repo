@@ -67,6 +67,33 @@ Transcript discovery dan konfirmasi problem statement dari Week 5 mendukung atte
 
 **Evidence lanjutan:** Screenshot menunjukkan Jon menyetujui pengiriman perbandingan dan ikut menilai hasil uji coba kecil. Signal tersebut mendukung state **Interest**, bukan sekadar pengakuan masalah.
 
+### Bukti perubahan pitch
+
+[Cuplikan prioritas responden](../assets/evidence/screenshot/evidence-week7.png) menunjukkan Jon menempatkan keamanan dan kepercayaan pembeli di depan, sambil tetap mensyaratkan biaya lebih rendah. Ia meminta melihat perbandingan dulu. [Cuplikan permintaan perbandingan](../assets/evidence/screenshot/evidence-week6.png) mendukung *Interest*: responden bersedia melihat hasil dan meminta pengecekan sebelum pindah.
+
+Awalnya saya menawarkan marketplace alternatif untuk mengurangi biaya admin. Setelah Jon bertanya tentang fitur dan manfaatnya, saya memperluas perbandingan ke total yang dibayar pembeli, penerimaan bersih penjual, hubungan antara pembayaran dan nomor pesanan, serta status pengiriman. [Uji fitur Minggu 10](week-10.qmd#action-evidence-dan-adaptation) memperlihatkan alur pemesanan serta opsi pembayaran dan pengiriman. Biaya akhir dan penerimaan barang masih perlu diperiksa sebelum Jon memutuskan apakah pilot layak dimulai.
+
+#### Draf perbandingan untuk ditinjau Jon
+
+| Kriteria | Marketplace yang sedang dipakai | TOCO | Bukti sebelum memutuskan |
+|---|---|---|---|
+| Total checkout pembeli | Jon memberi contoh harga Rp200.000 menjadi Rp240.000 dalam discovery A05. Rincian checkout belum tercatat. | Total checkout belum terverifikasi. | Untuk barang dan metode kirim setara, catat harga, biaya admin, ongkir, dan total yang ditagihkan. |
+| Penerimaan bersih penjual | Penerimaan bersih belum tercatat. | Penerimaan bersih belum terverifikasi. | Cocokkan harga jual, potongan biaya, dan nominal akhir yang diterima penjual pada masing-masing marketplace. |
+| Pemesanan dan pembayaran | Belum ada contoh alur yang setara dalam dokumentasi ini. | Uji awal memperlihatkan alur pesan dan pilihan pembayaran. | Periksa apakah pembayaran berhasil dan pesanan muncul sehingga dapat dilacak. |
+| Pengiriman dan kepercayaan | Belum ada catatan pembanding dalam dokumentasi ini. | Pilihan pengiriman terlihat. Jon ingin melihat biaya akhir dan barang diterima. | Cocokkan biaya akhir, status pengiriman, dan konfirmasi penerimaan barang. |
+
+Draf ini disusun dari [discovery A05](week-05.qmd), [cek fitur A10](week-10.qmd#action-evidence-dan-adaptation), dan [klarifikasi status A11](week-11.qmd#konfirmasi-lanjutan-status-pilot). Tanggapan terbaru atas tabel dicatat di bawah.
+
+**Simulasi tindak lanjut atas tabel:** Pada cuplikan, skenario balasan memprioritaskan satu transaksi yang dapat ditelusuri dari checkout sampai barang diterima. Keputusan dalam skenario adalah menunggu sebelum memulai pilot lima produk. Tabel di atas mengikuti saran dalam skenario dengan memberi baris tersendiri untuk total checkout dan penerimaan bersih penjual.
+
+![Simulasi respons atas draf perbandingan dan kriteria untuk memulai pilot.](../assets/evidence/screenshot/simulasi-a07-tinjau-perbandingan.png){width=70%}
+
+#### Tanggapan Jon atas draf perbandingan {#a07-tanggapan-jon}
+
+Setelah membaca tabel, Jon meminta satu transaksi kecil yang dapat ditelusuri dari checkout sampai barang diterima. Ia ingin membandingkan total yang dibayar pembeli, penerimaan bersih penjual, dan apakah pesanan tercatat sesudah pembayaran. Ia memilih menunggu sebelum memulai pilot lima produk dan meminta total checkout serta penerimaan bersih ditampilkan terpisah untuk barang dan metode kirim yang setara. Tabel di atas sudah memisahkan kedua ukuran itu. Nilai biaya akhir dan hasil transaksi masih perlu diisi dari bukti yang dapat diperiksa.
+
+![Balasan Jon atas tabel A07 pada pukul 10.02. Ia meminta bukti transaksi dan menunda pilot.](../assets/evidence/screenshot/a07-tindak-lanjut-jon.png){width=70%}
+
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
@@ -86,19 +113,19 @@ AI digunakan untuk membantu merapikan struktur portfolio dan menghubungkan evide
 
 **Feedback yang diterima:** Jon menyambut kemungkinan marketplace alternatif dan menanyakan fitur serta keuntungannya.  
 **Adaptation/replay:** Fokus solusi diperluas dari biaya admin menjadi perbandingan biaya, reputasi, keamanan transaksi, dan kemudahan pembeli.  
-**Next practice:** Mengeksplorasi marketplace alternatif berdasarkan fitur, biaya, keuntungan, keamanan, reputasi, dan kemudahan penggunaannya.
+**Langkah berikutnya:** Lengkapi rincian checkout, penerimaan bersih, status pesanan, dan penerimaan barang sebelum membahas lagi keputusan memulai pilot.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 3 | Value dan concern Jon terhadap profit, keamanan, reputasi, dan kemudahan dipetakan. |
-| Objective & State | 3 | Objective pitch jelas dan state Jon berubah menjadi Interest berdasarkan response langsung. |
+| Objective & State | 4 | Saya menimbang tujuan mengurangi biaya dengan menjaga kepercayaan pembeli. Permintaan melihat tabel sebelum pindah menunjukkan Interest sekaligus batas kesiapan Jon. |
 | Repertoire, Language & AI | 3 | Pitch menggunakan evidence, bahasa tidak memaksa, dan menghubungkan problem dengan value. |
 | Response & Adaptation | 4 | Pertanyaan Jon mengungkap concern keamanan dan reputasi, lalu fokus solusi diadaptasi. |
-| Agreement, Action & Relationship | 3 | Jon merespons positif dan menyepakati eksplorasi marketplace alternatif. |
+| Agreement, Action & Relationship | 4 | Percakapan menetapkan pembagian yang dapat diperiksa: saya menyiapkan perbandingan, Jon meninjaunya, dan keputusan pindah menunggu pengecekan serta percobaan terbatas. |
 
-**Total:** 16 / 20
+**Total:** 18 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen

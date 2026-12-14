@@ -9,7 +9,7 @@ toc: false
 <div class="student-meta">{{< var student.id >}} · {{< var student.program >}} · {{< var student.cohort >}}</div>
 :::
 
-Portfolio ini merekam perkembangan kompetensi pada mata kuliah **{{< var course.name >}}**. Setiap klaim pencapaian harus terhubung pada evidence, feedback, refleksi, dan tindakan perbaikan.
+Portfolio ini mendokumentasikan latihan komunikasi, bukti, dan revisi saya untuk mata kuliah **{{< var course.name >}}**.
 
 ::: {.status-strip}
 <div><strong>15 minggu</strong>jalur pembelajaran</div>
@@ -17,13 +17,11 @@ Portfolio ini merekam perkembangan kompetensi pada mata kuliah **{{< var course.
 <div><strong>1 portfolio</strong>bukti perkembangan yang dapat ditinjau</div>
 :::
 
-## Mulai dari sini
+## Isi portfolio
 
-1. Buka [Perkuliahan](course/index.qmd) untuk membaca pengantar, membuka [slide html](slides.qmd) dan [Slide PDF](slides-pdf/index.qmd), dan mengerjakan quiz atau [lembar kerja](lk/index.qmd).
-2. Isi halaman evidence pada [Portfolio](portfolio/index.qmd) setelah latihan atau performance.
-3. Gunakan [Rubrik](assessment/rubric.qmd) untuk self-assessment sebelum meminta penilaian.
-4. Perbarui status dan skor pada metadata halaman portfolio agar ringkasan otomatis ikut berubah.
-5. Manfaatkan [buku](buku/Komunikasi-Interpersonal-dan-Publik.pdf) untuk referensi teori dan praktik komunikasi interpersonal dan publik, [artikel](buku/DayaTarik.pdf) dan [suplemen](buku/Buku_Suplemen_Reading_KIPP_City_of_Eden.pdf) untuk latihan tambahan.
+Bukti latihan mingguan dan catatan revisi tersedia di [indeks portfolio](portfolio/index.qmd). Laporan simulasi terkumpul di [UTS](portfolio/week-08.qmd). Kontribusi P-V01, review lintas tim, dan bahan presentasi tersedia di [UAS](portfolio/UAS/index.qmd).
+
+Materi pendukung tersedia di [Perkuliahan](course/index.qmd), [Lembar Kerja](lk/index.qmd), dan [rubrik](assessment/rubric.qmd).
 
 ## Pencapaian semester
 
@@ -36,5 +34,5 @@ Portfolio ini merekam perkembangan kompetensi pada mata kuliah **{{< var course.
 
 ## Evidence terbaru
 
-Gunakan [indeks portfolio](portfolio/index.qmd) untuk melihat status seluruh minggu. Halaman tersebut membaca field `status`, `self_score`, dan `assessor_score` dari setiap file evidence.
+Indeks portfolio menunjukkan status bukti, penilaian diri, dan bagian yang masih memerlukan tindak lanjut.
 

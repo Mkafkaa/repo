@@ -141,16 +141,35 @@ Konfirmasi akhir penilaian 6 dimensi dan ringkasan hasil laporan disetujui.
 | Evaluasi dan adaptasi | 4 | U003 | Beradaptasi dengan cepat saat muncul hambatan teknis baru tanpa mengabaikan tenggat. |
 | Refleksi dan lesson learned | 4 | D) Hasil & Refleksi | Mampu menganalisis pengaruh empati terhadap peningkatan akuntabilitas kerja tim. |
 
-**Nilai sesi:** 100 ($24 / 24 \times 100$).
+**Usulan skor AI untuk sesi:** 100 ($24 / 24 \times 100$).
 
 ## Refleksi dan lesson learned mahasiswa
 
-* **Dugaan yang dikoreksi:** Dugaan awal bahwa Ali malas dikoreksi; Ali sebenarnya mengalami kecemasan akan kualitas kerjanya dan ketidakjelasan instruksi.
-* **Stimulus efektif/tidak efektif:** Validasi emosi yang tulus disertai tawaran pendampingan langkah kecil sangat efektif menurunkan defensivitas Ali.
-* **Pertumbuhan PASK/ASK diri:** Mengembangkan keterampilan komunikasi empatik-asertif, yaitu menjaga kepedulian pertemanan sekaligus memastikan tugas kelompok selesai tepat waktu.
-* **Relasi:** Pesan yang menghargai dan tidak menghakimi terbukti meningkatkan rasa aman dan keterbukan lawan bicara secara signifikan.
-* **Preferensi, peran, budaya:** Tokoh dengan preferensi INFP memerlukan pendampingan yang mendukung makna personal dan rasa aman sebelum masuk ke instruksi teknis.
-* **Pelajaran untuk situasi berikutnya:** Jangan terburu-buru menilai rekan yang terlambat sebagai orang yang tidak bertanggung jawab; gali hambatan A/K/S mereka terlebih dahulu.
+Saya sempat mengaitkan keterlambatan dengan kemauan Ali. Di AI001 ia menjelaskan bahwa instruksi analisisnya belum jelas dan ia khawatir hasilnya buruk. Tawaran untuk membedah instruksi bersama di U002 mengubah percakapan. Ali mengatakan ia lebih tenang dan mengusulkan mengirim draf poin utama sekitar pukul 20.00 (AI002).
+
+Ketika pembacaan grafik menjadi hambatan di U003, saya meminta Ali menunjukkan bagian yang membingungkan dan melanjutkan dari data yang sudah ia pahami. Dengan begitu, tanggung jawab analisis tetap ada padanya, sementara bantuan saya menjadi lebih spesifik. AI003 menilai respons itu menjaga rasa aman dan tenggat pada simulasi. Bukti percakapan berhenti sebelum pengiriman draf.
+
+Pada tugas berikutnya, saya akan meminta rekan menjelaskan kembali bagian yang ia pahami dan menyepakati satu titik pemeriksaan sebelum tenggat.
+
+### Bukti dan kriteria pemeriksaan tindak lanjut
+
+Di U002 saya mempertahankan tanggung jawab Ali dan menawarkan pendampingan. AI002 menyebut draf poin utama sekitar pukul 20.00, sedangkan U003 meminta Ali menunjukkan bagian grafik yang membingungkan sebelum meneruskan kesimpulan. Jika ada tindak lanjut simulasi, artefaknya berupa draf grafik atau kesimpulan yang menunjukkan sumbu/satuan, satu temuan dari data, dan satu koreksi setelah review. Ali menjelaskan sendiri cara menyimpulkan temuan agar saya dapat menilai apakah bantuan cukup.
+
+**Draf respons retest:**
+
+> Ali, coba jelasin dulu sumbu Y ini nunjukin apa dan satuannya apa. Terus pilih satu titik yang menurutmu paling penting dan jelasin kesimpulanmu dari titik itu. Kalau satuannya masih bikin bingung, kita cocokkan bareng ke tabel sumber. Habis itu, coba tulis ulang satu kesimpulan pakai kata-katamu sendiri. Pas review draf jam delapan, kita cek apakah kesimpulannya sudah menyebut arah perubahan dan satuan yang benar.
+
+### Pelaksanaan retest grafik dengan fasilitator AI {#pelaksanaan-retest-uts2a}
+
+Retest berbasis peran dijalankan dalam chat. Fasilitator AI memerankan Ali dan memberikan umpan balik pada akhir sesi. Tanggal sesi tidak terlihat pada cuplikan.
+
+| Tahap | Respons yang terlihat | Bukti |
+|---|---|---|
+| Mengidentifikasi masalah pada grafik | Saya menjelaskan bahwa label “Nilai” di sumbu Y bisa dibaca sebagai nominal uang atau skor. Ali menyetujui penggunaan label data 12 dan 18 serta skala mulai dari 0. Ia masih ragu menyebut satuannya saat menyampaikan kesimpulan. | [Cuplikan diskusi label grafik](../../assets/evidence/screenshot/uts2a-retest-01-label-grafik.png) |
+| Memeriksa kesimpulan yang ditulis ulang | Saya meminta satuan “pesanan” disebut eksplisit dan menyarankan selisih atau persentase untuk memperjelas perubahan. Ali menulis ulang bahwa pesanan naik dari 12 pada Senin menjadi 18 pada Selasa, bertambah 6 pesanan atau 50% dari nilai awal. | [Cuplikan kesimpulan yang ditulis ulang](../../assets/evidence/screenshot/uts2a-retest-02-kesimpulan-ali.png) |
+| Umpan balik dan tindak lanjut | Fasilitator mencatat bahwa bantuan berpindah dari koreksi visual, termasuk label “Jumlah Pesanan”, ke cara Ali menyampaikan satuan secara lisan. Saran fasilitator adalah memeriksa label dan tabel sumber serta meminta Ali menyampaikan kesimpulan saat review pukul 20.00. Penerapan format yang sama pada data hari berikutnya menjadi tindak lanjut terpisah. | [Cuplikan umpan balik fasilitator](../../assets/evidence/screenshot/uts2a-retest-03-umpan-balik.png) |
+
+**Batas bukti:** Cuplikan mencatat kesimpulan tertulis yang direvisi dan masukan fasilitator. File grafik hasil revisi dan hasil rapat pukul 20.00 belum tercantum dalam lampiran ini.
 
 ## Tindak lanjut dan batas bukti
 

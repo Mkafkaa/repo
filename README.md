@@ -1,14 +1,15 @@
 # Portfolio Mahasiswa KIPP-2026
 
-Template repository Quarto untuk menyimpan materi belajar dan evidence
-pencapaian mata kuliah **Komunikasi Inter Personal dan Publik**.
+Portfolio Quarto Muhammad Kafka Ghaisan Yusuf untuk mata kuliah
+**Komunikasi Inter Personal dan Publik**. Bukti dan status revisi tersedia di
+[indeks portfolio](portfolio/index.qmd), [UTS](portfolio/week-08.qmd), dan [UAS](portfolio/UAS/index.qmd).
 
 ## Isi repository
 
 - `course/`: pengantar, hasil belajar, slide, quiz, dan arahan evidence untuk 15 minggu.
-- `buku/`: bahan ajar dan reading suplements
+- `buku/`: buku ajar dan bahan bacaan tambahan.
 - `slides/`: 15 deck RevealJS yang dapat dirender bersama situs.
-- `portfolio/`: satu halaman evidence yang dapat diedit untuk setiap minggu.
+- `portfolio/`: bukti mingguan, laporan UTS, dan kontribusi UAS.
 - `examples/`: contoh portfolio fiktif yang telah terisi untuk 15 minggu.
 - `assessment/`: siklus assessment, status pencapaian, rubrik universal, dan [prompt penilaian LLM untuk Minggu 01-15](assessment/llm-assessment-prompts.md).
 - `.github/workflows/publish.yml`: publikasi otomatis ke GitHub Pages.

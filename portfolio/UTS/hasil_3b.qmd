@@ -134,7 +134,7 @@ Konfirmasi penilaian 6 dimensi dan ringkasan hasil laporan Sesi 3b disetujui den
 | Respons awal dibanding uji ulang | Awalnya Ali takut stafnya terbebankan; pada uji ulang mahasiswa memberikan solusi konkret berupa latihan waktu sepi dan fitur tombol sekali tekan (U003). |
 | Revisi rencana/dukungan | Menyediakan antarmuka visual (tombol menu cepat) dan menjadwalkan latihan saat antrean sepi. |
 | Indikator perbaikan | Ali merasa yakin dan percaya diri bahwa staf seniornya dapat belajar dengan nyaman tanpa rasa minder. |
-| Transfer dan keterbatasan | Sangat efektif dalam menjaga hubungan dengan klien berorientasi empati; penerapaan nyata memerlukan kesabaran fasilitator di lapangan. |
+| Transfer dan keterbatasan | Ali menyambut rencana latihan tanpa membandingkan staf. Pada penerapan berikutnya, amati satu percobaan mandiri untuk menentukan bagian petunjuk yang perlu diperjelas. |
 
 ## Penilaian enam dimensi
 
@@ -147,16 +147,36 @@ Konfirmasi penilaian 6 dimensi dan ringkasan hasil laporan Sesi 3b disetujui den
 | Evaluasi dan adaptasi | 4 | U003 | Beradaptasi secara cepat terhadap kendala fisik/psikologis staf senior. |
 | Refleksi dan lesson learned | 4 | D) Hasil & Refleksi | Mampu menyimpulkan pentingnya pendekatan *human-centered* dalam solusi TI. |
 
-**Nilai sesi:** 100 ($24 / 24 \times 100$).
+**Usulan skor AI untuk sesi:** 100 ($24 / 24 \times 100$).
 
 ## Refleksi dan lesson learned mahasiswa
 
-* **Dugaan yang dikoreksi:** Dugaan awal bahwa customer menolak karena masalah harga dikoreksi; Ali sebenarnya menolak karena takut stafnya tidak mampu dan terbebankan.
-* **Stimulus efektif/tidak efektif:** Menawarkan demo singkat tanpa tuntutan beli serta memberikan solusi khusus untuk staf senior sangat efektif melunakkan kehati-hatian Ali.
-* **Pertumbuhan PASK/ASK diri:** Memahami pentingnya empati relasional dalam pendampingan teknologi (*human-centered technology adoption*).
-* **Relasi:** Kepedulian yang tulus terhadap orang-orang di sekitar customer (staf) membangun tingkat kepercayaan yang sangat tinggi.
-* **Preferensi, peran, budaya:** Tokoh dengan karakter INFP sangat menghargai keharmonisan sosial, rasa aman, dan pendekatan tanpa pemaksaan.
-* **Pelajaran untuk situasi berikutnya:** Dalam menjual/menawarkan solusi teknologi, fokuslah pada kesiapan dan kenyamanan orang yang akan mengoperasikannya.
+Kekhawatiran yang Ali sampaikan menyangkut kesiapan stafnya (AI001). Saat saya menawarkan demo 15–20 menit tanpa komitmen pembelian, ia mengatakan usulan itu membuatnya lebih tenang (U002, AI002). Respons tersebut membantu saya memahami manfaat memisahkan latihan dan keputusan pembelian.
+
+Dalam uji ulang, hambatan menjadi lebih konkret. Staf senior diperkirakan kesulitan mengetik di tablet. Saya menawarkan latihan saat sepi, tombol menu cepat, dan cara mendampingi tanpa membandingkan kecepatan antarstaf (U003). Ali menyambut usulan itu di AI003. Tanggapan tersebut berasal dari tokoh dalam simulasi.
+
+Pada demo nyata, saya akan meminta staf memproses satu pesanan contoh. Saya akan mencatat langkah yang ia lakukan sendiri dan bagian yang masih perlu dibantu sebelum menyarankan penerapan sistem.
+
+### Bukti dan kriteria pemeriksaan tindak lanjut
+
+U002 menawarkan demo singkat tanpa komitmen pembelian. U003 menyesuaikan latihan untuk staf senior dan menghindari perbandingan kecepatan. AI003 berisi respons Ali terhadap rencana tersebut. Jika ada uji simulasi lanjutan, minta staf memproses satu pesanan contoh, catat langkah yang dikerjakan sendiri dan yang memerlukan bantuan, lalu sesuaikan petunjuk di langkah yang masih membingungkan.
+
+**Draf respons retest:**
+
+> Pak Ali, kita coba satu pesanan contoh saat toko sepi. Saya minta staf memilih menu, memasukkan jumlah, lalu menyimpan pesanan. Saya catat langkah yang bisa dilakukan sendiri dan langkah yang masih perlu bantuan. Kalau staf berhenti saat mencari tombol simpan, saya perjelas letaknya lalu minta dia mencoba langkah itu lagi. Dari percobaan kedua, baru kita putuskan apakah petunjuknya sudah cukup jelas atau tampilannya masih perlu disederhanakan.
+
+### Pelaksanaan retest latihan staf dengan fasilitator AI {#pelaksanaan-retest-uts3b}
+
+Retest berbasis peran dijalankan dalam chat. Fasilitator AI memerankan Pak Ali dan staf senior. Tanggal sesi tidak terlihat pada cuplikan.
+
+| Tahap | Hasil dan tanggapan yang terlihat | Bukti |
+|---|---|---|
+| Menyiapkan latihan | Sebagai Pak Ali, fasilitator menyetujui latihan saat toko sepi dan menyampaikan kekhawatiran staf senior terhadap aplikasi baru. Ia meminta cara mendampingi staf dan menilai hasil dari satu pesanan contoh. Saya menanggapi kekhawatiran itu sebagai hal yang wajar saat alur kerja berubah. | [Cuplikan rencana latihan](../../assets/evidence/screenshot/uts3b-retest-01-rencana-latihan.png) |
+| Percobaan pertama | Sebagai staf, fasilitator melaporkan bahwa pemilihan menu dan pengisian jumlah sudah bisa dilakukan. Staf berhenti karena belum menemukan tombol simpan atau konfirmasi dan khawatir datanya hilang. Saya mengapresiasi keputusan staf untuk bertanya sebelum menekan tombol yang belum pasti. | [Cuplikan kendala tombol simpan](../../assets/evidence/screenshot/uts3b-retest-02-kendala-simpan.png) |
+| Percobaan ulang dan masukan staf | Dalam peran staf, fasilitator menemukan bahwa kolom nama pemesan harus diisi dan layar perlu digeser ke bawah. Setelah memakai panduan baru, staf melaporkan bisa memilih menu, mengisi jumlah dan kolom wajib, lalu menyimpan pesanan sendiri. Ia masih perlu bantuan mengecek atau mengedit pesanan yang sudah tersimpan karena tombol edit kecil dan sulit ditemukan. | [Cuplikan hasil percobaan ulang dan masukan staf](../../assets/evidence/screenshot/uts3b-retest-03-hasil-percobaan-ulang.png) |
+| Umpan balik penutup | Fasilitator menilai bahwa saya beralih dari pendampingan empatik ke evaluasi antarmuka. Petunjuk yang lebih jelas membantu proses simpan, sedangkan tombol edit yang sulit ditemukan perlu perbaikan tampilan. Ia menyarankan satu langkah sementara, misalnya menunjuk rekan pendamping untuk membantu staf mengubah pesanan selama ukuran dan label tombol edit diperbaiki. | [Cuplikan umpan balik penutup](../../assets/evidence/screenshot/uts3b-retest-04-umpan-balik.png) |
+
+**Batas bukti dan tindak lanjut:** Hasil ini berasal dari peran staf dalam sesi chat. Langkah mengecek dan mengedit pesanan masih perlu dilatih sebelum menilai kesiapan seluruh alur. Pendamping sementara dan perbaikan tombol edit dicatat sebagai saran fasilitator.
 
 ## Tindak lanjut dan batas bukti
 

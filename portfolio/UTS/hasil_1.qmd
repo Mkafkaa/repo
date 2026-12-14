@@ -236,6 +236,69 @@ Silakan periksa ringkasan poin-poin utama laporan Anda di bawah ini:
 **Pertanyaan Konfirmasi:**
 Apakah seluruh data, transkrip dialog, dan ringkasan evaluasi di atas sudah sesuai dan disetujui?
 
+## Retest lanjutan UTS1 — 12 Desember 2026
+
+Modalitas: simulasi teks lanjutan berdasarkan U006.
+
+### AI007 — Fasilitator
+
+Lu sudah debugging 45 menit dan sempat ambil jeda 10 menit seperti di U006. Setelah balik, lu jalankan ulang program. Untuk input tiga barang, hasilnya tetap cuma menghitung dua. Lu mulai frustrasi, dan ada waktu 20 menit sebelum sesi belajar selesai.
+
+Fasilitator meminta mahasiswa menuliskan kalimat yang diucapkan ke diri sendiri, satu tindakan debugging yang langsung dilakukan, hasil yang akan diperiksa, dan keputusan bila hasil masih salah.
+
+### U007 — Mahasiswa
+
+> Dalam kondisi seperti itu saya akan melakukan cek ulang terhadap kode yang sudah saya perbaiki sebelumnya, mungkin ada rasa kecewa dan frustsasi dikarenakan debugging yang telah saya lakukan selama itu tidak menghasilkan output yang diinginkan. Namun dari hal tersebut saya bisa mengambil pelajaran untuk perbaikan kedepannya supaya lebih teliti lagi dalam melakukan pekerjaan seperti debugging ini. Sisa waktu 20 menit yang ada akan saya gunakan untuk mencoba memperbaiki kode semampu saya atau jika memungkinkan benar-benar menyelesaikannya sesuai output/hasil yang diinginkan.
+
+### AI008 — Fasilitator
+
+Dalam kelanjutan simulasi, log saat memeriksa kode menunjukkan bahwa ketiga barang masuk ke daftar, tetapi penghitung total hanya bertambah dua kali. Waktu tersisa 8 menit.
+
+Sampaikan kalimat yang Anda ucapkan ke diri sendiri, satu hipotesis tentang letak masalah, satu pengujian kecil untuk membedakan dugaan itu dari kemungkinan lain, dan keputusan Anda jika hasilnya masih salah saat waktu habis.
+
+### U008 — Mahasiswa
+
+> Saya akan melakukan Debugging lebih mendalam terkait kode yang sebelumnya sudah saya coba perbaiki menggunakan waktu yang tersisa semampu saya, Jika waktu berakhir dan kode juga benar, mungkin skill saya belum mencukupi untuk masalah ini dan saya akan meningkatkannya kemudian waktu dan menjadikan pengalaman ini sebagai pembelajaran
+
+### AI009 — Fasilitator
+
+Gunakan temuan bahwa tiga barang masuk ke daftar, tetapi total baru bertambah dua kali. Ucapkan satu kalimat kepada diri sendiri. Sebutkan bagian kode yang paling Anda curigai, satu tes dengan hasil yang Anda harapkan, dan apa yang akan Anda simpan untuk sesi berikutnya jika setelah 8 menit total masih 2.
+
+### U009 — Mahasiswa
+
+> Saya akan mencoba tetap tenang dan mengingatkan diri sendiri bahwa kesalahan ini merupakan bagian dari proses belajar. Saya mencurigai bagian kode yang menghitung jumlah barang atau memperbarui variabel total setiap kali barang ditambahkan. Saya akan melakukan tes sederhana dengan memasukkan barang satu per satu dan memeriksa apakah totalnya berubah dari 1, 2, hingga 3. Jika waktu habis dan total masih menunjukkan angka 2, saya akan mencatat bagian kode yang dicurigai serta hasil pengujian yang sudah dilakukan agar sesi berikutnya tidak perlu mengulang dari awal.
+
+**Status retest:** Dialog simulasi lanjutan selesai hingga U009. Respons mencatat hipotesis, tes yang diusulkan, hasil yang diharapkan, dan keputusan saat waktu habis. Eksekusi kode dan hasil tes aktual belum tercatat.
+
+### Draf respons retest berlapis
+
+Ketiga giliran berikut adalah skenario latihan. Angka yang disebut dalam tiap giliran adalah kondisi yang diberikan dalam skenario.
+
+**Giliran 1 — Tersisa 20 menit, total muncul 1, 2, 2**
+
+> Saya masih punya 20 menit. Saya akan tenang dulu dan fokus ke satu tes yang bisa diulang. Saat tiga barang ditambahkan satu per satu, total seharusnya 1, 2, 3. Karena yang muncul 1, 2, 2, saya akan cek apakah barang ketiga benar-benar masuk ke daftar. Kalau daftarnya sudah berisi tiga tetapi total tetap dua, saya fokus ke bagian yang memperbarui total setelah penambahan. Setelah melakukan satu perubahan, saya ulangi tes yang sama dan bandingkan hasilnya.
+
+**Giliran 2 — Penambahan sudah benar, total tetap 3 setelah satu barang dihapus**
+
+> Tes tambah sekarang menghasilkan 1, 2, 3. Setelah satu barang dihapus, total masih 3, padahal seharusnya 2. Saya akan cek dulu apakah barangnya benar-benar keluar dari daftar. Kalau daftarnya sudah berisi dua, saya periksa apakah penghapusan juga memicu pembaruan total. Setelah perubahan, saya uji urutan yang sama: mulai dari tiga barang, hapus satu, lalu tambahkan satu. Total yang saya harapkan adalah 3, 2, 3.
+
+**Giliran 3 — Tersisa dua menit dan masalah penghapusan masih muncul**
+
+> Dengan dua menit tersisa, saya akan berhenti mengubah kode dan mencatat hasil tes terakhir. Penambahan tiga barang sudah menghasilkan 1, 2, 3. Saat satu barang dihapus, total yang diharapkan adalah 2, tetapi hasilnya masih 3. Langkah berikutnya adalah mengecek apakah penghapusan mengubah isi daftar dan memicu pembaruan total. Pelajaran yang saya bawa ke tugas berikutnya adalah menguji operasi tambah dan hapus secara terpisah, lalu menguji keduanya dalam satu urutan sebelum menyimpulkan penghitung sudah benar.
+
+### Pelaksanaan retest berlapis dengan fasilitator AI {#pelaksanaan-retest-berlapis-uts1}
+
+Sesi retest berbasis skenario dijalankan dalam chat dengan fasilitator AI. Empat cuplikan diterima pada 14 Desember 2026. Tanggal dan jam sesi tidak tampak pada lampiran, dan sebagian teks jawaban terpotong.
+
+| Tahap | Yang terlihat dalam sesi | Bukti |
+|---|---|---|
+| Awal, sisa 20 menit | Fasilitator memberikan kondisi penambahan tiga barang dengan total `1, 2, 2` dan meminta dialog diri, dugaan, serta langkah pemeriksaan pertama. Bagian akhir jawaban yang terlihat membedakan dua kemungkinan berdasarkan hasil konsol, yaitu pembaruan tampilan atau logika penjumlahan beserta kondisi di sekitarnya. | [Kondisi awal](../../assets/evidence/screenshot/uts1-retest-berlapis-01-kondisi-awal.png) dan [potongan jawaban awal](../../assets/evidence/screenshot/uts1-retest-berlapis-02-perubahan-kendala.png) |
+| Kendala berubah | Fasilitator menyatakan jalur tambah menghasilkan `1, 2, 3`, tetapi penghapusan satu barang membuat total tetap `3` saat seharusnya `2`. Jawaban yang terlihat mengoreksi dugaan untuk jalur penambahan. Fasilitator menilai hipotesis bercabang yang diajukan membantu mengisolasi masalah pada jalur penghapusan. | [Perubahan kendala](../../assets/evidence/screenshot/uts1-retest-berlapis-02-perubahan-kendala.png) dan [potongan jawaban kedua](../../assets/evidence/screenshot/uts1-retest-berlapis-03-dua-menit.png) |
+| Sisa dua menit | Fasilitator menyatakan masalah penghapusan masih muncul dan meminta keputusan akhir, catatan pengujian, serta satu pelajaran. Bagian jawaban yang tampak menyebut penghentian perubahan baru (*code freeze*) dan menjaga program tetap dalam kondisi stabil. | [Kondisi akhir](../../assets/evidence/screenshot/uts1-retest-berlapis-03-dua-menit.png) dan [potongan jawaban akhir](../../assets/evidence/screenshot/uts1-retest-berlapis-04-umpan-balik.png) |
+| Umpan balik | Fasilitator menilai adanya perubahan dari eksplorasi hipotesis ke upaya menjaga bagian yang stabil pada dua menit terakhir. Ia menyebut *code freeze* dan *rollback* parsial dalam umpan balik, lalu menyarankan agar keputusan akhir juga menyebut penghapusan atau penonaktifan log diagnostik sementara. | [Umpan balik fasilitator AI](../../assets/evidence/screenshot/uts1-retest-berlapis-04-umpan-balik.png) |
+
+**Batas bukti:** Cuplikan mencatat jalannya tiga giliran retest dan umpan balik fasilitator AI. Angka tes adalah kondisi yang diberikan dalam skenario. Eksekusi program dan penilaian dosen memerlukan bukti tersendiri.
+
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
@@ -282,7 +345,7 @@ Apakah seluruh data, transkrip dialog, dan ringkasan evaluasi di atas sudah sesu
 | Evaluasi dan adaptasi | 4 | U005: "Ketika berbicara kepada diri sendiri... penenangan sudah cukup... Budi lebih membutuhkan bukti yang jelas..." | Mampu mengevaluasi perbedaan kebutuhan intervensi emosional vs prosedural secara tepat. |
 | Refleksi dan lesson learned | 4 | U006: "Jika mulai lelah, saya akan beristirahat 10 menit, lalu mencoba kembali." | Merumuskan tindakan nyata uji ulang beserta indikator ukur keberhasilan. |
 
-**Nilai sesi:** 100 ($24 / 24 \times 100$).
+**Usulan skor AI untuk sesi:** 100 ($24 / 24 \times 100$).
 
 ## Refleksi dan lesson learned mahasiswa
 
@@ -292,6 +355,16 @@ Apakah seluruh data, transkrip dialog, dan ringkasan evaluasi di atas sudah sesu
 - **Relasi:** Menghargai standar dan kekhawatiran lawan bicara membantu meningkatkan rasa dipercaya dan keterbukaan tanpa terkesan menggurui.
 - **Preferensi, peran, budaya:** Tipe prosedural/ISTJ memerlukan urutan langkah terstruktur dan bukti nyata; komunikasi emosional saja tidak cukup.
 - **Pelajaran untuk situasi berikutnya:** Selalu bedakan kebutuhan emosional diri dari kebutuhan logis/prosedural orang lain dalam merancang stimulus komunikasi.
+
+### Jejak bukti untuk pemeriksaan ulang
+
+| Giliran | Respons yang diperagakan | Pertanyaan untuk uji lanjutan |
+|---|---|---|
+| U003 | Saya menanggapi frustrasi dengan self-talk dan memilih debugging bertahap. | Bagian mana dari pesan diri yang membuat langkah berikutnya jelas? |
+| U005 | Saya membedakan kebutuhan mengelola frustrasi pada diri sendiri dari kebutuhan Budi akan prosedur dan indikator. | Bukti apa yang perlu diperiksa sebelum cara yang sama dipakai pada orang lain? |
+| U006 | Pada skenario hipotetis, saya menyatakan akan jeda 10 menit, lalu kembali memeriksa pesan error dan logika. | Jika error tetap muncul setelah jeda, apa tindakan kedua dan bagaimana saya memeriksa hasilnya? |
+
+Pada U007 dan U008, saya menanggapi frustrasi dengan rencana memeriksa ulang kode. Setelah AI008 memberi informasi bahwa tiga barang sudah masuk daftar tetapi total bertambah dua kali, pada U009 saya mempersempit dugaan ke pembaruan variabel total. Saya mengusulkan tes satu per satu dan memakai urutan **1 → 2 → 3** sebagai pembanding. Jika waktu habis saat total masih 2, saya akan menyimpan bagian yang dicurigai dan catatan hasil tes agar sesi berikutnya dapat melanjutkan dari temuan terakhir. U009 menunjukkan cara menyesuaikan rencana berdasarkan informasi baru dalam simulasi.
 
 ## Tindak lanjut dan batas bukti
 

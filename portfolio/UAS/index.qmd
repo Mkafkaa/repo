@@ -1,6 +1,6 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Perlu revisi"
 ---
 
 ## Identitas mahasiswa
@@ -35,7 +35,7 @@ status: "Belum dimulai"
 
 Mengembangkan Scientific Visual Designer melalui workflow PUDAL untuk membantu mahasiswa merancang visualisasi ilmiah yang akurat, informatif, dan dapat diverifikasi.
 
-Pengembangan mencakup pengujian baseline, empat skenario awal, pengujian ulang v0.2, dan revisi v0.3 berdasarkan masukan peer review Tim 10.
+Pengembangan mencakup pengujian baseline, empat skenario awal, pengujian ulang v0.2, revisi v0.3 berdasarkan masukan Tim 10, dan v0.4 yang menindaklanjuti temuan pada DECIDE.
 
 ## Portfolio UAS
 
@@ -48,22 +48,34 @@ Pengembangan mencakup pengujian baseline, empat skenario awal, pengujian ulang v
 
 | Kontribusi | Bukti | Status |
 | --- | --- | --- |
-| Scientific Visual Designer | [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) | Merged |
+| Scientific Visual Designer | [PR #45 (v0.2)](https://github.com/azral1962/kipp-triune-academic-commons/pull/45), [commit v0.3](https://github.com/athus1104/kipp-triune-academic-commons/commit/badc23931be4233a4eead4543b05d9436bc71b2e) | v0.2 merged. [Retest v0.3](02-review-dan-uji.qmd#jejak-bukti-dan-rencana-pengujian-v03) mencatat STOP lulus dan konfirmasi grafik gagal. [Retest v0.4](02-review-dan-uji.qmd#rencana-retest-v04) mencatat STOP di DECIDE pada giliran awal dan ambigu, serta kelanjutan setelah pilihan. |
 | Issue P-V01 | [Issue #49](https://github.com/azral1962/kipp-triune-academic-commons/issues/49) | Terdokumentasi |
 | Visualization Agent | [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) | Merged |
 | Case C-V01 | [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) | Merged |
-| Peer review Tim 08 | [PR #33](https://github.com/azral1962/kipp-triune-academic-commons/pull/33) | Review diberikan; PR merged |
-| Learning Path Tema 05 | [PR #55](https://github.com/azral1962/kipp-triune-academic-commons/pull/55) | Merged |
+| Peer review Tim 08 | [Komentar review di PR #33](https://github.com/azral1962/kipp-triune-academic-commons/pull/33#pullrequestreview-6212077196) | Review diberikan; PR merged |
+| Learning Path Tema 05 | [PR #55](https://github.com/azral1962/kipp-triune-academic-commons/pull/55) | Artefak tim yang sudah digabung. Kontribusi individual saya terkait workflow Visualization Agent. |
 
 ## Pemeriksaan submisi
 
 - [x] ID penugasan, Issue, PR, dan kontribusi dapat ditelusuri.
 - [x] Review tim lain, uji pengguna, dan revisi telah didokumentasikan.
 - [x] Refleksi individu tersedia.
-- [ ] Pengujian ulang P-V01 v0.3 dan validasi akhir dikonfirmasi.
-- [ ] Paper TAIDA dan slide deck tersedia melalui tautan portfolio.
-- [ ] Bukti dan masukan showcase didokumentasikan.
-- [ ] Seluruh tautan diperiksa dan data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] Tautkan [cuplikan respons R05 dan pemetaan kebutuhan ke P-V01](01-penugasan-kontribusi.qmd#bukti-r05).
+- [x] [Retest v0.3 dengan masukan kurang dan lengkap dicatat](02-review-dan-uji.qmd#jejak-bukti-dan-rencana-pengujian-v03).
+- [x] [Simpan hasil v0.4 sebelum dan sesudah pilihan grafik](02-review-dan-uji.qmd#rencana-retest-v04).
+- [x] Simpan [respons awal dan hasil uji permintaan ambigu](02-review-dan-uji.qmd#uji-permintaan-ambigu-v04) sebelum jenis grafik dipilih.
+- [x] [Catat spesifikasi implementasi Canva dan checklist awal AI](02-review-dan-uji.qmd#spesifikasi-canva-v04).
+- [x] [Simpan ekspor Canva dan hasil pemeriksaan angka, proporsi batang, serta sumbu](02-review-dan-uji.qmd#ekspor-canva-v04).
+- [x] Simpan [cuplikan cek pembaca terpandu dan izin penggunaan anonim](02-review-dan-uji.qmd#cek-pembaca-canva-v04).
+- [x] Simpan [konfirmasi pembaca bahwa slide sudah dibaca](bukti/p-v01-v04-cek-pembaca-tindak-lanjut.png).
+- [x] Simpan [simulasi pelaporan hasil cek sumbu dan batang Canva](02-review-dan-uji.qmd#simulasi-cek-sumbu-batang-v04).
+- [ ] Simpan catatan pemeriksaan akhir angka, satuan, sumbu, dan sumber dari pembaca.
+- [x] [Paper TAIDA dan slide deck ditautkan di halaman showcase](03-showcase.qmd#bahan-showcase).
+- [x] [Revisi Attention dan Action pada paper dan slide](03-showcase.qmd#pesan-taida). Pembuka memakai contoh dari Freeman dkk. dan ajakan menetapkan durasi, dua keluaran, serta pemeriksaan oleh satu pembaca.
+- [x] [Siapkan catatan showcase](03-showcase.qmd#catatan-pelaksanaan-showcase) dengan alur demo, hasil uji, dan poin verifikasi pembaca.
+- [ ] Catat pelaksanaan showcase, pertanyaan audiens, tanggapan, dan saran reviewer.
+- [x] Periksa tautan pada paket UAS yang tersedia, termasuk PDF, bukti retest, dan rujukan GitHub.
+- [ ] Periksa penyamaran dan akses pada bukti tambahan sebelum dimasukkan ke paket.
+- [ ] Ubah metadata status menjadi **Siap dinilai** setelah bukti lengkap, lalu kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

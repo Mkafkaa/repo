@@ -16,17 +16,29 @@ listing:
   page-size: 20
 ---
 
-Perbarui metadata di bagian atas setiap file `week-XX.qmd`. Nilai `status` yang disarankan: `Belum dimulai`, `Draft`, `Siap dinilai`, `Perlu revisi`, atau `Tercapai`.
+Kolom **Self** pada tugas mingguan menampilkan jumlah lima dimensi rubrik /20. UTS memakai rubrik sendiri dengan enam dimensi. Kolom **Assessor** disediakan untuk penilaian dosen.
 
 ::: {.callout-tip title="Butuh contoh?"}
 Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.
 :::
 
-## Template UTS
+## UTS
 
-[Buka portfolio Minggu 8](week-08.qmd) untuk mengisi makalah pra-UTS dan lima laporan sesi 1, 2a, 2b, 3a, 3b. Template di `portfolio/UTS` belum berisi jawaban; nama laporan akhir mengikuti PENUGASAN.md dalam ZIP masing-masing.
+[Indeks UTS](week-08.qmd) memuat makalah pra-UTS, lima laporan sesi, dan lokasi bukti retest UTS1.
 
-## Template UAS
+## UAS
 
-[Buka portfolio UAS Triune](UAS/index.qmd) untuk menautkan kontribusi, review, uji pengguna, showcase, dan refleksi individual. [Lihat contoh UAS](../examples/UAS/index.qmd). UAS dicatat terpisah dari capstone Minggu 15.
+[Indeks UAS Triune](UAS/index.qmd) memuat kontribusi individual, review, uji pengguna, bahan showcase, serta refleksi. [Contoh UAS](../examples/UAS/index.qmd). UAS dicatat terpisah dari capstone Minggu 15.
 
+## Bukti yang masih diperlukan
+
+| Bagian | Bukti yang tersedia | Yang masih perlu dilengkapi |
+|---|---|---|
+| [A02](week-02.qmd#rilis-final-milestone-2) | Riwayat Git, koordinasi kelompok, balasan atas batas sosial, dan rilis v2.0 bertanggal 29 Mei dengan kontribusi F00, E01, serta E02. | Tanda terima kelas jika perlu membuktikan jam pengumpulan. |
+| [A07](week-07.qmd#a07-tanggapan-jon) | Jon menanggapi tabel, meminta bukti transaksi yang dapat dilacak, dan memilih menunggu sebelum pilot. | Lengkapi biaya yang dibayar pembeli, penerimaan bersih penjual, dan jejak pesanan jika tersedia. |
+| [A09](week-09.qmd#a09-konfirmasi-tahap-transaksi) dan [A11](week-11.qmd#konfirmasi-lanjutan-status-pilot) | Jon mengonfirmasi pengecekan baru sampai alur pesan dan opsi bayar. Transaksi, pilot lima produk, dan review Jumat belum dilakukan. | Ulasan dan perbandingan biaya. Jika transaksi atau pilot kelak dilakukan, simpan hasil dan keputusan review. |
+| [A12](week-12.qmd#a12-tanggapan-pembeli-penjual) | Tanggapan pembeli dan penjual sudah tercatat terpisah, beserta izin pencatatan anonim dan usulan aturan. | Kesepakatan atas aturan yang akan dipakai dan hasil pilot jika dilaksanakan. |
+| [A13](week-13.qmd#a13-tanggapan-pembaca) | Pembaca menjelaskan batas uji awal dan menunjuk istilah yang sempat disalahartikan. Ringkasan sudah diperjelas. | Simpan salinan lengkap versi draf yang dibaca pada tiap putaran. |
+| [A14](week-14.qmd#jejak-klaim-dan-pemeriksaan) dan [A15](week-15.qmd#observer-feedback-dan-replay) | Jejak pemeriksaan klaim AI dan refleksi dari percakapan lama. | Konfirmasi pemeriksaan manusia untuk A14. Untuk A15, catat performa capstone, umpan balik observer, dan replay. |
+| [UTS](week-08.qmd) | Lima laporan dan bukti retest dengan fasilitator AI untuk [UTS 1](UTS/hasil_1.qmd#pelaksanaan-retest-berlapis-uts1), [2a](UTS/hasil_2a.qmd#pelaksanaan-retest-uts2a), [2b](UTS/hasil_2b.qmd#pelaksanaan-retest-uts2b), [3a](UTS/hasil_3a.qmd#pelaksanaan-retest-uts3a), dan [3b](UTS/hasil_3b.qmd#pelaksanaan-retest-uts3b), termasuk umpan balik penutup 3a dan 3b. | Cuplikan hasil review 2a dan checkpoint 2b jika tersedia, serta konfirmasi penerimaan bukti dan penilaian dosen. |
+| [UAS](UAS/index.qmd#pemeriksaan-submisi) | Paper dan slide TAIDA yang diperbarui, [respons R05](UAS/01-penugasan-kontribusi.qmd#bukti-r05), review lintas tim, retest v0.3 dan v0.4 termasuk [uji permintaan ambigu](UAS/02-review-dan-uji.qmd#uji-permintaan-ambigu-v04), serta ekspor Canva yang diperiksa teknis. | Verifikasi akhir oleh manusia dan catatan pelaksanaan showcase. |

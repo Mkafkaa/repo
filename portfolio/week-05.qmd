@@ -22,23 +22,6 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 [Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-::: {.callout-note title="Cara mengisi portofolio ini"}
-Pilih satu orang yang bersedia diwawancarai tentang pengalaman atau masalah kerja/belajar yang nyata. Ganti semua teks dalam tanda kurung siku `[seperti ini]`. Tujuan interview adalah memahami pengalaman dan menyusun `shared problem statement`, bukan menawarkan solusi secepat mungkin.
-
-Urutan kerja:
-
-1. Tulis asumsi awal Anda sebelum interview.
-2. Siapkan pertanyaan terbuka tentang pengalaman terakhir, kesulitan, dampak, workaround, dan constraint.
-3. Minta izin sebelum mencatat atau merekam; anonimisasi data pribadi.
-4. Tulis potongan transcript atau paraphrase yang menunjukkan fakta penting.
-5. Pisahkan fakta, interpretasi, dan usulan solusi.
-6. Susun problem statement tanpa mengunci solution tertentu.
-7. Minta partner mengonfirmasi atau memperbaiki problem statement.
-8. Isi evidence, feedback, next step, dan self-assessment pada template umum.
-
-Satu interview hanya merupakan discovery awal. Jangan mengklaim bahwa masalah tersebut berlaku untuk semua orang tanpa evidence tambahan.
-:::
-
 ## Initial assumption dan rencana discovery
 
 **Orang yang diwawancarai:** Jon, nama samaran untuk pelaku usaha jual beli diecast.
@@ -63,7 +46,7 @@ Satu interview hanya merupakan discovery awal. Jangan mengklaim bahwa masalah te
 
 ## Potongan transcript atau paraphrase
 
-Catat bagian yang menunjukkan pengalaman konkret. Jika tidak dapat membagikan transcript lengkap, gunakan paraphrase yang jujur dan beri label sebagai paraphrase.
+Parafrasa ini merangkum contoh pengalaman penjual dan pertanyaan yang saya pakai untuk menguji dugaan awal.
 
 > **Partner:** “Saya ingin menjual diecast dengan aman dan mudah melalui marketplace, tetapi biaya adminnya kadang bisa mencapai 20%.” *(Paraphrase)*  
 > **Saya:** “Jadi, masalahnya bukan hanya memilih tempat untuk berjualan, tetapi menjaga agar biaya perantara tidak menghilangkan profit dan tidak membuat harga terlalu tinggi. Apakah saya menangkapnya dengan benar?” *(Paraphrase)*  
@@ -102,6 +85,13 @@ Catat bagian yang menunjukkan pengalaman konkret. Jika tidak dapat membagikan tr
 > “Penjual diecast mengalami profit yang sangat kecil atau hanya balik modal ketika menjual melalui marketplace dengan biaya admin yang dapat mencapai 20%, sehingga harus menaikkan harga barang dan membuat calon pembeli kurang tertarik. Ia membutuhkan proses jual beli melalui perantara yang aman, mudah digunakan, dan memiliki biaya jasa yang masuk akal agar dapat mempertahankan harga yang wajar serta memperoleh profit yang layak, dengan mempertimbangkan tingkat kepercayaan perantara dan kemudahan calon pembeli.”
 
 **Konfirmasi partner:** Jon menyatakan bahwa shared problem statement tersebut sudah benar melalui pesan tertulis pada screenshot `ss-chat-facebook2.png`. Respons “Udah bener bro” dan “Yoi bro” menjadi bukti konfirmasi langsung atas rangkuman masalah.
+
+### Jejak perubahan rumusan masalah
+
+| Dari dugaan awal | Yang saya tanyakan atau cek | Respons dan perubahan keputusan |
+|---|---|---|
+| Saya menduga masalah selesai begitu ada marketplace pengganti. | Saya menggali contoh biaya dan dampaknya pada harga. | Contoh Rp200.000 menjadi Rp240.000 memperjelas dampak bagi satu penjual. Saya merumuskan kebutuhan menjaga profit dan harga wajar. [Chat discovery](../assets/evidence/screenshot/ss-chat-facebook.png) |
+| Saya semula fokus pada biaya admin. | Saya menanyakan apa yang sudah dicoba dan apa yang tetap penting, lalu meminta konfirmasi atas rangkuman. | Rangkuman tertulis tentang biaya dan profit dikonfirmasi di chat. Catatan wawancara menambahkan keamanan, kepercayaan, dan kemudahan sebagai kriteria untuk membandingkan pilihan. [Konfirmasi masalah](../assets/evidence/screenshot/ss-chat-facebook2.png) |
 
 ## Evidence, feedback, dan next step
 
@@ -156,18 +146,24 @@ Screenshot discovery dan screenshot consent/konfirmasi sekarang dilampirkan seba
 
 AI digunakan untuk membantu menata hasil interview ke dalam struktur portfolio. Fakta tentang Jon, biaya admin, contoh harga, dampak, workaround, dan konfirmasi shared problem statement berasal dari informasi interview yang saya berikan. Saya memeriksa kembali angka, urutan pertanyaan, dan batas evidence; saya juga menggunakan nama samaran serta tidak memasukkan data pribadi yang tidak diperlukan.
 
-## Self-assessment sementara
+## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 4 | Peran Jon sebagai pelaku usaha dan kebutuhan penjual serta calon pembeli sudah dipetakan. |
-| Objective & State | 3 | Initial assumption berubah setelah biaya admin, profit, dan dampak harga dipahami. |
+| Objective & State | 4 | Contoh kenaikan harga dan klarifikasi soal kepercayaan mengubah tujuan dari mencari platform baru menjadi menjaga margin, harga pembeli, dan keamanan. Rumusan masalah dikonfirmasi oleh Jon. |
 | Repertoire, Language & AI | 3 | Pertanyaan discovery, paraphrase, klasifikasi fakta, dan penggunaan AI sudah dijelaskan. |
 | Response & Adaptation | 3 | Rumusan diperbaiki dan dikonfirmasi kepada Jon berdasarkan satu interview discovery. |
 | Agreement, Action & Relationship | 4 | Consent penggunaan percakapan dan konfirmasi tertulis atas rangkuman/shared problem statement sudah dilampirkan. |
 
-**Total sementara:** 18 / 20
+**Total:** 18 / 20
 
-Pada bagian `Analisis komunikasi` di bawah, jelaskan perubahan asumsi sebagai `Objective & state`, pertanyaan dan paraphrase sebagai `Repertoire & language`, respons partner sebagai `Response & adaptation`, dan konfirmasi problem statement sebagai `Agreement, Action & Relationship`.
+::: {.assessor-only}
+### Assessment dosen
 
-{{< include ../includes/evidence-template.md >}}
+**Skor:** — / 20
+
+**Bukti dan prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai
+:::

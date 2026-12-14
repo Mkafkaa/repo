@@ -73,7 +73,7 @@ Dalam percakapan aktual, opsi yang dibandingkan secara eksplisit adalah migrasi 
 
 **Safeguard yang disepakati/diusulkan:** Batasi pilot pada lima produk selama tiga hari; cek pembayaran, pengiriman, dan respons buyer; tinjau hasil sebelum migrasi penuh; hentikan migrasi jika muncul masalah pembayaran atau pengiriman. Kriteria tambahan yang disepakati dalam evaluasi adalah memeriksa minimal tiga review penjual, tiga review pembeli, satu transaksi kecil, dan tabel perbandingan biaya.
 
-**Collective action dan review plan:** Action yang disepakati adalah pilot dua orang dengan tugas dan review yang jelas. Untuk menyebutnya deliberasi komunitas, saya masih perlu memperoleh pandangan langsung dari setidaknya satu buyer dan satu penjual lain, lalu menguji apakah safeguard dan threshold dapat diterima oleh mereka.
+**Collective action dan review plan:** Action yang disepakati adalah pilot dua orang dengan tugas dan review yang jelas. Konsultasi lanjutan di bawah memberi sudut pandang tentang checkout, pengiriman, dan pengelolaan katalog untuk memperbaiki safeguard. Keputusan bersama di tingkat komunitas belum tercatat.
 
 ## Evidence
 
@@ -83,13 +83,39 @@ Dalam percakapan aktual, opsi yang dibandingkan secara eksplisit adalah migrasi 
 
 ![Bukti threshold: minimal tiga review penjual, tiga review pembeli, satu transaksi kecil, perbandingan biaya, dan stop rule.](../assets/evidence/screenshot/evidence-week9-2.png)
 
-Screenshot mendukung kesepakatan interpersonal, threshold, dan rencana pilot. Bukti konsultasi buyer atau penjual lain belum tersedia.
+Screenshot awal mendukung kesepakatan dua orang, ambang evaluasi, dan rencana pilot. Tindak lanjut dengan Jon mencatat pilot belum berjalan. Cuplikan konsultasi tambahan berikut mendukung peninjauan safeguard.
+
+### Jejak suara dan batas musyawarah
+
+[Negosiasi Minggu 11](week-11.qmd#jejak-negosiasi-dan-keputusan) merekam pandangan Jon dan keputusan lingkup pilot. [Kriteria Minggu 9](week-09.qmd#status-kriteria-sebelum-keputusan-migrasi) mencatat usulan mencari ulasan pembeli dan penjual. Cuplikan berikut memperlihatkan masukan lanjutan dari perspektif kedua peran.
+
+| Perspektif dalam chat | Masukan yang tercatat | Perubahan safeguard yang saya usulkan |
+|---|---|---|
+| Pembeli | Ingin total biaya terlihat sebelum membayar, lalu pesanan muncul dan bisa dilacak. Jika pembayaran berhasil tetapi pesanan tidak muncul, ia akan berhenti dulu. | Cek total saat checkout. Tunda kelanjutan jika pembayaran tidak menghasilkan pesanan yang dapat dilacak. |
+| Penjual | Pernah harus menginput katalog dua kali. Bersedia mencoba lima produk jika bisa kembali ke cara lama ketika stok atau pesanan tidak sinkron. Saat ditanya tentang satu produk yang bermasalah, memilih menjeda produk itu dulu. | Jika masalah stok terbatas pada satu produk, jeda produk tersebut dan periksa sinkronisasinya. Jika masalah pembayaran atau pengiriman berdampak lebih luas, hentikan pilot untuk ditinjau. |
+
+![Cuplikan masukan dari sudut pandang pembeli dan penjual.](../assets/evidence/screenshot/follow-up-a12-perspektif-pembeli-penjual.png){width=70%}
+
+![Cuplikan jawaban tentang menjeda produk yang bermasalah dan izin penggunaan anonim.](../assets/evidence/screenshot/follow-up-a12-keputusan-jeda.png){width=70%}
+
+**Batas cuplikan awal:** Tanggal dan identitas tidak terlihat. Kedua sudut pandang muncul dalam satu rangkaian. Tanggapan terpisah atas usulan aturan dicatat pada tindak lanjut berikut.
+
+#### Tanggapan terpisah dari pembeli dan penjual {#a12-tanggapan-pembeli-penjual}
+
+| Pihak | Tanggapan | Usulan untuk rencana pilot |
+|---|---|---|
+| Pembeli | Jika total checkout belum jelas, ia batal membayar. Jika saldo terpotong tanpa pesanan tercatat, ia akan menyimpan bukti transfer atau mutasi, memeriksa email konfirmasi, dan menghubungi CS sebelum mencoba transaksi ulang. Ia mengusulkan waktu verifikasi 10–15 menit dan status “sedang diproses” jika pesanan belum tercatat. | Perjelas kapan pembeli perlu menunggu atau menghubungi CS sebelum membayar ulang. Usulan waktu tunggu dan status pesanan perlu diperiksa kelayakannya. |
+| Penjual | Jika hanya satu produk bermasalah, ia akan menjeda produk tersebut sambil melihat apakah gangguan juga muncul pada produk lain. Sebelum melanjutkan, ia akan mencocokkan stok fisik dengan dashboard, memeriksa apakah pesanan tertunda menahan stok, mengecek varian atau SKU, dan mencoba alur checkout untuk melihat perubahan stok. | Jeda produk yang terdampak dan periksa empat hal tersebut. Tinjau lingkup pilot jika masalah juga terlihat di produk lain. |
+
+[Balasan pembeli](../assets/evidence/screenshot/a12-tindak-lanjut-pembeli.png) · [Balasan penjual bagian 1](../assets/evidence/screenshot/a12-tindak-lanjut-penjual-1.png) · [Balasan penjual bagian 2](../assets/evidence/screenshot/a12-tindak-lanjut-penjual-2.png)
+
+Keduanya mengizinkan tanggapan dicatat untuk tugas dalam percakapan yang meminta penyamaran nama. Waktu tunggu, pemeriksaan stok, dan uji checkout adalah usulan. Kesepakatan bersama atas aturan baru dan hasil pilot masih terbuka.
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Jon adalah penjual dengan direct experience; saya fasilitator/pengusul evaluasi. Buyer dan penjual lain dipetakan sebagai stakeholder, bukan dianggap telah menyampaikan pandangan. |
+| Person & character | Jon adalah penjual yang terlibat dalam rencana pilot. Saya mengusulkan evaluasi. Cuplikan tambahan memberi perspektif pengguna atas checkout, pengiriman, dan katalog. |
 | Objective & state | Objective bersama adalah menilai TOCO sambil melindungi profit dan kepercayaan buyer. Jon bergerak dari Desire ke Action terbatas melalui persetujuan pilot. |
 | Repertoire & language | Saya menggunakan framing trade-off, options, pertanyaan klarifikasi, dan paraphrase untuk menjaga fokus pada biaya sekaligus risiko transaksi. |
 | Response & adaptation | Dissent Jon terhadap migrasi penuh mengubah usulan menjadi pilot lima produk selama tiga hari dengan pembagian tugas dan stop rule. |
@@ -104,15 +130,15 @@ AI digunakan untuk membantu menata peta dan membedakan fact, interpretation, ser
 
 **Feedback yang diterima:** Jon menolak migrasi katalog penuh sebelum risiko pembayaran dan pengiriman diuji. Ia memilih pilot lima produk selama tiga hari sebagai kompromi.
 
-**Adaptation/replay:** Saya menerima dissent Jon dan mengubah lingkup dari migrasi penuh menjadi pilot terbatas dengan pembagian tugas, stop rule, dan review. Belum ada feedback langsung dari buyer atau komunitas.
+**Adaptation/replay:** Saya menerima dissent Jon dan mengubah lingkup dari migrasi penuh menjadi pilot terbatas dengan pembagian tugas, stop rule, dan review. Konsultasi lanjutan menambah masukan tentang total checkout, status kirim, dan jeda per produk.
 
-**Next practice:** Meminta masukan langsung dari buyer dan penjual lain mengenai trust, biaya, pembayaran, pengiriman, serta batas risiko sebelum memperluas keputusan di luar toko Jon.
+**Langkah berikutnya:** Tinjau bersama apakah usulan verifikasi pembayaran dan jeda per produk bisa dimasukkan ke aturan pilot. Tetapkan siapa yang mengecek dan kapan uji dapat dilanjutkan.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Jon dan peran saya dipetakan; buyer dan komunitas belum diwakili langsung. |
+| Person & Character | 3 | Jon dan peran saya dipetakan. Dua perspektif tercatat, dengan batas atribusi pada cuplikan. |
 | Objective & State | 3 | Tujuan dan state Jon terlihat dari percakapan; state stakeholder lain tidak diasumsikan. |
 | Repertoire, Language & AI | 3 | Tiga frame dan lima opsi dirumuskan dengan batas antara opsi usulan dan opsi yang disepakati. |
 | Response & Adaptation | 4 | Dissent Jon mengubah keputusan dari migrasi penuh menjadi pilot terbatas. |

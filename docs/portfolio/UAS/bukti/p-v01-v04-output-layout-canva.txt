@@ -1,0 +1,69 @@
+P-V01 v0.4 — Kelanjutan ACT/LEARN: layout Canva
+Teks diberikan pengguna melalui chat. Tata letak tabel dan daftar dinormalkan dari hasil salin.
+
+Saya memilih template layout slide per elemen dengan gaya Academic Minimalist, menggunakan Canva sebagai rekomendasi perangkat lunak. Format ini paling cocok karena dapat langsung diimplementasikan dan tetap menjaga akurasi data.
+
+Pilihan grafik batang yang sudah Anda tetapkan tetap dipertahankan.
+
+1. Prototipe visual slide
+Prototipe visual slide 16:9 berdasarkan data asli pengguna. Belum diimplementasikan dalam Canva.
+
+2. Spesifikasi implementasi Canva
+
+Elemen | Spesifikasi
+Ukuran slide | 1920 × 1080 px (16:9)
+Gaya | Academic Minimalist
+Font | Inter
+Ukuran judul | 48–56 pt
+Ukuran teks isi | 24–28 pt
+Ukuran catatan sumber | 18–20 pt
+Jenis grafik | Grafik batang vertikal
+Rentang sumbu-Y | 0–35
+Interval sumbu-Y | 5
+Legenda | Tidak diperlukan
+
+Palet warna
+#FFFFFF — Latar belakang
+#172B4D — Teks utama
+#A7B7CD — Batang biasa
+#2455A4 — Batang tertinggi
+
+3. Data siap dimasukkan ke Canva
+Salin data berikut ke tabel pada fitur grafik Canva.
+
+Slot waktu | Jumlah kunjungan
+08.00–09.00 | 12
+09.00–10.00 | 20
+10.00–11.00 | 30
+
+4. LEARN — Pemeriksaan awal prototipe
+Komponen pemeriksaan | Hasil pemeriksaan AI
+Kesesuaian angka dengan sumber | Sesuai
+Proporsi tinggi batang 12 : 20 : 30 | Sesuai
+Sumbu dimulai dari nol | Sesuai
+Konsistensi interval sumbu | Sesuai
+Penekanan nilai tertinggi | Sesuai
+Keterangan data sintetis | Tercantum
+Batasan kesimpulan | Tercantum
+Validasi akhir manusia | Belum dilakukan
+
+Checklist validasi akhir manusia
+Progres pemeriksaan: 0 dari 6
+
+- Cocokkan ketiga angka dengan Tabel 1.
+- Pastikan tinggi batang proporsional terhadap nilai asli.
+- Pastikan sumbu-Y dimulai dari nol dengan interval 5.
+- Periksa keterbacaan slide dalam mode presentasi.
+- Pastikan sumber dan keterbatasan tetap tercantum.
+- Minta umpan balik dari teman sekelas dan lakukan revisi.
+
+5. Status akhir workflow PUDAL
+
+Tahap | Status
+PERCEIVE | Selesai
+UNDERSTAND | Selesai
+DECIDE | Bar chart dipilih pengguna
+ACT | Prototipe visual tersedia
+LEARN | Pemeriksaan awal selesai, menunggu validasi manusia
+
+Catatan transparansi: Canva, gaya Academic Minimalist, palet warna, dan tata letak merupakan keputusan desain tambahan yang saya rekomendasikan dan dapat diubah. Tidak ada perubahan terhadap data asli, satuan, maupun kesimpulan yang dipilih pengguna. Prototipe telah diperiksa secara awal oleh AI, tetapi belum memperoleh validasi akhir manusia.

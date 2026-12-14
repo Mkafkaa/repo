@@ -1,0 +1,372 @@
+## 6\. Pembaruan hasil pemeriksaan kelengkapan masukan
+
+Informasi wajib kini sudah cukup untuk melanjutkan workflow.
+
+| Informasi | Status |
+|--------|--------|
+| Konteks pengguna | Tersedia |
+| Audiens | Tersedia |
+| Tujuan visualisasi | Tersedia: membandingkan jumlah kunjungan pada tiga slot satu jam |
+| Pesan utama | Tersedia: menunjukkan slot dengan kunjungan tertinggi |
+| Data | Tersedia |
+| Satuan | Tersedia: jumlah kunjungan per slot satu jam |
+| Sumber | Tersedia: Tabel 1, “Simulasi Kunjungan Perpustakaan” |
+| Keterbatasan | Tersedia: data sintetis, hanya satu pagi, hanya tiga slot |
+
+## 7\. Ringkasan tujuan dan target audiens
+
+Visualisasi ditujukan untuk **teman sekelas S1** dalam **satu slide presentasi**. Tujuan utamanya adalah **membandingkan jumlah kunjungan perpustakaan pada tiga slot waktu** dan menyoroti bahwa **slot 10.00–11.00 memiliki jumlah kunjungan tertinggi**.
+
+---
+
+# Tahap 2 — UNDERSTAND
+
+## 8\. Tabel Visual Knowledge Specification (VKS)
+
+| Elemen paper atau dataset | Informasi atau temuan | Terjemahan visual | Bukti atau lokasi sumber | Catatan keterbatasan |
+|--------|--------|--------|--------|--------|
+| Tabel 1, Baris 1 | Slot 08.00–09.00 memiliki 12 kunjungan | Satu batang / titik bernilai 12 pada label 08.00–09.00 | Tabel 1, baris 1 | Data sintetis, bukan observasi nyata |
+| Tabel 1, Baris 2 | Slot 09.00–10.00 memiliki 20 kunjungan | Satu batang / titik bernilai 20 pada label 09.00–10.00 | Tabel 1, baris 2 | Data sintetis, bukan observasi nyata |
+| Tabel 1, Baris 3 | Slot 10.00–11.00 memiliki 30 kunjungan | Satu batang / titik bernilai 30 pada label 10.00–11.00 | Tabel 1, baris 3 | Data sintetis, bukan observasi nyata |
+| Seluruh tabel | Slot tertinggi adalah 10.00–11.00 dengan 30 kunjungan | Highlight visual pada kategori 10.00–11.00 | Perbandingan nilai 12, 20, 30 dari Tabel 1 | Kesimpulan hanya berlaku pada tiga slot dalam latihan ini |
+| Konteks data | Satuan adalah jumlah kunjungan per slot satu jam | Label sumbu / caption menyebut satuan secara eksplisit | Keterangan pengguna | “Kunjungan” bukan “pengunjung unik” |
+| Cakupan data | Data hanya mencakup satu pagi dan tiga slot waktu | Catatan kecil / footnote di slide | Keterangan pengguna | Tidak boleh digeneralisasi ke hari lain |
+
+## 9\. Pemisahan jenis informasi
+
+### Fakta yang didukung sumber
+- 08.00–09.00 = **12** kunjungan.
+- 09.00–10.00 = **20** kunjungan.
+- 10.00–11.00 = **30** kunjungan.
+- Nilai tertinggi pada data yang tersedia adalah **30** pada slot **10.00–11.00**.
+
+### Interpretasi yang masih aman
+- Jumlah kunjungan **meningkat** dari slot pertama ke slot ketiga pada data latihan ini.
+
+### Batas interpretasi
+- Kita **tidak bisa** menyimpulkan pola umum kunjungan perpustakaan secara nyata.
+- Kita **tidak bisa** menyimpulkan sebab kenaikan kunjungan.
+- Kita **tidak bisa** menyatakan ini mewakili seluruh hari atau seluruh minggu.
+
+---
+
+# Tahap 3 — DECIDE
+
+## 10\. Alternatif visualisasi
+
+### Alternatif A — Bar chart
+**Bentuk:** tiga batang vertikal, satu untuk tiap slot waktu.
+
+**Alasan**
+- Sangat cocok untuk **membandingkan besaran antar kategori**.
+- Mudah dipahami oleh teman sekelas dalam presentasi singkat.
+- Slot tertinggi dapat ditonjolkan dengan mudah.
+
+**Kelebihan**
+- Paling jelas untuk menunjukkan perbandingan 12, 20, dan 30.
+- Sesuai untuk data diskret berupa slot waktu.
+- Aman secara visual jika sumbu dimulai dari nol.
+
+**Kekurangan**
+- Kurang menekankan alur perubahan waktu dibanding line chart.
+- Untuk hanya tiga data, tampilannya bisa terasa sangat sederhana.
+
+**Risiko**
+- Jika sumbu Y tidak dimulai dari nol, perbedaan dapat terlihat berlebihan.
+
+---
+
+### Alternatif B — Line chart
+**Bentuk:** tiga titik yang dihubungkan garis mengikuti urutan slot waktu.
+
+**Alasan**
+- Cocok bila ingin menekankan **perubahan dari slot ke slot**.
+- Memberi kesan tren naik dari 12 ke 20 ke 30.
+
+**Kelebihan**
+- Menunjukkan urutan waktu dengan baik.
+- Ringkas dan cocok untuk satu slide.
+
+**Kekurangan**
+- Untuk audiens awam, line chart kadang memberi kesan kontinuitas kuat, padahal ini hanya tiga slot diskret.
+- Tujuan utamanya adalah perbandingan nilai, sehingga tidak sejelas bar chart.
+
+**Risiko**
+- Audiens dapat menafsirkan adanya tren umum, padahal data hanya mencakup satu pagi.
+
+---
+
+### Alternatif C — Tabel ringkas + highlight
+**Bentuk:** tabel sederhana dengan satu kolom slot waktu dan satu kolom jumlah kunjungan, lalu baris tertinggi diberi sorotan.
+
+**Alasan**
+- Sangat langsung dan rapi.
+- Cocok bila slide ingin sangat formal dan minim elemen visual.
+
+**Kelebihan**
+- Akurasi angka sangat tinggi.
+- Sangat mudah diverifikasi.
+
+**Kekurangan**
+- Kurang menarik secara visual.
+- Tidak seefektif grafik untuk presentasi lisan.
+
+**Risiko**
+- Audiens mungkin lebih lambat menangkap perbandingan.
+
+## 11\. Rekomendasi
+
+**Rekomendasi utama: Alternatif A — Bar chart.**
+
+**Alasannya:** tujuan Anda adalah **membandingkan jumlah kunjungan** dan **menunjukkan slot tertinggi**. Untuk tujuan itu, bar chart adalah pilihan paling kuat, paling cepat dibaca, dan paling aman dari sisi interpretasi.
+
+## 12\. Keputusan desain sementara
+
+Karena Anda meminta **rancangan visual untuk satu slide** tetapi belum memilih alternatif secara eksplisit, saya membuat **default sementara** memakai **bar chart**. Ini keputusan desain sementara dari saya, **bukan keputusan final ilmiah**, dan bisa diubah jika Anda lebih suka line chart atau tabel.
+
+---
+
+# Tahap 4 — ACT
+
+## 13\. Rancangan visual berdasarkan pilihan default sementara
+
+### A. Tujuan slide
+Menunjukkan perbandingan jumlah kunjungan pada tiga slot waktu dan menekankan bahwa slot **10.00–11.00** memiliki kunjungan tertinggi.
+
+### B. Judul slide
+**Jumlah Kunjungan Perpustakaan per Slot Waktu (Simulasi Satu Pagi)**
+
+### C. Pesan utama di slide
+**Slot 10.00–11.00 mencatat kunjungan tertinggi, yaitu 30 kunjungan.**
+
+### D. Subjudul / caption pendek
+**Data sintetis untuk latihan, mencakup tiga slot satu jam pada satu pagi.**
+
+---
+
+## 14\. Spesifikasi isi grafik
+
+### Jenis grafik
+Bar chart vertikal.
+
+### Sumbu
+- **Sumbu X:** Slot waktu
+  - 08.00–09.00
+  - 09.00–10.00
+  - 10.00–11.00
+- **Sumbu Y:** Jumlah kunjungan per slot satu jam
+
+### Nilai data
+- 08.00–09.00 = 12
+- 09.00–10.00 = 20
+- 10.00–11.00 = 30
+
+### Skala sumbu Y
+- Titik awal: **0**
+- Titik akhir yang disarankan: **35**
+- Interval yang disarankan: **5**
+
+**Alasan skala:** data maksimum adalah 30, sehingga batas atas 35 memberi ruang untuk label data tanpa membuat grafik terlalu padat.
+
+### Label data
+Tampilkan angka di atas tiap batang:
+- 12
+- 20
+- 30
+
+### Penekanan visual
+- Gunakan satu warna netral untuk dua batang pertama.
+- Gunakan warna aksen berbeda untuk batang **10.00–11.00** agar slot tertinggi langsung terlihat.
+- Tambahkan anotasi singkat: **“Tertinggi”** atau **“Puncak kunjungan”** pada batang terakhir.
+
+---
+
+## 15\. Tata letak slide yang disarankan
+
+### Opsi tata letak 1 — Sederhana dan efektif
+**Bagian atas:**
+- Judul slide
+- Subjudul kecil / konteks data
+
+**Bagian tengah:**
+- Grafik batang sebagai fokus utama
+
+**Bagian kanan atau bawah:**
+- Kotak insight singkat:
+  - Slot tertinggi: **10.00–11.00**
+  - Jumlah kunjungan tertinggi: **30**
+  - Selisih dari slot pertama: **18**
+  - Selisih dari slot kedua: **10**
+
+**Bagian paling bawah:**
+- Sumber: **Tabel 1, “Simulasi Kunjungan Perpustakaan”**
+- Catatan: **Data sintetis untuk latihan; kesimpulan hanya berlaku pada tiga slot ini.**
+
+### Opsi tata letak 2 — Fokus penuh pada grafik
+- Judul di atas
+- Grafik besar di tengah
+- Caption dan sumber kecil di bawah
+- Insight utama ditulis sebagai satu kalimat besar tepat di atas atau di bawah grafik
+
+Untuk presentasi kelas, saya lebih menyarankan **Opsi 1** karena membantu audiens menangkap pesan dengan cepat.
+
+---
+
+## 16\. Contoh naskah isi slide
+
+### Judul
+**Jumlah Kunjungan Perpustakaan per Slot Waktu**
+
+### Subjudul
+**Simulasi satu pagi, data sintetis untuk latihan**
+
+### Insight utama
+**Kunjungan tertinggi terjadi pada slot 10.00–11.00, yaitu 30 kunjungan.**
+
+### Sumber / catatan kaki
+**Sumber:** Tabel 1, “Simulasi Kunjungan Perpustakaan”.  
+**Catatan:** Data sintetis untuk latihan, satuan = jumlah kunjungan per slot satu jam, hanya mencakup tiga slot pada satu pagi.
+
+---
+
+## 17\. Panduan implementasi visual
+
+Karena perangkat lunak belum ditentukan, panduan ini dibuat **tool-agnostic** dan bisa dipakai di PowerPoint, Google Slides, maupun Canva.
+
+### Langkah implementasi
+1. Buat slide kosong dengan rasio presentasi standar.
+2. Tambahkan judul di bagian atas.
+3. Masukkan chart tipe **bar / column chart**.
+4. Input data berikut:
+   - 08.00–09.00 → 12
+   - 09.00–10.00 → 20
+   - 10.00–11.00 → 30
+5. Atur sumbu Y mulai dari **0** sampai **35**.
+6. Tambahkan data labels di atas batang.
+7. Ubah warna batang terakhir agar berbeda dari dua batang lain.
+8. Tambahkan teks anotasi **“Tertinggi”** pada batang 10.00–11.00.
+9. Tambahkan caption sumber dan catatan keterbatasan di bawah slide.
+
+### Rekomendasi gaya visual
+Karena gaya belum dipilih, saya sarankan gaya **minimalis akademik**:
+- Latar belakang terang
+- Maksimal 2–3 warna
+- Font sederhana dan mudah dibaca
+- Tidak banyak dekorasi
+- Fokus pada keterbacaan angka
+
+---
+
+## 18\. Tabel data siap pakai
+
+| Slot waktu | Jumlah kunjungan |
+|--------|--------|
+| 08.00–09.00 | 12 |
+| 09.00–10.00 | 20 |
+| 10.00–11.00 | 30 |
+
+---
+
+# Tahap 5 — LEARN
+
+## 19\. Potensi kesalahan dan keterbatasan
+
+### Potensi kesalahan
+- Menulis “pengunjung” padahal data yang tersedia adalah **kunjungan**.
+- Menyimpulkan pola umum perpustakaan hanya dari tiga slot sintetis.
+- Memulai sumbu Y bukan dari nol pada bar chart.
+- Menghilangkan keterangan bahwa data ini **sintetis**.
+- Menyatakan 10.00–11.00 “selalu” tertinggi, padahal hanya tertinggi pada tabel latihan ini.
+
+### Keterbatasan
+- Data bersifat **sintetis**, bukan observasi nyata.
+- Data hanya mencakup **satu pagi**.
+- Data hanya mencakup **tiga slot satu jam**.
+- Tidak ada informasi penyebab naiknya kunjungan.
+- Tidak ada ukuran ketidakpastian karena ini bukan data hasil pengukuran berulang.
+
+---
+
+## 20\. Tabel verifikasi angka dan klaim
+
+| Angka, klaim, atau hubungan dalam visual | Lokasi sumber | Potensi ketidaksesuaian | Tindakan pemeriksaan manusia |
+|--------|--------|--------|--------|
+| 08.00–09.00 = 12 | Tabel 1, baris 1 | Bisa salah ketik menjadi angka lain | Cek ulang input grafik dengan tabel sumber |
+| 09.00–10.00 = 20 | Tabel 1, baris 2 | Bisa tertukar dengan slot lain | Cocokkan label slot dan nilai |
+| 10.00–11.00 = 30 | Tabel 1, baris 3 | Bisa salah posisi atau salah label | Pastikan batang tertinggi memang untuk slot 10.00–11.00 |
+| Slot 10.00–11.00 tertinggi | Perbandingan semua baris Tabel 1 | Klaim bisa berlebihan jika ditulis tanpa konteks | Tulis bahwa kesimpulan hanya berlaku pada data latihan ini |
+| Satuan: jumlah kunjungan per slot satu jam | Keterangan pengguna | Bisa tertulis “jumlah pengunjung” | Periksa caption, sumbu, dan narasi slide |
+| Data sintetis untuk satu pagi | Keterangan pengguna | Dapat terhapus pada versi akhir slide | Pastikan catatan keterbatasan tetap muncul |
+| Skala Y 0–35 | Keputusan desain | Bisa diubah menjadi skala menyesatkan | Pastikan sumbu tetap dimulai dari nol |
+
+---
+
+## 21\. Audit dua arah
+
+### A. Dari visual ke sumber
+Periksa setiap angka pada grafik:
+- batang 08.00–09.00 = 12
+- batang 09.00–10.00 = 20
+- batang 10.00–11.00 = 30
+
+Periksa bahwa:
+- label sumbu benar,
+- satuan benar,
+- slot tertinggi memang 10.00–11.00,
+- catatan “data sintetis” tetap ada.
+
+### B. Dari sumber ke visual
+Periksa apakah semua konteks penting dari sumber sudah terbawa:
+- data hanya tiga slot,
+- hanya satu pagi,
+- data sintetis,
+- satuan adalah jumlah kunjungan per slot satu jam,
+- kesimpulan tidak digeneralisasi.
+
+---
+
+## 22\. Checklist pemeriksaan manusia
+
+Gunakan checklist ini sebelum slide dianggap final:
+
+### Konten data
+- [ ] Semua angka pada grafik sama dengan tabel sumber.
+- [ ] Label slot waktu sudah benar dan urut.
+- [ ] Satuan tertulis jelas: jumlah kunjungan per slot satu jam.
+- [ ] Istilah “kunjungan” tidak tertukar dengan “pengunjung”.
+
+### Desain visual
+- [ ] Jenis grafik sesuai tujuan perbandingan.
+- [ ] Sumbu Y dimulai dari nol.
+- [ ] Interval sumbu mudah dibaca.
+- [ ] Label angka terlihat jelas.
+- [ ] Batang tertinggi diberi penekanan visual yang wajar.
+
+### Kejujuran ilmiah
+- [ ] Catatan bahwa data bersifat sintetis tetap ditampilkan.
+- [ ] Tidak ada klaim sebab-akibat.
+- [ ] Tidak ada generalisasi di luar tiga slot satu pagi.
+- [ ] Sumber tabel dicantumkan.
+
+### Keterbacaan presentasi
+- [ ] Judul singkat dan informatif.
+- [ ] Pesan utama mudah ditangkap dalam kurang dari 5 detik.
+- [ ] Ukuran font terbaca dari jauh.
+- [ ] Slide tidak terlalu penuh.
+
+---
+
+## 23\. Ringkasan akhir
+
+Dengan data yang Anda berikan, visualisasi yang paling disarankan adalah **bar chart** untuk satu slide presentasi. Visual ini paling efektif untuk menunjukkan perbandingan tiga slot waktu dan menegaskan bahwa **slot 10.00–11.00 memiliki jumlah kunjungan tertinggi, yaitu 30**.
+
+### Disclosure / hal yang perlu Anda verifikasi
+- Saya **memilih bar chart sebagai default sementara** karena Anda belum memilih jenis visualisasi secara eksplisit.
+- Saya **merekomendasikan gaya minimalis akademik** karena perangkat lunak dan gaya visual belum Anda tentukan.
+- Skala sumbu Y **0–35 dengan interval 5** adalah **keputusan desain rekomendatif**, bukan sesuatu yang berasal langsung dari sumber, jadi masih boleh disesuaikan selama tidak menyesatkan.
+- Saya **tidak membuat klaim di luar data** dan mempertahankan batasan bahwa ini adalah **data sintetis untuk latihan** yang hanya berlaku pada tiga slot satu pagi.
+
+Kalau mau, bro, next saya bisa bantu bikin salah satu dari 3 hal ini:
+1. **versi isi slide final yang siap copas ke PowerPoint/Canva**,  
+2. **versi narasi presentasi 30–60 detik untuk menjelaskan slide**, atau  
+3. **versi desain Canva/PowerPoint yang lebih rinci per elemen**.

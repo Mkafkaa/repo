@@ -1,0 +1,63 @@
+UAS KIPP — Catatan persiapan showcase P-V01
+Judul: AI Mengusulkan, Manusia Memverifikasi
+Penyaji: Muhammad Kafka Ghaisan Yusuf (18225107), Tim 09
+Artefak: Scientific Visual Designer P-V01 v0.4
+Audiens yang dituju: Mahasiswa S1 dan reviewer lintas tim
+Durasi yang direncanakan: 5 menit untuk presentasi
+
+Bahan yang siap ditampilkan
+- Paper TAIDA dan slide presentasi lima menit, tertaut di halaman showcase.
+- Prompt v0.4, respons awal, respons untuk permintaan ambigu, dan respons ACT/LEARN dari retest.
+- PNG ekspor Canva dan catatan pemeriksaan teknis.
+
+Alur demo
+00.00–00.40 — Buka dengan pertanyaan “Apa satuan angka 0,47?” Jelaskan bahwa
+abstrak Freeman dkk. (2014) melaporkan 0,47 simpangan baku pada hasil ujian
+dan inventori konsep dari 158 studi. Contoh ini menunjukkan dampak salah
+menuliskan satuan. Angka dari paper ini terpisah dari data simulasi demo.
+
+00.40–01.20 — Jelaskan kebutuhan R05. Responden memerlukan bantuan untuk
+meringkas data, memilih grafik, menata pesan, dan memeriksa angka dari AI.
+
+01.20–02.50 — Peragakan PUDAL dengan Tabel 1 kunjungan perpustakaan. Di
+PERCEIVE, cek kelengkapan masukan. Di UNDERSTAND, tunjukkan letak angka dan
+satuan pada VKS. Di DECIDE, bandingkan grafik batang dan garis. Perlihatkan
+bukti bahwa AI tetap berhenti saat diminta memilihkan dan meminta pengguna
+menyetujui grafik sebelum lanjut.
+
+02.50–04.15 — Tampilkan hasil ACT berupa ekspor Canva. Tunjukkan tiga batang
+12, 20, dan 30 kunjungan per slot satu jam, sumbu Y 0–35 berinterval 5,
+serta keterangan data sintetis. Pada LEARN, cocokkan angka visual dengan
+tabel, lalu periksa apakah batas simulasi tetap terbaca. AI membantu memberi
+opsi, penyaji memeriksa sumber dan memilih visual, dan pembaca memberi
+umpan balik dari cara mereka memahami slide.
+
+04.15–05.00 — Laporkan bahwa v0.2 memenuhi 30 dari 35 kriteria pada empat
+skenario uji dan v0.4 lulus satu uji permintaan ambigu. Ajak audiens membuat
+satu rancangan dan satu baris verifikasi dalam 30 menit, lalu meminta satu
+teman membandingkan klaim, angka, dan satuannya dengan sumber.
+
+Pertanyaan dan saran yang diminta dari reviewer
+- Pertanyaan substantif: Minta reviewer menunjuk satu angka atau klaim
+  pada demo dan menanyakan bagaimana angka atau klaim itu dapat ditelusuri.
+- Saran perbaikan: Minta reviewer menyebutkan satu bagian slide atau
+  penjelasan yang masih sulit dipahami dan menyarankan satu perubahan.
+
+Catatan pelaksanaan
+Tanggal, media, dan audiens aktual: belum tercatat.
+Pertanyaan aktual reviewer atau audiens: belum tercatat.
+Jawaban penyaji, saran yang diterima, dan keputusan tindak lanjut: belum tercatat.
+Bukti sesi, misalnya catatan, tangkapan layar, atau tautan rekaman: belum tersedia.
+
+Validasi pembaca atas slide Canva
+Minta pembaca melihat PNG dalam ukuran presentasi dan menyebutkan tiga nilai,
+slot tertinggi, satuan, serta skala sumbu Y. Setelah itu minta ia mencocokkan
+angka dengan Tabel 1, memeriksa proporsi batang, dan menilai keterbacaan
+label sumber serta batas data sintetis. Simpan jawaban asli, tanggal validasi,
+saran bila ada, dan izin mencatatnya secara anonim.
+Status: pemeriksaan teknis dan cuplikan cek pembaca terpandu sudah tercatat.
+Balasan awal memuat saran memperbesar tulisan sumber untuk proyektor.
+Redaksinya sama dengan contoh simulasi. Pada balasan lanjutan, pembaca
+mengonfirmasi sudah membaca slide. Catatan dari pembaca tentang bagian
+yang diperiksa dan hasilnya masih diperlukan. Bukti pelaksanaan showcase
+dicatat terpisah dari percakapan ini.

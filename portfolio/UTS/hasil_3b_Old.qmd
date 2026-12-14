@@ -1,9 +1,8 @@
 ---
-title: "Laporan UTS KIPP - Sesi 3b"
+title: "Arsip Template UTS KIPP - Sesi 3b"
 subtitle: "Menawarkan solusi TI dan AI - target kedua"
-author: "[Nama mahasiswa]"
 lang: id
-status: "Belum dimulai"
+status: "Arsip"
 format:
   html:
     toc: true
@@ -11,8 +10,8 @@ execute:
   eval: false
 ---
 
-::: {.callout-tip title="Template belum terisi"}
-Isi dari sesi Anda sendiri. [Lihat contoh sesi 3b](../../examples/UTS/hasil_3b.qmd) dan [kembali ke portfolio Minggu 8](../week-08.qmd). Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai `PENUGASAN.md` pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.
+::: {.callout-note title="Arsip template Sesi 3b"}
+Laporan yang dipakai pada portfolio ada di [Sesi 3b](hasil_3b.qmd) dan tertaut dari [indeks UTS](../week-08.qmd).
 :::
 
 # A) Identitas

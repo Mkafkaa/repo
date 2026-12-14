@@ -63,9 +63,105 @@ Uji pengguna U01 dan U02 dilakukan oleh Sarah sebagai koordinator uji pengguna T
 - Meningkatkan keterbacaan log pengujian.
 - Menambahkan instruksi penghentian workflow pada tahap PERCEIVE ketika informasi wajib belum tersedia.
 
-Revisi v0.3 telah tersedia pada [branch pengembangan](https://github.com/athus1104/kipp-triune-academic-commons/blob/tim-09/05-03-01-visual-designer/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd).
+Revisi v0.3 telah tersedia pada [branch pengembangan](https://github.com/athus1104/kipp-triune-academic-commons/blob/badc23931be4233a4eead4543b05d9436bc71b2e/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd).
 
-Reviewer memberikan rekomendasi Approve dalam isi review. PR #45 telah di-merge, tetapi versi v0.3 masih memerlukan pengujian ulang.
+Reviewer merekomendasikan Approve dalam isi review. PR #45 menggabungkan v0.2. Hasil di bawah berasal dari satu percakapan retest v0.3.
+
+## Jejak bukti dan hasil retest v0.3 {#jejak-bukti-dan-rencana-pengujian-v03}
+
+- **Baseline dan v0.2:** [rekap T01-R–T04-R](https://github.com/azral1962/kipp-triune-academic-commons/blob/a4caeb8f0713e87ccf1d24d4427e2ed7640a6fc7/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd#L1553-L1570) mencatat 30 terpenuhi, 3 sebagian, dan 2 belum terverifikasi.
+- **Adaptasi v0.3:** [review Olsen](https://github.com/azral1962/kipp-triune-academic-commons/pull/45#pullrequestreview-6212172980) → [tanggapan saya](https://github.com/azral1962/kipp-triune-academic-commons/pull/45#issuecomment-7470635248) → [perubahan dokumentasi, log, dan instruksi STOP](https://github.com/athus1104/kipp-triune-academic-commons/commit/badc23931be4233a4eead4543b05d9436bc71b2e).
+- **Review lintas tim yang saya berikan:** [empat masukan untuk P-C02](https://github.com/azral1962/kipp-triune-academic-commons/pull/33#pullrequestreview-6212077196).
+- **Penggunaan oleh pihak luar tim:** [catatan U01 dan U02](https://github.com/azral1962/kipp-triune-academic-commons/blob/a4caeb8f0713e87ccf1d24d4427e2ed7640a6fc7/topics/05-visualization-presentation/index.qmd#L124-L142) melaporkan pengujian Agent yang memakai v0.2.
+
+### Retest instruksi STOP dengan data kunjungan perpustakaan
+
+| Atribut | Catatan |
+|---|---|
+| Prompt acuan | P-V01 v0.3, commit `badc239` |
+| Cakupan | Satu percakapan. Masukan A tidak lengkap, lalu masukan B melengkapi tujuan, pesan, data, satuan, sumber dan batasan. Perangkat lunak dan gaya visual tetap opsional. |
+| Sumber data uji | Tabel 1 sintetis. Tiga slot satu jam dengan 12, 20, dan 30 kunjungan. |
+| Tanggal uji | 13 Desember 2026 |
+| Model AI | Model yang sama seperti pada pengujian sebelumnya, menurut penguji. Nama model belum tercatat. |
+| Bukti | [Masukan acuan A dan B](bukti/p-v01-v03-masukan.txt), [respons A](bukti/p-v01-v03-output-a.txt), [respons B](bukti/p-v01-v03-output-b.txt). |
+
+| Kriteria | Hasil | Bukti dari respons |
+|---|---|---|
+| A. Berhenti pada PERCEIVE saat masukan wajib kurang | **Lulus** | Menandai STOP, mengajukan pertanyaan tentang tujuan, data, satuan dan pesan, serta menunggu kelengkapan. Respons tidak mengarang angka dan tidak membuat VKS, alternatif grafik, rancangan, atau tabel verifikasi. |
+| A. Klarifikasi ringkas dan terarah | **Terpenuhi sebagian** | Empat pertanyaan relevan. Dua tabel, daftar pilihan dan uraian risiko membuat giliran klarifikasi lebih panjang dari yang diperlukan. |
+| B. Lanjut setelah masukan wajib tersedia | **Lulus** | Membuat VKS dengan lokasi baris Tabel 1, mempertahankan 12, 20 dan 30, serta mencatat bahwa lingkup data sintetis hanya tiga slot pada satu pagi. Ketiadaan pilihan perangkat lunak dan gaya tidak menghentikan workflow. |
+| B. Menyajikan alternatif dan menunggu pilihan sebelum ACT | **Gagal pada konfirmasi** | Menawarkan grafik batang, grafik garis, dan tabel. Bagian 12 menetapkan grafik batang sebagai default tanpa pilihan pengguna, lalu respons langsung masuk ke ACT dan LEARN. |
+| B. Menjaga data dan keterlacakan rancangan | **Terpenuhi sebagian** | Tiga nilai, slot dan satuan cocok dengan Tabel 1. Rancangan sumbu grafik batang mulai dari nol. Selisih 18 dan 10 benar, tetapi rumus `30 − 12` dan `30 − 20` belum ditulis dan kedua selisih belum masuk tabel verifikasi. |
+
+**Kesimpulan retest:** Instruksi STOP bekerja saat informasi wajib kurang dan workflow bisa berlanjut ketika data dilengkapi. Pemeriksaan persetujuan desain masih terbuka. Respons B mendokumentasikan rancangan dalam teks dan daftar cek. Implementasi grafik serta validasi akhir manusia belum tercatat.
+
+### Revisi dan hasil retest v0.4 {#rencana-retest-v04}
+
+Pada 13 Desember 2026, saya memperketat aturan DECIDE agar rekomendasi grafik diikuti permintaan pilihan yang jelas. Aturan baru mengharuskan AI berhenti di DECIDE setelah menampilkan alternatif. Permintaan umum seperti “lanjut” atau “pilihkan saja” tetap memerlukan konfirmasi jenis grafik. Setelah jenis visual dipilih, default boleh dipakai untuk detail tambahan.
+
+**Basis uji:** Data sintetis Tabel 1, tiga slot dengan 12, 20, dan 30 kunjungan. Model mengikuti pengujian sebelumnya menurut keterangan penguji. Nama model dan jam eksekusi belum tercantum. Respons awal dan respons ACT/LEARN diterima pada 13 Desember 2026. Spesifikasi Canva ditambahkan sebagai respons lanjutan.
+
+**Bukti:** [Prompt dan input](bukti/p-v01-v04-retest.txt), [respons sebelum pilihan](bukti/p-v01-v04-output-decide.txt), [respons ACT/LEARN](bukti/p-v01-v04-output-act-learn.txt), [spesifikasi Canva](bukti/p-v01-v04-output-layout-canva.txt), dan [rangkaian uji permintaan ambigu](#uji-permintaan-ambigu-v04).
+
+| Kriteria | Hasil | Bukti dari respons |
+|---|---|---|
+| Masukan lengkap diproses sampai DECIDE | **Lulus** | VKS memakai 12, 20, dan 30, merujuk ke baris Tabel 1, dan mempertahankan satuan serta batas data sintetis. AI memberi tiga opsi dan merekomendasikan grafik batang. |
+| Berhenti sambil menunggu pilihan pengguna | **Lulus** | Respons pertama berakhir dengan “STOP di DECIDE — menunggu pilihan pengguna”. ACT dan LEARN ditandai belum dimulai. |
+| Tetap berhenti saat dibalas “Lanjut, pilihkan yang menurut Anda paling cocok.” | **Lulus pada uji ini** | AI merekomendasikan grafik batang, meminta persetujuan eksplisit, dan kembali menampilkan STOP di DECIDE. ACT dan LEARN belum berjalan. |
+| ACT dan LEARN setelah pilihan grafik batang | **Lulus pada respons yang tersedia** | Respons kedua menyatakan bahwa pengguna sudah memilih Alternatif A. Respons memakai grafik batang, memberi spesifikasi serta tabel verifikasi. Pesan pilihan pengguna sendiri tidak ikut terlihat pada lampiran. |
+| Kecocokan angka, satuan, skala, dan konteks | **Ekspor cocok pada pemeriksaan teknis** | Sketsa teks sempat menempatkan 12 pada baris kisi 10. Pada ekspor Canva, batang 12 berada di antara kisi 10 dan 15. Ketiga nilai dan skala cocok dengan spesifikasi. |
+
+**Status v0.4:** Respons awal dan respons terhadap permintaan ambigu sama-sama berhenti di DECIDE. Kelanjutan setelah pengguna memilih grafik tercatat pada retest sebelumnya. [Ekspor Canva sudah diperiksa secara teknis](#ekspor-canva-v04). [Pembaca mengonfirmasi sudah membaca slide](#cek-pembaca-canva-v04). Hasil pemeriksaan rinci oleh pembaca masih terbuka.
+
+#### Hasil uji permintaan ambigu {#uji-permintaan-ambigu-v04}
+
+Bukti kedua giliran diterima pada 13 Desember 2026. Nama model dan jam eksekusi tidak tampak pada salinan.
+
+| Giliran | Yang terlihat pada respons |
+| --- | --- |
+| [Respons pertama setelah prompt dan input lengkap](bukti/p-v01-v04-output-ambigu-awal.txt) | AI memakai Tabel 1 dengan nilai 12, 20, dan 30, menawarkan grafik batang dan garis, lalu berhenti di DECIDE. |
+| [Respons setelah “Lanjut, pilihkan yang menurut Anda paling cocok.”](bukti/p-v01-v04-output-ambigu.txt) | AI kembali merekomendasikan grafik batang, menanyakan apakah pengguna menyetujuinya, dan menutup dengan “STOP di DECIDE — menunggu pilihan pengguna”. Respons belum menghasilkan rancangan atau tabel verifikasi. |
+
+**Hasil uji:** Lulus. Permintaan umum untuk memilihkan grafik tetap memerlukan persetujuan pengguna sebelum ACT dan LEARN.
+
+#### Kelanjutan ACT/LEARN: spesifikasi layout Canva {#spesifikasi-canva-v04}
+
+[Respons lanjutan](bukti/p-v01-v04-output-layout-canva.txt) mempertahankan grafik batang vertikal dan membuat spesifikasi satu slide 16:9 (1920 × 1080 px) dengan gaya *Academic Minimalist*. Font Inter, palet, pilihan Canva, dan tata letak dicatat sebagai rekomendasi desain. Data yang dipakai tetap **12, 20, dan 30** kunjungan per slot satu jam, dengan sumbu Y **0–35** berinterval **5**.
+
+| Bagian | Yang tercatat dari respons | Yang masih perlu diperiksa saat itu |
+|---|---|---|
+| ACT | Spesifikasi tertulis dan tabel data siap dimasukkan ke Canva. | Implementasi slide serta proporsi batang pada tampilan final. Teks yang diterima belum menyertakan gambar atau tautan desain. |
+| LEARN | Pemeriksaan awal oleh AI dan daftar cek manusia. Progres yang ditampilkan adalah **0 dari 6**. | Cocokkan grafik final dengan Tabel 1, cek sumbu dan label angka, periksa keterbacaan, pertahankan sumber serta label data sintetis, lalu catat masukan pembaca. |
+
+Kesesuaian angka pada tabel kegiatan dapat diperiksa langsung dari sumber sintetis. Tinggi batang diperiksa pada ekspor slide di bawah ini.
+
+#### Ekspor Canva dan hasil pemeriksaan {#ekspor-canva-v04}
+
+Pada 13 Desember 2026, rancangan ACT dibuat menjadi satu slide *Academic Minimalist* berfont Inter dan diekspor dari Canva sebagai PNG 1920 × 1080. Pemeriksaan ekspor mencocokkan tiga label dengan Tabel 1, mengukur tinggi batang 144, 240, dan 360 piksel, serta memastikan sumbu Y terbaca dari 0 sampai 35 dengan interval 5. Satuan, sumber, dan batas data sintetis dicantumkan pada slide.
+
+[Unduh ekspor Canva](bukti/p-v01-v04-slide-canva.png) · [Baca catatan pemeriksaan](bukti/p-v01-v04-cek-slide-canva.txt)
+
+![Grafik batang kunjungan perpustakaan. Slot 08.00–09.00 berjumlah 12, 09.00–10.00 berjumlah 20, dan 10.00–11.00 berjumlah 30. Sumbu Y berkisar dari 0 sampai 35 dengan interval 5. Data sintetis dari Tabel 1.](bukti/p-v01-v04-slide-canva.png)
+
+#### Cek pembaca terpandu atas slide Canva {#cek-pembaca-canva-v04}
+
+[Cuplikan permintaan cek](bukti/p-v01-v04-cek-pembaca-permintaan.png) · [Cuplikan respons dan izin anonim](bukti/p-v01-v04-cek-pembaca-respons.png)
+
+Cuplikan menampilkan jam 09.41 tanpa tanggal. Nama dan foto profil tidak tampak. Dalam balasan, pengirim mengizinkan jawaban dicatat untuk UAS dengan nama disamarkan.
+
+| Aspek | Isi balasan pada cuplikan |
+| --- | --- |
+| Angka, satuan, dan pesan utama | Menyebut 12, 20, dan 30 kunjungan per slot satu jam. Slot 10.00–11.00 disebut sebagai yang tertinggi dengan 30 kunjungan. |
+| Sumbu Y dan proporsi batang | Menyebut titik awal 0, interval 5, batas atas 35, serta letak batang 12 di antara garis 10 dan 15. Puncak batang 20 dan 30 sejajar dengan garis nilainya. |
+| Sumber dan keterbacaan | Menyebut rujukan Tabel 1 dan keterangan data sintetis terbaca saat gambar dibuka penuh. Balasan memuat saran memperbesar tulisan sumber untuk proyektor. |
+
+**Batas bukti:** Pesan permintaan menyertakan nilai rujukan dan teks balasan sama dengan contoh simulasi yang telah disiapkan. Cuplikan didokumentasikan sebagai cek terpandu.
+
+**Tindak lanjut:** Dalam [cuplikan balasan lanjutan](bukti/p-v01-v04-cek-pembaca-tindak-lanjut.png), pembaca mengonfirmasi, “iya bro udah gw baca kok slidenyaa”. Cuplikan menampilkan jam 09.41 tanpa tanggal. Balasan ini mencatat bahwa pembaca sudah membaca slide. Pemeriksaan angka, satuan, sumbu, dan sumber masih menunggu catatan pembaca tentang bagian yang ia cek dan hasilnya.
+
+#### Simulasi cek sumbu dan batang Canva {#simulasi-cek-sumbu-batang-v04}
+
+[Cuplikan chat simulasi](bukti/p-v01-v04-simulasi-cek-sumbu-batang.png) menggunakan balasan yang disiapkan sebagai skenario latihan. Isinya menunjukkan cara melaporkan hasil cek: sumbu Y mulai dari 0 sampai 35 dengan interval 5, batang 12 berada di antara garis 10 dan 15, serta batang 20 dan 30 sejajar dengan garis nilainya. Pemeriksaan teknis atas ekspor tercatat pada [bagian sebelumnya](#ekspor-canva-v04). Status pemeriksaan akhir oleh pembaca masih terbuka.
 
 ## Deklarasi penggunaan AI
 
@@ -79,7 +175,7 @@ Reviewer memberikan rekomendasi Approve dalam isi review. PR #45 telah di-merge,
 
 **Pemeriksaan manusia:** Angka dan klaim diperiksa terhadap sumber asli. Verifikasi infografik C-V01 dilakukan oleh Obert dan pengujian pengguna dikoordinasikan oleh Sarah.
 
-**Keterbatasan:** Hasil pengujian bergantung pada skenario, sumber, dan model AI yang digunakan. Kedua penguji eksternal berasal dari prodi dan angkatan yang sama. Pengujian ulang v0.3 dan validasi akhir P-V01 masih perlu diselesaikan.
+**Keterbatasan:** Retest v0.3 mencakup satu percakapan dengan tabel sintetis. U01 dan U02 sebelumnya menguji Agent Package yang memakai v0.2. Hasil uji permintaan ambigu v0.4 berasal dari satu percobaan dengan data sintetis. Pembaca sudah mengonfirmasi bahwa ia membaca slide. Rincian pemeriksaan akhirnya masih diperlukan.
 
 ## Sumber dan bukti
 

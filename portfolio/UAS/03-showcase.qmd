@@ -18,10 +18,12 @@ Pengembangan Scientific Visual Designer untuk Visualisasi Ilmiah yang Akurat mel
 - [Issue pengembangan P-V01](https://github.com/azral1962/kipp-triune-academic-commons/issues/49)
 - [Visualization Agent](https://github.com/azral1962/kipp-triune-academic-commons/pull/11)
 - [Learning Path Tema 05](https://github.com/azral1962/kipp-triune-academic-commons/pull/55)
-- [Paper TAIDA — AI Mengusulkan, Manusia Memverifikasi](bukti/paper-taida-kafka.pdf)
-- [Slide Deck TAIDA — Presentasi 5 Menit](bukti/slide-taida-kafka.pdf)
+- [Paper TAIDA — AI Mengusulkan, Manusia Memverifikasi](paper-taida-kafka.pdf)
+- [Slide Deck TAIDA — Presentasi 5 Menit](slide-taida-5-menit-kafka.pdf)
+- [Slide demonstrasi Canva dan catatan pengecekan](02-review-dan-uji.qmd#ekspor-canva-v04)
+- [Catatan persiapan showcase dan poin verifikasi pembaca](bukti/p-v01-v04-catatan-showcase.txt)
 
-Paper TAIDA dan slide deck akan ditautkan setelah file PDF tersedia dalam folder bukti portfolio.
+[Jejak review, uji pengguna, dan retest P-V01](02-review-dan-uji.qmd#jejak-bukti-dan-rencana-pengujian-v03).
 
 ## Tiga permasalahan utama
 
@@ -42,14 +44,14 @@ Diperlukan prompt terbuka yang membantu mahasiswa merancang visualisasi ilmiah s
 | Komponen | Pesan showcase |
 | --- | --- |
 | Target | Membantu mahasiswa menghasilkan visualisasi ilmiah yang akurat dan dapat ditelusuri |
-| Audience | Mahasiswa S1 yang menggunakan AI untuk membuat grafik, infografik, dan presentasi |
-| Intent | Mendorong penggunaan AI sebagai pendamping, bukan penentu kebenaran ilmiah |
-| Design | Scientific Visual Designer dengan workflow PUDAL, VKS, dan audit dua arah |
-| Action | Mencoba P-V01 menggunakan paper ilmiah dan memverifikasi hasil terhadap sumber asli |
+| Attention | Tanyakan apa satuan angka **0,47**. Di abstrak Freeman dkk. (2014), 0,47 adalah besaran selisih terstandar dalam simpangan baku dari 158 studi hasil ujian dan inventori konsep. Label “0,47%” akan mengubah maknanya. [Artikel Freeman dkk.](https://doi.org/10.1073/pnas.1319030111) |
+| Interest | Peragakan cara VKS menautkan temuan ke sumber dan cara PUDAL membandingkan alternatif visual. |
+| Desire | Tunjukkan audit dua arah dan hasil v0.2 yang terukur, termasuk kriteria yang belum terverifikasi. |
+| Action | Dalam 30 menit, buat satu rancangan visual dan satu baris verifikasi berisi klaim, angka, satuan, lokasi sumber, dan status. Minta satu teman mencocokkan keduanya dengan paper. Tahan publikasi bila masih ada selisih, lalu catat temuannya melalui [Issue #49](https://github.com/azral1962/kipp-triune-academic-commons/issues/49). |
 
 ## Demonstrasi artefak
 
-Demonstrasi dirancang menggunakan paper Freeman dkk. (2014), Active learning increases student performance in science, engineering, and mathematics.
+Contoh pembuka memakai temuan Freeman dkk. (2014), *Active learning increases student performance in science, engineering, and mathematics*. Untuk memperagakan hasil alur PUDAL, gunakan [slide Canva retest v0.4](02-review-dan-uji.qmd#ekspor-canva-v04) yang memakai data sintetis kunjungan perpustakaan.
 
 Tahapan penggunaan:
 
@@ -81,9 +83,11 @@ Tahapan penggunaan:
 
 Masukan peer review Olsen mencakup konsistensi dokumentasi, keterbacaan artefak, dan ketegasan instruksi PERCEIVE.
 
-Tindak lanjut telah disusun melalui v0.3. Pengujian ulang versi tersebut masih diperlukan.
+Perubahan v0.3 memperjelas catatan model dan menambahkan instruksi berhenti ketika masukan wajib kurang. Pada [retest v0.3](02-review-dan-uji.qmd#jejak-bukti-dan-rencana-pengujian-v03), AI berhenti saat data kurang tetapi masuk ke ACT sebelum pengguna mengonfirmasi grafik. Pada v0.4, AI [tetap berhenti di DECIDE saat diminta memilihkan grafik](02-review-dan-uji.qmd#uji-permintaan-ambigu-v04). Retest sebelumnya memperlihatkan ACT/LEARN setelah pengguna memilih grafik batang, dan ekspor Canva sudah diperiksa terhadap data latihan. Verifikasi manusia dan catatan tanya jawab showcase masih terbuka.
 
-Pertanyaan dan masukan dari sesi showcase belum dicatat dan akan ditambahkan setelah kegiatan berlangsung.
+## Catatan pelaksanaan showcase {#catatan-pelaksanaan-showcase}
+
+[Catatan persiapan](bukti/p-v01-v04-catatan-showcase.txt) memuat urutan demo lima menit, hasil retest, dan poin pemeriksaan slide Canva. [Cuplikan cek pembaca terpandu](02-review-dan-uji.qmd#cek-pembaca-canva-v04) memuat saran memperbesar tulisan sumber untuk proyektor. Panduan showcase meminta satu pertanyaan substantif dan satu saran dari reviewer lintas tim. Tanggal dan media sesi, audiens yang hadir, pertanyaan, jawaban penyaji, serta tindak lanjut masih menunggu catatan pelaksanaan. [Panduan showcase](../../lk/lk-UAS/index.qmd)
 
 ## Keterbatasan
 

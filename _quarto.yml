@@ -4,6 +4,8 @@ project:
   resources:
     - "assets/**"
     - "portfolio/UAS/bukti/**"
+    - "portfolio/UAS/paper-taida-kafka.pdf"
+    - "portfolio/UAS/slide-taida-5-menit-kafka.pdf"
     - "lk/lk-UTS/peserta/**/*.zip"
     - "assessment/llm-assessment-prompts.md"
     - "slides-pdf/*.pdf"

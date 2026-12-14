@@ -16,9 +16,7 @@ toc: false
 
 ## Pernyataan portfolio
 
-Tuliskan tujuan belajar pribadi Anda untuk semester ini.
-
-> Ganti teks ini dengan pernyataan singkat tentang kompetensi komunikasi yang ingin Anda bangun dan alasan mengapa kompetensi tersebut penting.
+Saya ingin lebih cepat mengenali asumsi saya ketika mendengar respons orang lain. Dalam percakapan personal, saya berlatih menyampaikan batas dan mengecek apakah alasannya dipahami. Dalam kerja tim, saya ingin membedakan usulan, kesepakatan, dan keputusan yang sudah dijalankan. Prinsip yang sama saya pakai pada P-V01: setiap klaim dalam visual harus bisa dicek ke sumbernya.
 
 ## Aturan evidence
 

@@ -42,7 +42,7 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 
 **Output yang dihasilkan:** Draft Week 12–15 yang menyusun peta stakeholder dan opsi deliberasi, draf public artifact, batas penggunaan AI, serta sintesis capstone dari evidence Weeks 6–11. Output membedakan fakta terdokumentasi dari rencana deliberasi, draf publikasi, dan capstone yang belum didukung evidence performance baru.
 
-**Human revision yang wajib dilakukan sebelum submit:**
+**Pembagian pemeriksaan sebelum penyerahan:**
 
 | Area | Pemeriksaan/revisi manusia |
 |---|---|
@@ -54,7 +54,7 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 
 **Bukti AI:** Prompt dan output tersedia dalam riwayat sesi ini. Bukti itu dapat dilampirkan atau diekspor jika kebijakan mata kuliah mengizinkan. Nama model dan format audit trail yang diwajibkan dosen belum dikonfirmasi.
 
-**Human review:** Saya perlu memeriksa semua nama, tanggal, kutipan, angka, dan klaim terhadap evidence sumber, lalu mengonfirmasi bahwa disclosure AI sesuai kebijakan dosen sebelum mengumpulkan.
+**Status pemeriksaan:** Tabel di bawah mencatat klaim yang sudah dicocokkan dengan sumber portfolio. Pemeriksaan identitas, tanggal, dan format deklarasi AI masih memerlukan konfirmasi pemilik portfolio sebelum penyerahan.
 
 ## Privacy, authority, risk, dan batas penggunaan
 
@@ -71,6 +71,16 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 ![Sumber negosiasi: dissent Jon dan pilihan pilot terbatas.](../assets/evidence/screenshot/evidence-week11.png)
 
 Screenshot di atas adalah sumber evidence komunikasi manusia, bukan bukti prompt/output AI. Prompt dan output AI untuk penyusunan portfolio tercatat dalam sesi ini.
+
+### Jejak klaim dan pemeriksaan
+
+| Klaim yang perlu diperiksa pada draf AI | Pemeriksaan dari sumber yang sudah tersedia | Keputusan penulisan |
+|---|---|---|
+| Pilot lima produk sudah selesai atau menghasilkan keputusan migrasi. | [Tindak lanjut Minggu 11](week-11.qmd#konfirmasi-lanjutan-status-pilot) mencatat pilot belum berjalan menurut Jon. | Catat kesepakatan pilot serta cek fitur awal sebagai dua kejadian berbeda. |
+| Pembeli dan komunitas setuju. | [Peta suara Minggu 12](week-12.qmd#jejak-suara-dan-batas-musyawarah) menunjukkan siapa yang berbicara langsung. | Atribusikan keputusan kepada dua pihak yang terlibat. |
+| Publik sudah merespons atau observer capstone memberi masukan. | Periksa [status respons Minggu 13](week-13.qmd#response-correction-dan-reputasi) dan [catatan observer Minggu 15](week-15.qmd#observer-feedback-dan-replay). | Tandai keduanya sebagai bukti yang perlu dikumpulkan. |
+
+Untuk mencatat pemeriksaan manusia, bandingkan setiap baris klaim dengan bukti aslinya. Catat satu contoh yang dipertahankan, dikoreksi, atau dihapus beserta alasan dan tanggal pemeriksaan. Catatan ini diisi oleh pemeriksa setelah membaca buktinya.
 
 ## Analisis komunikasi
 

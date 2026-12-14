@@ -1,0 +1,154 @@
+# **Scientific Visual Designer — Simulasi Kunjungan Perpustakaan**
+
+## **1. PERCEIVE — Identifikasi kebutuhan dan kelengkapan masukan**
+
+### **Ringkasan tujuan dan target audiens**
+
+Visualisasi bertujuan membandingkan jumlah kunjungan perpustakaan pada tiga slot waktu berdurasi satu jam dan menunjukkan slot dengan jumlah kunjungan tertinggi. Visualisasi akan digunakan dalam satu slide presentasi untuk mahasiswa S1 sehingga perlu mengutamakan kesederhanaan, keterbacaan, dan ketepatan representasi data.
+
+### **Pemeriksaan kelengkapan masukan**
+
+| Komponen           | Informasi pengguna                       | Jenis    | Status         |
+| ------------------ | ---------------------------------------- | -------- | -------------- |
+| Konteks pengguna   | Mahasiswa S1                             | Wajib    | Lengkap        |
+| Sumber data        | Tabel 1, Simulasi Kunjungan Perpustakaan | Wajib    | Lengkap        |
+| Target audiens     | Teman sekelas S1                         | Wajib    | Lengkap        |
+| Tujuan visualisasi | Membandingkan jumlah kunjungan           | Wajib    | Lengkap        |
+| Pesan utama        | Slot dengan jumlah kunjungan tertinggi   | Wajib    | Lengkap        |
+| Temuan terpilih    | Slot 10.00–11.00 dengan 30 kunjungan     | Wajib    | Lengkap        |
+| Data dan satuan    | Jumlah kunjungan per slot satu jam       | Wajib    | Lengkap        |
+| Keterbatasan       | Data sintetis untuk satu pagi            | Wajib    | Lengkap        |
+| Format visual      | Satu slide presentasi                    | Wajib    | Lengkap        |
+| Perangkat lunak    | Belum ditentukan                         | Opsional | Belum tersedia |
+| Gaya visual        | Belum ditentukan                         | Opsional | Belum tersedia |
+
+**Status PERCEIVE: Selesai**
+
+Seluruh informasi wajib telah tersedia. Ketidaklengkapan perangkat lunak dan preferensi gaya visual tidak menghambat kelanjutan workflow.
+
+## **2. UNDERSTAND — Pemahaman data dan konteks**
+
+Data yang diberikan merupakan data kuantitatif diskret dengan tiga kategori waktu yang berurutan dan memiliki durasi sama. Oleh karena itu, jumlah kunjungan pada setiap slot dapat dibandingkan secara langsung.
+
+### **Visual Knowledge Specification (VKS)**
+
+| Elemen dataset      | Informasi atau temuan        | Terjemahan visual                      | Bukti atau lokasi sumber        | Catatan keterbatasan        |
+| ------------------- | ---------------------------- | -------------------------------------- | ------------------------------- | --------------------------- |
+| Slot pertama        | 12 kunjungan                 | Representasi besaran 12                | Tabel 1, baris 1                | Data sintetis               |
+| Slot kedua          | 20 kunjungan                 | Representasi besaran 20                | Tabel 1, baris 2                | Data sintetis               |
+| Slot ketiga         | 30 kunjungan                 | Representasi besaran 30                | Tabel 1, baris 3                | Data sintetis               |
+| Urutan waktu        | Tiga slot berdurasi satu jam | Pengelompokan berdasarkan urutan waktu | Tabel 1, baris 1–3              | Hanya mencakup satu pagi    |
+| Kunjungan tertinggi | Slot 10.00–11.00             | Penekanan visual pada nilai tertinggi  | Perbandingan Tabel 1, baris 1–3 | Tidak dapat digeneralisasi  |
+| Status dataset      | Simulasi untuk latihan       | Keterangan sumber dan konteks          | Pernyataan pengguna             | Bukan hasil observasi nyata |
+
+### **Klasifikasi informasi**
+
+| Informasi                                          | Klasifikasi        | Status pemeriksaan    |
+| -------------------------------------------------- | ------------------ | --------------------- |
+| Jumlah kunjungan 12, 20, dan 30                    | Data asli sintetis | Sesuai sumber         |
+| Setiap slot berdurasi satu jam                     | Karakteristik data | Sesuai sumber         |
+| Slot 10.00–11.00 memiliki kunjungan tertinggi      | Hasil perbandingan | Sesuai sumber         |
+| Perpustakaan selalu paling ramai pukul 10.00–11.00 | Generalisasi       | Tidak didukung sumber |
+| Waktu tertentu menyebabkan peningkatan kunjungan   | Klaim sebab-akibat | Tidak didukung sumber |
+
+Temuan yang dipilih pengguna telah diperiksa terhadap keseluruhan tabel dan sesuai dengan data yang diberikan.
+
+**Batasan interpretasi:** kesimpulan hanya berlaku pada tiga slot waktu dalam simulasi tersebut. Data tidak mendukung kesimpulan mengenai pola kunjungan harian secara umum, penyebab perubahan jumlah kunjungan, maupun prediksi kunjungan pada hari berikutnya.
+
+**Status UNDERSTAND: Selesai**
+
+## **3. DECIDE — Alternatif visualisasi**
+
+### **Alternatif A — Bar chart (grafik batang)**
+
+Menggunakan panjang batang untuk membandingkan jumlah kunjungan pada setiap slot waktu.
+
+| Aspek      | Penjelasan                                                               |
+| ---------- | ------------------------------------------------------------------------ |
+| Alasan     | Sesuai untuk membandingkan besaran antarkategori                         |
+| Kelebihan  | Perbedaan jumlah dan nilai tertinggi mudah dikenali                      |
+| Kekurangan | Kurang menekankan perubahan berdasarkan waktu                            |
+| Risiko     | Perbedaan besaran dapat terdistorsi apabila sumbu tidak dimulai dari nol |
+| Mitigasi   | Menggunakan titik awal sumbu nol dan skala yang konsisten                |
+
+### **Alternatif B — Line chart (grafik garis)**
+
+Menggunakan titik data yang dihubungkan dengan garis berdasarkan urutan slot waktu.
+
+| Aspek      | Penjelasan                                                                                               |
+| ---------- | -------------------------------------------------------------------------------------------------------- |
+| Alasan     | Menunjukkan perubahan jumlah kunjungan berdasarkan urutan waktu                                          |
+| Kelebihan  | Arah perubahan dan nilai tertinggi mudah terlihat                                                        |
+| Kekurangan | Kurang optimal untuk perbandingan langsung antarslot                                                     |
+| Risiko     | Garis dapat memberikan kesan bahwa perubahan berlangsung secara kontinu                                  |
+| Mitigasi   | Menampilkan titik data yang jelas dan menjelaskan bahwa setiap nilai merupakan jumlah kunjungan per slot |
+
+### **Alternatif C — Dot plot (grafik titik)**
+
+Menggunakan posisi titik pada skala numerik untuk menunjukkan jumlah kunjungan setiap slot.
+
+| Aspek      | Penjelasan                                                      |
+| ---------- | --------------------------------------------------------------- |
+| Alasan     | Membandingkan besaran dengan representasi visual sederhana      |
+| Kelebihan  | Ringkas, bersih, dan cocok untuk satu slide                     |
+| Kekurangan | Kurang familier dibandingkan grafik batang                      |
+| Risiko     | Audiens dapat kesulitan membaca nilai jika label tidak tersedia |
+| Mitigasi   | Menggunakan label angka dan skala yang jelas                    |
+
+### **Perbandingan alternatif**
+
+| Kriteria                     | A — Bar chart | B — Line chart | C — Dot plot |
+| ---------------------------- | ------------- | -------------- | ------------ |
+| Perbandingan jumlah          | Sangat baik   | Baik           | Sangat baik  |
+| Identifikasi nilai tertinggi | Sangat baik   | Baik           | Baik         |
+| Penekanan urutan waktu       | Baik          | Sangat baik    | Cukup        |
+| Kemudahan dipahami audiens   | Sangat baik   | Baik           | Baik         |
+| Kesesuaian untuk satu slide  | Sangat baik   | Baik           | Sangat baik  |
+
+### **Rekomendasi**
+
+**Alternatif A — Bar chart** merupakan alternatif yang paling sesuai karena tujuan utama pengguna adalah membandingkan jumlah kunjungan antarslot dan menunjukkan slot dengan nilai tertinggi, bukan menganalisis tren kunjungan dari waktu ke waktu.
+
+Rekomendasi ini belum merupakan keputusan akhir. Jenis visualisasi tetap perlu dipilih oleh pengguna.
+
+### **Pilih jenis visualisasi**
+
+**Alternatif A — Bar chart**
+
+Perbandingan jumlah kunjungan antarslot. Direkomendasikan.
+
+**Alternatif B — Line chart**
+
+Penekanan perubahan berdasarkan urutan waktu.
+
+**Alternatif C — Dot plot**
+
+Perbandingan besaran dengan representasi minimalis.
+
+Konfirmasi pilihan dan lanjutkan
+
+## **Status workflow PUDAL**
+
+PERCEIVE
+
+Selesai
+
+UNDERSTAND
+
+Selesai
+
+DECIDE
+
+Menunggu pilihan
+
+ACT
+
+Belum dimulai
+
+LEARN
+
+Belum dimulai
+
+Rancangan visual, spesifikasi desain, panduan implementasi, tabel verifikasi, audit dua arah, dan checklist pemeriksaan manusia belum dibuat karena menunggu keputusan pengguna.
+
+**STOP di DECIDE — menunggu pilihan pengguna**

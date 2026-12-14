@@ -1,0 +1,268 @@
+## 4\. ACT — Rancangan visual berdasarkan pilihan pengguna
+
+Karena Anda sudah memilih **Alternatif A — Bar chart**, berikut rancangan visual untuk **satu slide**.
+
+### A. Tujuan visual slide
+
+Menunjukkan perbandingan jumlah kunjungan perpustakaan pada tiga slot waktu dan menegaskan bahwa **slot 10.00–11.00 memiliki jumlah kunjungan tertinggi (30)**.
+
+### B. Rekomendasi bentuk slide
+
+**Tipe visual:** grafik batang vertikal  
+**Jumlah visual utama:** 1 grafik utama + 1 kotak insight singkat  
+**Tingkat kompleksitas:** rendah, cocok untuk presentasi ke teman sekelas
+
+### C. Spesifikasi isi slide
+
+#### Judul slide
+**Perbandingan Kunjungan Perpustakaan per Slot Waktu**
+
+#### Subjudul / caption singkat
+**Data sintetis untuk latihan, mencerminkan kunjungan pada satu pagi saja**
+
+#### Pesan utama yang ditonjolkan
+**Slot 10.00–11.00 mencatat kunjungan tertinggi, yaitu 30 kunjungan.**
+
+---
+
+### D. Data yang ditampilkan
+
+| Slot waktu | Jumlah kunjungan |
+|--------|--------:|
+| 08.00–09.00 | 12 |
+| 09.00–10.00 | 20 |
+| 10.00–11.00 | 30 |
+
+---
+
+### E. Spesifikasi desain grafik
+
+| Elemen | Rancangan |
+|--------|--------|
+| Jenis grafik | Bar chart vertikal |
+| Sumbu-X | Slot waktu |
+| Sumbu-Y | Jumlah kunjungan |
+| Satuan | Kunjungan per slot satu jam |
+| Titik awal sumbu-Y | **0** |
+| Rentang sumbu-Y | **0–35** |
+| Interval sumbu-Y | **5** atau **10** |
+| Jumlah batang | 3 |
+| Urutan batang | 08.00–09.00, 09.00–10.00, 10.00–11.00 |
+| Label nilai | Ditampilkan di atas tiap batang: 12, 20, 30 |
+| Warna batang | Dua batang warna netral, satu batang tertinggi diberi warna aksen |
+| Legenda | Tidak wajib, karena hanya satu seri data |
+| Gridline | Tipis dan seperlunya |
+| Sumber | “Sumber: Tabel 1, Simulasi Kunjungan Perpustakaan (data sintetis untuk latihan)” |
+
+**Catatan penting:** karena ini grafik batang, sumbu-Y harus dimulai dari nol agar panjang batang tidak menyesatkan.
+
+---
+
+### F. Rekomendasi tata letak satu slide
+
+#### Opsi tata letak sederhana
+**Bagian atas:** Judul slide  
+**Bagian tengah kiri / tengah penuh:** Grafik batang  
+**Bagian kanan bawah atau bawah slide:** kotak insight + catatan sumber
+
+#### Susunan konten
+1. **Judul**
+2. **Grafik batang**
+3. **Kotak insight**
+4. **Catatan keterbatasan**
+5. **Sumber data**
+
+---
+
+### G. Sketsa konseptual slide
+
+```text
++-----------------------------------------------------------+
+| Perbandingan Kunjungan Perpustakaan per Slot Waktu        |
+| Data sintetis untuk latihan, satu pagi                    |
+|                                                           |
+|   35 |                                                    |
+|   30 |                          ████  <- 30               |
+|   25 |                          ████                      |
+|   20 |              ████        ████  <- 20              |
+|   15 |              ████        ████                      |
+|   10 |    ████      ████        ████  <- 12              |
+|    5 |    ████      ████        ████                      |
+|    0 +------------------------------------------------    |
+|        08–09      09–10       10–11                      |
+|                                                           |
+| Insight: Slot 10.00–11.00 memiliki kunjungan tertinggi.  |
+| Sumber: Tabel 1, Simulasi Kunjungan Perpustakaan          |
+| Catatan: Data sintetis, hanya berlaku untuk satu pagi.   |
++-----------------------------------------------------------+
+```
+
+---
+
+### H. Teks yang bisa langsung dipakai di slide
+
+#### Judul
+**Perbandingan Kunjungan Perpustakaan per Slot Waktu**
+
+#### Insight box
+**Temuan utama:**  
+Slot **10.00–11.00** memiliki jumlah kunjungan tertinggi, yaitu **30 kunjungan**.
+
+#### Caption sumber
+**Sumber:** Tabel 1, *Simulasi Kunjungan Perpustakaan* (data sintetis untuk latihan).
+
+#### Catatan keterbatasan
+**Catatan:** Data ini bersifat sintetis dan hanya menggambarkan tiga slot waktu pada satu pagi. Kesimpulan tidak boleh digeneralisasi ke hari lain atau pola kunjungan perpustakaan secara umum.
+
+---
+
+### I. Panduan implementasi visual
+Karena perangkat lunak belum Anda tentukan, saya pakai **rekomendasi netral** yang bisa diterapkan di **Canva, PowerPoint, atau Google Slides**.
+
+#### Langkah implementasi
+1. Buat slide kosong dengan layout sederhana.
+2. Tambahkan judul di bagian atas.
+3. Masukkan grafik batang dengan 3 kategori:
+   - 08.00–09.00 = 12
+   - 09.00–10.00 = 20
+   - 10.00–11.00 = 30
+4. Atur sumbu-Y mulai dari 0.
+5. Gunakan warna netral untuk dua batang pertama.
+6. Gunakan warna aksen untuk batang **10.00–11.00** agar nilai tertinggi terlihat jelas.
+7. Tambahkan label angka tepat di atas masing-masing batang.
+8. Tambahkan kotak insight singkat di bawah atau di samping grafik.
+9. Tambahkan sumber dan catatan keterbatasan di bagian bawah slide.
+10. Cek kembali apakah semua angka sama persis dengan tabel asli.
+
+---
+
+### J. Rekomendasi gaya visual
+
+Karena preferensi gaya belum ditentukan, berikut default sementara yang aman untuk konteks akademik:
+
+| Elemen | Rekomendasi |
+|--------|--------|
+| Gaya | Minimalis akademik |
+| Latar belakang | Putih atau sangat terang |
+| Font | Sans-serif yang mudah dibaca |
+| Warna batang biasa | Abu-abu / biru muda |
+| Warna batang tertinggi | Biru tua / oranye aksen |
+| Jumlah warna | Sedikit, konsisten |
+| Dekorasi | Minimal, tidak mengganggu data |
+
+Ini **hanya rekomendasi sementara**, bukan keputusan final yang wajib.
+
+---
+
+## 5\. Potensi kesalahan dan keterbatasan
+
+### Potensi kesalahan visual
+1. **Sumbu-Y tidak dimulai dari nol**  
+   Risiko: perbedaan antarbatang tampak lebih besar dari keadaan sebenarnya.
+
+2. **Terlalu banyak warna dekoratif**  
+   Risiko: perhatian audiens bergeser dari data ke ornamen.
+
+3. **Label angka tidak dicantumkan**  
+   Risiko: audiens harus menebak nilai batang.
+
+4. **Batang tidak diurutkan sesuai urutan waktu**  
+   Risiko: konteks slot waktu menjadi membingungkan.
+
+5. **Tidak ada catatan bahwa data sintetis**  
+   Risiko: audiens menganggap data sebagai observasi nyata.
+
+### Keterbatasan data
+1. Dataset hanya berisi **tiga slot waktu**.
+2. Dataset hanya berlaku untuk **satu pagi**.
+3. Data bersifat **sintetis untuk latihan**, bukan hasil pengamatan nyata.
+4. Visualisasi hanya mendukung **perbandingan sederhana**, bukan analisis sebab-akibat.
+5. Tidak ada informasi variasi, ketidakpastian, atau pengukuran berulang.
+
+---
+
+## 6\. LEARN — Tabel verifikasi angka dan klaim
+
+### Tabel verifikasi angka dan klaim
+
+| Angka, klaim, atau hubungan dalam visual | Lokasi sumber | Potensi ketidaksesuaian | Tindakan pemeriksaan manusia |
+|--------|--------|--------|--------|
+| 08.00–09.00 = 12 | Tabel 1, baris 1 | Salah input angka | Cocokkan angka pada grafik dengan tabel asli |
+| 09.00–10.00 = 20 | Tabel 1, baris 2 | Salah input angka | Cocokkan angka pada grafik dengan tabel asli |
+| 10.00–11.00 = 30 | Tabel 1, baris 3 | Salah input angka | Cocokkan angka pada grafik dengan tabel asli |
+| Slot 10.00–11.00 tertinggi | Hasil perbandingan seluruh tabel | Salah sorot batang / salah label | Pastikan batang tertinggi memang bernilai 30 |
+| Satuan = jumlah kunjungan per slot satu jam | Pernyataan pengguna | Satuan tidak dicantumkan | Pastikan sumbu atau caption menyebut satuan |
+| Data hanya untuk satu pagi | Pernyataan pengguna | Keterbatasan hilang dari slide | Pastikan catatan keterbatasan ada |
+| Data bersifat sintetis | Pernyataan pengguna | Audiens mengira data nyata | Tulis jelas “data sintetis untuk latihan” |
+| Grafik batang membandingkan tiga slot waktu | Struktur data tabel | Urutan kategori salah | Pastikan urutan slot mengikuti urutan waktu |
+
+---
+
+### Audit dua arah
+
+#### a. Dari visual ke sumber
+Periksa setiap elemen visual berikut:
+- Apakah batang pertama benar mewakili **12**?
+- Apakah batang kedua benar mewakili **20**?
+- Apakah batang ketiga benar mewakili **30**?
+- Apakah slot waktu pada sumbu-X sama persis dengan tabel?
+- Apakah insight “slot 10.00–11.00 tertinggi” sesuai dengan data?
+- Apakah sumber dan keterangan “data sintetis” tertulis?
+
+#### b. Dari sumber ke visual
+Periksa apakah hal-hal penting dari sumber sudah ikut terbawa ke slide:
+- Apakah semua tiga slot waktu sudah ditampilkan?
+- Apakah semua angka asli dipertahankan?
+- Apakah satuan tetap sama?
+- Apakah konteks “satu pagi” disebutkan?
+- Apakah keterbatasan bahwa ini **bukan data observasi nyata** sudah ditampilkan?
+
+---
+
+## 7\. Checklist pemeriksaan manusia
+
+Gunakan checklist ini sebelum slide dipakai presentasi:
+
+### Checklist isi dan data
+- [ ] Semua slot waktu sama dengan tabel asli.
+- [ ] Semua angka sama persis: 12, 20, 30.
+- [ ] Satuan “jumlah kunjungan per slot satu jam” sudah jelas.
+- [ ] Temuan utama menyatakan slot 10.00–11.00 tertinggi.
+- [ ] Tidak ada klaim tambahan yang tidak didukung data.
+
+### Checklist desain grafik
+- [ ] Jenis visual yang dipakai adalah bar chart.
+- [ ] Sumbu-Y dimulai dari nol.
+- [ ] Skala sumbu-Y konsisten dan mudah dibaca.
+- [ ] Label angka ditampilkan pada setiap batang.
+- [ ] Batang tertinggi diberi penekanan visual secukupnya.
+- [ ] Warna tidak berlebihan dan tetap mudah dibedakan.
+
+### Checklist konteks dan interpretasi
+- [ ] Tertulis bahwa data ini sintetis untuk latihan.
+- [ ] Tertulis bahwa data hanya berlaku untuk satu pagi.
+- [ ] Tidak ada generalisasi ke hari lain atau kondisi umum perpustakaan.
+- [ ] Tidak ada klaim sebab-akibat.
+
+### Checklist presentasi
+- [ ] Judul mudah dipahami dalam sekali lihat.
+- [ ] Insight utama bisa dibaca cepat oleh audiens.
+- [ ] Teks tidak terlalu kecil.
+- [ ] Slide tidak terlalu penuh.
+- [ ] Sumber data dicantumkan.
+
+---
+
+## 8\. Ringkasan akhir
+
+Dengan pilihan **Alternatif A — Bar chart**, rancangan yang paling tepat adalah **grafik batang vertikal sederhana** dengan tiga batang untuk tiga slot waktu, sumbu-Y mulai dari nol, label nilai di atas batang, serta penekanan visual pada batang **10.00–11.00** sebagai nilai tertinggi. Slide sebaiknya juga memuat **catatan bahwa data bersifat sintetis** dan **hanya berlaku untuk satu pagi** agar tidak menyesatkan.
+
+### Disclosure / hal yang perlu Anda verifikasi
+- **Perangkat lunak dan gaya visual belum Anda tentukan**, jadi saya memakai **rekomendasi default yang netral** dan mudah diterapkan di Canva, PowerPoint, atau Google Slides.
+- Saya **tidak menambahkan data baru** di luar tabel Anda; semua rancangan berbasis pada tiga nilai asli: **12, 20, dan 30**.
+- Rentang sumbu-Y **0–35** dan interval **5 atau 10** adalah **keputusan desain sementara**, bukan data dari sumber; Anda boleh menyesuaikannya selama tetap jujur dan tidak menyesatkan.
+- Pemeriksaan yang saya lakukan adalah **pemeriksaan awal oleh AI**, sehingga **validasi akhir tetap harus dilakukan manusia** sebelum slide dipakai.
+
+Kalau mau, bro, langkah berikutnya saya bisa bantu bikin **versi siap-tempel ke Canva/PowerPoint**, misalnya dalam format:
+1. **isi teks slide final**, atau  
+2. **template layout slide per elemen** yang tinggal kamu salin.

@@ -2,7 +2,7 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Selesai"
-self_score: "17"
+self_score: "18"
 assessor_score: "16"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
@@ -20,21 +20,6 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
-::: {.callout-note title="Cara mengisi portofolio ini"}
-Pilih satu kejadian nyata ketika Anda mengalami reaksi spontan, lalu menunjukkan perubahan menuju respons yang lebih sadar. Ganti semua teks dalam tanda kurung siku `[seperti ini]` dengan pengalaman Anda sendiri. Jangan menulis identitas pribadi orang lain secara lengkap.
-
-Gunakan urutan berikut:
-
-1. Catat kejadian dan pisahkan fakta dari cerita yang muncul di pikiran.
-2. Catat emosi, sinyal tubuh, dan kecenderungan diri yang muncul.
-3. Buat sedikitnya dua penafsiran alternatif yang tetap sesuai fakta.
-4. Tulis percakapan internal dan kesepakatan tindakan.
-5. Lampirkan bukti tindakan, feedback, dan perubahan setelahnya.
-6. Isi analisis, tindak lanjut, dan penilaian diri di bagian template umum.
-
-Jangan mengarang bukti. Jika belum melakukan tindakannya, tulis rencana sementara dan ubah status portofolio menjadi `Sedang berjalan`.
 :::
 
 ## Episode
@@ -56,11 +41,7 @@ Jangan mengarang bukti. Jika belum melakukan tindakannya, tulis rencana sementar
 | **Reactive character** | Mahasiswa yang tekun dan problem-solver, tetapi cenderung terus memaksa diri ketika deadline dekat. Label ini merupakan analisis dari tindakan, bukan identitas tetap. |
 | **Desired character** | Mahasiswa yang bertanggung jawab sekaligus mampu mengatur batas fisik: menyelesaikan prioritas, berkomunikasi jelas, dan menjadwalkan pemulihan sebelum mengikuti kegiatan berikutnya. |
 
-**Petunjuk:** Pastikan `Initial story` tidak disamakan dengan `Fact`. Kalimat “saya gagal total” biasanya merupakan interpretasi, bukan fakta.
-
 ## Alternative narratives
-
-Tuliskan minimal dua kemungkinan penafsiran lain. Setiap narasi harus tetap masuk akal berdasarkan fakta dan membantu Anda memilih tindakan.
 
 1. **Prioritas terukur:** Deadline memang pukul 07.00, sehingga menyelesaikan bagian paling penting dan mengelola Git adalah prioritas yang masuk akal; hal itu tidak berarti saya harus mengabaikan pemulihan setelahnya.
 2. **Tanggung jawab bersama:** Tugas kelompok bukan hanya beban saya; koordinasi, commit kecil, dan komunikasi status dapat membagi tanggung jawab tanpa saya mengambil semua pekerjaan sendiri.
@@ -70,7 +51,7 @@ Tuliskan minimal dua kemungkinan penafsiran lain. Setiap narasi harus tetap masu
 
 ## Internal conversation dan agreement
 
->Tulis percakapan singkat antara kecenderungan reaktif, suara yang lebih reflektif, dan diri Anda sebagai pengambil keputusan.
+Percakapan berikut adalah rekonstruksi reflektif dari catatan episode.
 
 > **Mahasiswa yang memaksa diri:** “Saya harus terus bekerja sampai semua selesai dan tidak boleh terganggu.”  
 > **Mahasiswa yang bertanggung jawab:** “Fakta apa yang paling mendesak? Bagian program, commit, laporan, atau aktivitas lain?”  
@@ -86,17 +67,9 @@ Perbedaan kedua karakter ini bukan dua identitas manusia yang terpisah, melainka
 
 **Internal agreement:** Sebelum pukul 07.00 pada 29 Mei 2026, saya akan memprioritaskan fungsi utama, memeriksa perubahan Git, menyelesaikan laporan, dan mengumpulkan tubes. Setelah itu saya akan memberi tahu keluarga bahwa saya tidak ikut perjalanan dan mengevaluasi kebutuhan tidur sebelum memutuskan hadir di kegiatan pukul 13.00. Agreement ini berhasil pada sisi deadline, tetapi pengaturan pemulihan fisik belum optimal.
 
-Penerapan pada episode ini: sebelum pukul 07.00 pada 29 Mei 2026, saya menyelesaikan fungsi utama, memeriksa perubahan Git, menyelesaikan laporan, dan mengumpulkan tubes. Hasilnya adalah tubes terkumpul beberapa menit sebelum deadline; screenshot riwayat commit dan screenshot komunikasi sosial dilampirkan pada bagian berikut.
+Saya menyelesaikan bagian program yang menjadi tanggung jawab saya, memeriksa perubahan Git, dan menyelesaikan laporan. Menurut ingatan saya, kelompok mengumpulkan tugas beberapa menit sebelum pukul 07.00. Riwayat Git dan rilis final mendukung penyelesaian proyek. Jam pengumpulan masih perlu dicocokkan dengan tanda terima kelas.
 
 ## Evidence tindakan
-
-Tambahkan bukti yang benar-benar Anda miliki. Pilih yang relevan dan hapus pilihan yang tidak digunakan.
-
-- [ ] Catatan jurnal sebelum dan sesudah mengambil keputusan.
-- [x] Screenshot pesan atau email yang sudah dianonimkan.
-- [ ] Revisi tugas, dokumen, atau hasil kerja.
-- [ ] Catatan observer atau feedback dari orang yang terlibat.
-- [x] Bukti tindakan lain: screenshot riwayat commit Git dan screenshot koordinasi teknis dilampirkan di bawah.
 
 ::: {.evidence-block}
 ![Riwayat commit Git selama pengerjaan tubes](../assets/evidence/screenshot/git-history.jpeg){width=85%}
@@ -115,6 +88,20 @@ Teman menerima penolakan saya karena harus mengerjakan tubes dan menjawab, “se
 
 Mama menerima keputusan saya untuk tidak ikut perjalanan, menyarankan saya tidur dan beristirahat di rumah.
 :::
+
+### Rilis final Milestone 2 {#rilis-final-milestone-2}
+
+Saya menautkan hasil kerja teknis pada produk akhir kelompok melalui cuplikan halaman rilis GitHub. Berikut rincian yang terbaca pada cuplikan.
+
+| Rincian | Isi cuplikan |
+|---|---|
+| Proyek | Sound Tune, Tugas Besar IF1210 Algoritma & Pemrograman 1 |
+| Rilis | `v2.0`, berjudul *Milestone 2 Final Submission* |
+| Tanggal yang ditampilkan | 29 Mei |
+| Commit rilis | `cfa348e` |
+| Kontribusi saya pada catatan rilis | F00, E01, dan E02 |
+
+Riwayat commit menunjukkan pekerjaan teknis selama episode. Catatan rilis mencantumkan bagaimana bagian saya masuk dalam hasil final kelompok dan menunjukkan tanggal rilis. Jam rilis dan tanda terima pengumpulan kelas masih perlu bukti tersendiri. Salinan screenshot asli dapat diperiksa secara privat karena memuat identitas anggota kelompok.
 
 ### Transkrip bukti eksternal untuk verifikasi langsung
 
@@ -144,7 +131,7 @@ Transkrip di atas adalah salinan isi screenshot, bukan rekonstruksi percakapan b
 
 **Status revisi evidence:** Screenshot pesan teman dan Mama sudah dilampirkan. Waktu pengiriman dan balasan penerima terlihat pada screenshot, sehingga assessor dapat memeriksa bahwa penolakan dikirim sebelum atau sekitar deadline dan diterima oleh pihak terkait.
 
-**Hasil atau response yang terjadi:** Tubes diselesaikan dan dikumpulkan sebelum deadline, lalu saya tidak ikut perjalanan keluarga. Saya tetap hadir di Welcoming Party pukul 13.00, tetapi pengalaman kurang tidur menunjukkan bahwa cerita “selama tugas selesai semuanya baik-baik saja” perlu diperbarui dengan pertimbangan kesehatan dan batas fisik.
+**Hasil atau respons:** Rilis v2.0 mencatat versi final tugas pada 29 Mei. Menurut ingatan saya, tugas dikumpulkan sebelum tenggat. Setelah menyelesaikan bagian saya, saya memilih tidak ikut perjalanan keluarga. Saya tetap hadir di Welcoming Party pukul 13.00, tetapi pengalaman kurang tidur menunjukkan bahwa cerita “selama tugas selesai semuanya baik-baik saja” perlu diperbarui dengan pertimbangan kesehatan dan batas fisik.
 
 **Ringkasan bukti penolakan sosial:**
 
@@ -153,7 +140,15 @@ Transkrip di atas adalah salinan isi screenshot, bukan rekonstruksi percakapan b
 | Teman | Menolak ajakan nongkrong karena harus mengerjakan tubes. | 28 Mei 2026, 21.41–21.43 | Teman memahami, memberi semangat, dan mengusulkan waktu nongkrong berikutnya. |
 | Mama | Menyampaikan tidak ikut perjalanan karena kelelahan setelah mengerjakan tugas semalaman. | 29 Mei 2026, 06.41–06.43 | Mama menerima keputusan dan menyarankan tidur serta beristirahat di rumah. |
 
-## Analisis khusus berdasarkan template umum
+### Jejak keputusan dari tiga narasi
+
+| Narasi atas kejadian yang sama | Keputusan yang diambil | Sumber dan batas kesimpulan |
+|---|---|---|
+| Prioritas terukur | Mendahulukan fungsi utama, perubahan Git, dan laporan sebelum agenda lain. | [Riwayat commit](../assets/evidence/screenshot/git-history.jpeg) menunjukkan perubahan program. [Rilis v2.0](#rilis-final-milestone-2) mencatat tanggal rilis dan bagian saya pada versi final. Jam pengumpulan perlu dibuktikan dengan tanda terima kelas. |
+| Tanggung jawab bersama | Mengomunikasikan pengujian lokal dan perubahan algoritma kepada kelompok. | [Catatan koordinasi](../assets/evidence/screenshot/screenshot-chat.png) mendukung koordinasi teknis. Beban kerja setiap anggota belum terukur dari cuplikan itu. |
+| Batas fisik | Menolak ajakan bermain dan memberi tahu keluarga bahwa saya perlu istirahat. | [Balasan teman](../assets/evidence/screenshot/ss-whatsapp-temen.png) dan [balasan keluarga](../assets/evidence/screenshot/ss-whatsapp-mamah1.png) menunjukkan respons atas batas yang saya sampaikan. Pemulihan setelahnya perlu dilihat dari bukti lain. |
+
+## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
@@ -164,41 +159,36 @@ Transkrip di atas adalah salinan isi screenshot, bukan rekonstruksi percakapan b
 | Agreement/action | Agreement internal menghasilkan penyelesaian program, laporan, commit, penolakan ajakan bermain, dan keputusan tidak ikut perjalanan keluarga. Screenshot commit, koordinasi teknis, serta balasan teman dan Mama mendukung tindakan tersebut. |
 | Relationship outcome | Dengan kelompok, perubahan lebih tertata; dengan keluarga dan teman, batas disampaikan tetapi kemungkinan kekecewaan perlu dikelola; dengan komunitas, saya tetap terhubung, meski kehadiran dalam kondisi kurang tidur perlu dievaluasi. |
 
-**Informasi yang masih perlu dilengkapi:** waktu pengumpulan jika akan dilampirkan dan feedback formal tambahan dari anggota kelompok. Waktu dan isi pesan kepada teman serta Mama sudah terlihat pada screenshot. Kalimat initial story dan intensitas emosi sudah diisi berdasarkan keterangan saya.
+**Batas bukti:** Rilis menunjukkan versi final dan pembagian kontribusi. Chat menunjukkan waktu dan respons teman serta keluarga. Tanda terima pengumpulan diperlukan untuk memverifikasi jam pengumpulan yang saya ingat.
 
-## Panduan pengisian template umum
+## Feedback dan tindak lanjut
 
-Pada bagian `Analisis komunikasi`, hubungkan jawaban dengan episode di atas:
+Teman dan Mama menerima batas yang saya sampaikan. Riwayat Git dan chat teknis menunjukkan pekerjaan saya, sementara rilis final mencatat bagian yang menjadi tanggung jawab saya.
 
-- **Person & character:** Jelaskan karakter reaktif dan karakter yang Anda latih.
-- **Objective & state:** Jelaskan tujuan, keadaan awal, serta perubahan emosi atau kesiapan Anda.
-- **Repertoire & language:** Jelaskan strategi dan kalimat yang Anda gunakan kepada diri sendiri atau orang lain.
-- **Response & adaptation:** Jelaskan perbedaan antara reaksi pertama dan respons yang akhirnya dipilih.
-- **Agreement/action:** Jelaskan internal agreement dan bukti bahwa tindakan dilakukan.
-- **Relationship outcome:** Jelaskan dampak tindakan terhadap diri sendiri dan hubungan dengan orang lain.
-
-Pada bagian `Feedback dan tindak lanjut`:
-
-- **Feedback yang diterima:** Balasan teman dan Mama pada screenshot menunjukkan pesan dipahami dan diterima. Belum ada feedback formal tambahan dari anggota kelompok. Artifact commit dan chat teknis mendukung tindakan akademik; catatan refleksi menyatakan bahwa tubes terkumpul sebelum deadline dan saya tidak ikut perjalanan keluarga.
-- **Adaptation/replay:** Jika episode ini diulang, saya akan membuat checkpoint lebih awal, mengatur commit dengan lebih teratur, dan menetapkan batas berhenti setelah tugas selesai. Saya juga akan menilai kondisi tubuh sebelum memutuskan mengikuti kegiatan berikutnya, bukan hanya mempertimbangkan apakah tugas sudah terkumpul.
-- **Next practice:** Pada tugas kelompok berikutnya, saya akan membuat checkpoint status program, Git, dan laporan beberapa jam sebelum deadline serta menetapkan waktu pemulihan setelah pengumpulan.
-
-Pada bagian `Self-assessment`, beri skor 1-4 berdasarkan bukti, bukan berdasarkan perasaan saja. Tulis satu bukti singkat untuk setiap skor.
+Untuk tugas kelompok berikutnya, saya akan memeriksa status program, Git, dan laporan beberapa jam sebelum tenggat. Setelah pengumpulan, saya akan menilai apakah saya cukup istirahat sebelum menerima agenda berikutnya.
 
 ## Penggunaan AI dan privasi
 
 AI digunakan untuk membantu menata jawaban ke dalam struktur portfolio berdasarkan fakta yang saya berikan. Saya memeriksa kembali tanggal, waktu, deadline, intensitas emosi, urutan kejadian, dan kontribusi saya. Saya menolak atau perlu menghapus bagian yang tidak sesuai pengalaman, tidak memasukkan nama lengkap atau data pribadi orang lain, dan tetap bertanggung jawab memahami analisis event, fact, story, emotion, choice, dan action.
 
-## Self-assessment sementara
+## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 3 | Saya membedakan dorongan memaksa diri dari character yang ingin mengatur prioritas dan batas fisik. |
-| Objective & State | 3 | Deadline, kondisi awal tugas, target pengumpulan, dan kondisi lelah setelahnya dijelaskan. |
+| Objective & State | 4 | Saya menimbang tenggat, koordinasi kelompok, dan kebutuhan istirahat. Matriks tiga narasi menunjukkan bagaimana masing-masing pertimbangan mengubah urutan tindakan dan batas sosial. |
 | Repertoire, Language & AI | 4 | Strategi Git, penolakan ajakan, komunikasi kepada keluarga, serta penggunaan AI dan pemeriksaan fakta sudah dicatat. |
 | Response & Adaptation | 3 | Saya menyelesaikan tugas dan menolak perjalanan, tetapi keputusan mengikuti kegiatan siang dalam kondisi kurang tidur perlu dievaluasi. |
 | Agreement, Action & Relationship | 4 | Screenshot balasan teman dan Mama memverifikasi penerimaan batas sosial. |
 
-**Total sementara:** 17 / 20
+**Total:** 18 / 20
 
-{{< include ../includes/evidence-template.md >}}
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+
+**Bukti dan prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai
+:::

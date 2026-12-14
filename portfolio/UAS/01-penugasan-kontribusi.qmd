@@ -25,9 +25,27 @@ Berdasarkan wawancara R01–R04 yang dilakukan Tim 09, ditemukan beberapa kebutu
 - Keempat responden membutuhkan panduan penggunaan yang runtut atau checklist.
 - Dua responden mengalami kesulitan memilih informasi yang perlu ditampilkan agar visual tidak terlalu padat.
 
-Saya juga melakukan wawancara R05 pada 6 Desember 2026. Responden mengalami kesulitan mengubah data kompleks menjadi visualisasi yang ringkas, akurat, dan mudah dipahami. Responden membutuhkan bantuan dalam pemilihan grafik, penyusunan hierarki informasi, dan verifikasi keluaran AI.
-
 Bukti discovery tim dapat dilihat pada [Case C-V01](https://github.com/azral1962/kipp-triune-academic-commons/pull/9).
+
+### Respons wawancara R05 {#bukti-r05}
+
+Catatan kegiatan mencatat wawancara R05 pada 6 Desember 2026. Cuplikan respons menampilkan pukul 20.48. Nama, foto profil, dan tanggal pesan tidak tampak pada cuplikan.
+
+Responden menceritakan pengalamannya membuat poster ringkasan dan laporan analisis. Bagian yang paling menyita waktu adalah meringkas data padat sambil menjaga akurasi dan menyusun hierarki visual. Untuk mengambil angka, responden merujuk ke bagian hasil, tabel, atau lampiran. Responden juga pernah salah memahami konteks angka ketika definisi metrik dan batas sampel terlewat.
+
+AI membantu responden merangkum bahan dan mencari ide visual, sementara angka dari tabel PDF yang kompleks dan interpretasinya masih perlu dicek manual. Masukan yang pernah diterima menyangkut kepadatan teks, fokus pesan, dan pilihan grafik. Responden mengharapkan rekomendasi grafik yang sesuai dengan data, ekstraksi tabel, serta templat tata letak yang bisa diedit.
+
+![Cuplikan respons R05 berisi enam jawaban tentang pengalaman visualisasi, pemeriksaan data, penggunaan AI, umpan balik, dan alat yang diharapkan.](bukti/r05-respons-wawancara.png){width=85%}
+
+### Jejak keputusan dari kebutuhan R05
+
+| Kebutuhan pada catatan R05 | Bagian P-V01 yang menjawabnya | Yang dapat diperiksa |
+|---|---|---|
+| Memilih grafik yang sesuai untuk membandingkan data atau menampilkan tren | DECIDE membandingkan alternatif visual sesuai jenis data dan pesan. | Alasan pemilihan grafik tercatat dan dapat ditelusuri ke temuan. |
+| Meringkas data padat dan menata pesan utama | UNDERSTAND merangkum klaim dan lokasi sumber di Visual Knowledge Specification (VKS). ACT mengatur hierarki informasi. | Pesan utama terbaca dan klaim, satuan, serta sumber tetap dapat ditemukan. |
+| Memeriksa angka dan konteks yang dirangkum AI | UNDERSTAND mencatat lokasi sumber dan keterbatasan. LEARN memakai audit dua arah untuk memeriksa visual dan sumber. | Pemeriksa dapat mencocokkan angka dengan hasil, tabel, atau lampiran dan meninjau definisi metrik serta batas sampel yang relevan. |
+
+Pemetaan ini menghubungkan respons R05 dengan [dokumen prompt yang dikembangkan](https://github.com/athus1104/kipp-triune-academic-commons/blob/badc23931be4233a4eead4543b05d9436bc71b2e/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd). Ekstraksi otomatis dan templat yang bisa diedit dicatat sebagai kebutuhan responden.
 
 ## Pembagian tugas Tim 09
 
@@ -43,7 +61,7 @@ Bukti discovery tim dapat dilihat pada [Case C-V01](https://github.com/azral1962
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 | --- | --- | --- | --- | --- |
-| P-V01 (05.03.01) — Scientific Visual Designer | Kebutuhan visualisasi ilmiah yang akurat, sistematis, dan dapat diverifikasi | Kafka — pengembangan prompt, pengujian, evaluasi, dan revisi | [Issue #49](https://github.com/azral1962/kipp-triune-academic-commons/issues/49), [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) | PR merged; v0.2 pada main, revisi v0.3 tersedia di branch pengembangan |
+| P-V01 (05.03.01) — Scientific Visual Designer | Kebutuhan visualisasi ilmiah yang akurat, sistematis, dan dapat diverifikasi | Kafka — pengembangan prompt, pengujian, evaluasi, dan revisi | [Issue #49](https://github.com/azral1962/kipp-triune-academic-commons/issues/49), [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) | PR merged; v0.2 pada main, v0.4 di checkout lokal. [Retest](02-review-dan-uji.qmd#rencana-retest-v04) menunjukkan jeda di DECIDE dan kelanjutan ke rancangan setelah pilihan. |
 | Visualization Agent | Kebutuhan alur visualisasi berbantuan AI yang terintegrasi | Azka — pengembangan agent; Kafka — pendukung prompt dan workflow PUDAL | [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) | Merged |
 | C-V01 | Kebutuhan contoh penerapan visualisasi berdasarkan paper ilmiah | Azka dan Obert — case dan verifikasi; Kafka — penyedia prompt P-V01 | [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) | Merged |
 | Learning Path Tema 05 | Kebutuhan panduan pembelajaran yang runtut | Tim 09 dan Tim 10 | [PR #55](https://github.com/azral1962/kipp-triune-academic-commons/pull/55) | Merged |
@@ -62,4 +80,4 @@ Bukti discovery tim dapat dilihat pada [Case C-V01](https://github.com/azral1962
 
 ## Keterbatasan dan tindak lanjut
 
-Pengujian ulang v0.3 dan validasi akhir manusia masih perlu diselesaikan. Revisi v0.3 dapat diperiksa pada [branch pengembangan P-V01](https://github.com/athus1104/kipp-triune-academic-commons/blob/tim-09/05-03-01-visual-designer/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd).
+[Retest v0.3](02-review-dan-uji.qmd#jejak-bukti-dan-rencana-pengujian-v03) menunjukkan STOP pada masukan kurang dan VKS setelah masukan dilengkapi. Konfirmasi grafik sebelum ACT gagal pada uji tersebut. [Retest v0.4](02-review-dan-uji.qmd#rencana-retest-v04) mencatat bahwa AI meminta pilihan eksplisit di DECIDE, termasuk saat diminta memilihkan grafik, dan melanjutkan setelah pengguna memilih. Validasi akhir oleh manusia masih terbuka. Revisi v0.3 dapat diperiksa pada [branch pengembangan P-V01](https://github.com/athus1104/kipp-triune-academic-commons/blob/badc23931be4233a4eead4543b05d9436bc71b2e/topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd).

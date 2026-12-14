@@ -58,7 +58,7 @@ Dalam pengujian bersama, kami membuat akun, mencari produk, mencoba pemesanan, m
 
 **Agreement:** Saya dan Jon menyepakati pengujian TOCO sebagai pembeli dan penjual sebelum melakukan migrasi. Kami menyepakati bahwa penilaian harus mencakup fitur, UI, pembayaran, pengiriman, reputasi, dan kemudahan penggunaan.
 **Dissent:** Jon menyatakan tidak setuju terhadap pemindahan seluruh katalog secara langsung karena risiko pembayaran/pengiriman dapat menurunkan kepercayaan buyer dan menambah pekerjaan pengembalian katalog. Ia kemudian memilih pilot lima produk sebagai trade-off yang lebih aman. Stakeholder pembeli dan komunitas tetap ditulis sebagai kepentingan yang dipertimbangkan, bukan sebagai persetujuan langsung.
-**Review/threshold:** TOCO dianggap layak dipertimbangkan karena hasil pengujian menunjukkan pencarian relevan, pemesanan responsif, banyak opsi pembayaran dan pengiriman, pembukaan toko mudah, serta UI penjual rapi. Tahap berikutnya adalah menyiapkan migrasi stok dan katalog.
+**Review/threshold:** Uji fitur awal menjadi dasar mempertimbangkan pilot lima produk. Keputusan migrasi lebih luas menunggu review dan pemeriksaan pembayaran serta pengiriman.
 
 ## Relationship review dan repair
 
@@ -66,7 +66,7 @@ Dalam pengujian bersama, kami membuat akun, mencari produk, mencoba pemesanan, m
 
 **Repair/adaptation:** Saya menggabungkan fokus Jon terhadap profit dengan kebutuhan evaluasi yang lebih luas. Pembahasan tidak berhenti pada biaya admin, tetapi mencakup keamanan, reputasi, fitur, pembayaran, pengiriman, dan kemudahan bagi pembeli serta penjual.
 
-![Evidence dissent dan repair: Jon menolak migrasi penuh, menerima pilot lima produk, dan menyepakati pembagian tugas serta review.](../assets/evidence/screenshot/evidence-week10.png)
+![Jon menolak migrasi seluruh katalog dan memilih pilot lima produk.](../assets/evidence/screenshot/evidence-week11.png)
 
 **Bukti relationship repair:** Saya mengakui kekhawatiran Jon, menawarkan opsi pilot yang membatasi risiko, lalu menerima pilihan Jon. Kesepakatan tersebut menjaga objective mengurangi biaya admin tanpa mengorbankan kepercayaan buyer.
 
@@ -84,12 +84,28 @@ Dalam pengujian bersama, kami membuat akun, mencari produk, mencoba pemesanan, m
 **Hasil negosiasi:** Kedua pihak menilai hasil pengujian positif. TOCO dipertimbangkan sebagai alternatif marketplace, sedangkan migrasi stok dan katalog menjadi langkah berikutnya setelah evaluasi.
 :::
 
+### Jejak negosiasi dan keputusan
+
+| Langkah | Bukti | Implikasi |
+|---|---|---|
+| Menunda migrasi penuh atau mencoba dengan cakupan terbatas | [Cuplikan trade-off](../assets/evidence/screenshot/evidence-week10.png) mencatat keberatan Jon terhadap penundaan satu minggu dan pemilihan pilot. | Waktu tunggu berkurang dan risiko tidak mengenai seluruh katalog. |
+| Mendengarkan keberatan atas migrasi penuh | [Cuplikan dissent](../assets/evidence/screenshot/evidence-week11.png) mencatat risiko pembayaran, pengiriman, kepercayaan pembeli, dan pekerjaan mengembalikan katalog. | Usulan disesuaikan menjadi pilot lima produk dengan evaluasi. |
+| Menetapkan review | Kedua cuplikan mencatat pembagian pengecekan transaksi dan fitur penjual serta jadwal review Jumat. | Dalam konfirmasi terbaru, Jon menyatakan pilot lima produk dan review Jumat belum berjalan. |
+
+### Konfirmasi lanjutan status pilot
+
+Untuk menanggapi kekhawatiran Jon terhadap migrasi penuh, kami menyepakati pilot lima produk selama tiga hari. Saya akan mengecek pembayaran, pengiriman, dan respons pembeli. Jon akan mengecek fitur penjual dan sinkronisasi katalog. Kami merencanakan review pada Jumat. Pada percakapan awal, Jon belum dapat memastikan status review. Dalam konfirmasi terbaru, ia menyatakan **pilot lima produk dan review Jumat belum berjalan**. Ia juga menyatakan belum ada keputusan lanjutan dari review tersebut dan memberi izin untuk mencatat balasannya.
+
+![Balasan Jon tentang status pilot lima produk, review Jumat, dan izin mencatat balasan.](../assets/evidence/screenshot/a09-a11-konfirmasi-jon-2.png){width=70%}
+
+**Keputusan tindak lanjut:** Saya menahan perluasan katalog sampai biaya akhir dan penerimaan barang dapat diperiksa, lalu akan meninjau hasilnya bersama Jon. [Konfirmasi tahap transaksi di Minggu 9](week-09.qmd#a09-konfirmasi-tahap-transaksi) mencatat bahwa pengecekan sejauh ini baru mencakup alur pemesanan dan pilihan pembayaran.
+
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
 | Person & character | Saya berperan sebagai fasilitator evaluasi, Jon sebagai penjual, pembeli sebagai pihak yang perlu tetap percaya, komunitas sebagai sumber reputasi, dan TOCO sebagai platform penyedia fitur. |
-| Objective & state | Objective saya dan Jon berkembang dari memahami masalah menjadi menguji kelayakan TOCO. Jon bergerak dari Desire ke Action melalui pengujian langsung. |
+| Objective & state | Objective saya dan Jon berkembang dari memahami masalah menjadi mengecek kelayakan TOCO. Tindakan yang dikonfirmasi adalah melihat alur pemesanan dan opsi pembayaran. Pilot masih berupa rencana. |
 | Repertoire & language | Saya menggunakan paraphrase, reframing, pertanyaan berbasis kriteria, dan pengujian fitur untuk menyatukan kepentingan profit, kepercayaan, keamanan, dan kemudahan. |
 | Response & adaptation | Kekhawatiran terhadap reputasi dan kepercayaan membuat evaluasi diperluas dari biaya ke fitur, UI, pembayaran, pengiriman, dan pengalaman penjual. |
 | Agreement/action | Saya dan Jon menyepakati scope pengujian dan menilai TOCO layak dipertimbangkan sebelum migrasi stok dan katalog. |
@@ -101,9 +117,10 @@ AI digunakan untuk membantu menata hasil discovery, pengujian TOCO, dan negosias
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Jon menilai TOCO siap dipakai sebagai alternatif karena fitur pencarian relevan, pemesanan responsif, opsi pembayaran dan pengiriman beragam, pembukaan toko mudah, serta UI penjual rapi.  
+**Feedback yang diterima:** Fitur pencarian, alur pesan, opsi pembayaran dan pengiriman, serta fitur penjual membuat TOCO layak dipertimbangkan. Jon mengonfirmasi bahwa pilot dan review belum dilakukan.
+
 **Adaptation/replay:** Evaluasi diperluas dari biaya admin menjadi penilaian multi-stakeholder yang mempertimbangkan kebutuhan penjual, kepercayaan pembeli, reputasi komunitas, dan kemampuan platform.  
-**Next practice:** Menyiapkan migrasi stok dan katalog secara bertahap dengan memeriksa kembali dampaknya terhadap penjual, pembeli, komunitas, dan fitur TOCO.
+**Langkah berikutnya:** Pastikan biaya akhir dan penerimaan barang dapat dicek. Catat hasil review dan keputusan bersama sebelum mempertimbangkan perluasan katalog.
 
 ## Self-assessment
 
